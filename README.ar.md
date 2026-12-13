@@ -10,7 +10,7 @@
 
 <h2>🚀 البوابة المباشرة والفيديو التوضيحي</h2>
 <ul>
-  <li>🗳 <strong>بوابة الاستفتاء العالمي والهندسة:</strong> <a href="https://google.com">انقر هنا لمراجعة التصاميم الهندسية والتصويت وتقديم المقترحات</a></li>
+  <li>🗳 <strong>بوابة الاستفتاء العالمي والهندسة:</strong> <a href=https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec">انقر هنا لمراجعة التصاميم الهندسية والتصويت وتقديم المقترحات</a></li>
   <li>🎥 <strong>الفيديو التوضيحي والنموذج الأولي المرئي:</strong> <a href="https://youtu.be/h8Z4ZBO9JjI?si=ucp168lF7Yzq9XGu">شاهد النظام الحديث على يوتيوب</a></li>
 </ul>
 
@@ -171,9 +171,9 @@
 <p>مُهدى للملكية العامة — مجاني لكل إنسان على وجه الأرض للبناء والتحسين والمشاركة دون أي براءات اختراع أو أرباح.</p>
 
 <h2>📖 اقرأ المقال المصور الكامل على ميديم وانضم إلى النقاش</h2>
-<p>🔗 <a href="https://medium.com"><strong>النظام الحديث (المخطط الرئيسي) — اقرأ على ميديم</strong></a></p>
+<p>🔗 <a href="https://medium.com/@fkusa78/%D9%86%D8%B8%D8%A7%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%AE%D8%B7%D8%B7-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A-%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%A8%D9%84%D8%A7-%D9%86%D9%82%D9%88%D8%AF-%D9%88%D8%A8%D9%84%D8%A7-%D8%AA%D9%84%D9%88%D8%AB-%D9%85%D8%A8%D9%86%D9%8A-%D8%AD%D9%88%D9%84-%D9%85%D8%B3%D8%A7%D8%B1-%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D9%8F%D8%AF%D9%81%D9%91%D8%A3-32c04ec4d485"><strong>النظام الحديث (المخطط الرئيسي) — اقرأ على ميديم</strong></a></p>
 <ul>
-  <li>🤺🐍🌑 <strong>فيسبوك الكاتب:</strong> <a href="https://facebook.com">اضغط هنا</a></li>
+  <li>🤺🐍🌑 <strong>فيسبوك الكاتب:</strong> <a href="https://www.facebook.com/share/v/1CXwgg7Wzm/">اضغط هنا</a></li>
 </ul>
 
 </div>
