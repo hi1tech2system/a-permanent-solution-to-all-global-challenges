@@ -149,7 +149,7 @@
 - **Offene Gebirgsstrecken (keine Tunnel) & Schutz vor Hochwasser, Sturzfluten und Erdrutschen:** Weltweit werden keine Tunnel gebaut; alle Strecken verlaufen 100 % unter freiem Himmel. Strecken entlang von Gebirgsbächen und Flüssen werden so hoch und stabil errichtet, dass selbst schwere Sturzfluten, Gerölllawinen oder Wolkenbrüche (Cloudbursts) weder die Gleise erreichen noch die Pfeiler beschädigen können. In erdrutschgefährdeten Gebieten werden ausschließlich sichere Ausweichrouten genutzt.
 - **Dynamisches Zickzack-Routing & nicht wiederholende 10-Jahres-Zyklen:** Führt eine Strecke hinauf zu einem Park-Hub auf einem Berggipfel, führt sie auf der gegenüberliegenden Seite wieder hinab auf die Hauptstrecke der Region, wodurch ein dynamischer Zickzack-Verlauf entsteht. Nach Abschluss eines 10-jährigen Weltzyklus weist das System für die nächsten 10 Jahre automatisch neue Strecken zu und schaltet die Route flexibel um, sobald Bewohner einen neuen Parkplatz wählen.
 - **Persönliche Roboter-Begleitung bei Spaziergängen und Wanderungen:** Wenn Sie rund um die Park-Hubs spazieren gehen oder eine Abenteuerwanderung unternehmen, begleitet Sie Ihr Haushaltsroboter zu Ihrer Sicherheit. Ingenieure können diese Roboter mit Superkondensatoren oder sicheren Akkus ausstatten, die über kleine drahtlose Empfängerschüsseln entlang der Wanderwege kontinuierlich aufgeladen werden.
--
+
 ### 🔹 Technische, Soziale & Humanitäre Updates (Teil 2) — 13. Dezember 2026
 
 - **Regionale Villen-Depots & schnelle Drohnenlieferung:** In jeder Region gibt es Villen-Depots. Bei einem Defekt oder wenn Familienmitglieder getrennt leben möchten, liefert eine Schwerlastdrohne sofort eine neue Villa auf das Gleis, dockt an und öffnet die Verbindungstüren.
