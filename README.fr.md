@@ -145,6 +145,6 @@ Placé dans le Domaine Public — libre pour chaque être humain sur Terre de co
 
 ## 📖 Lisez l'article complet illustré sur Medium et rejoignez la discussion
 
-🔗 **[Le Système Moderne (Plan Directeur) — Lire sur Medium]((https://medium.com/@fkusa78/syst%C3%A8me-jadeed-plan-directeur-une-soci%C3%A9t%C3%A9-mondiale-sans-argent-liquide-et-sans-pollution-5ed31cdbabe8)**
-[Cliquez ici](ASLI_FB_LINK)
-- ⚫️🐍🤺 **Writer's Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
+🔗 **[Le Système Moderne (Plan Directeur) — Lire sur Medium](https://medium.com/@fkusa78/syst%C3%A8me-jadeed-plan-directeur-une-soci%C3%A9t%C3%A9-mondiale-sans-argent-liquide-et-sans-pollution-5ed31cdbabe8)**
+
+[Cliquez ici](ASLI_FB_LINK)⚫️🐍🤺 **Writer's Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
