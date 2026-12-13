@@ -112,7 +112,7 @@ Liberado al Dominio Público — gratuito para que todo ser humano en la Tierra 
 
 ## 📖 Lea el artículo completo ilustrado en Medium y únase al debate
 
-🔗 **El Sistema Moderno (Plan Maestro) — Leer en Medium](https://medium.com/@fkusa78/sistema-jadeed-plano-maestro-una-sociedad-global-sin-dinero-en-efectivo-y-sin-contaminaci%C3%B3n-6ea2bcfcb9b8)**
+🔗 **[El Sistema Moderno (Plan Maestro) — Leer en Medium](https://medium.com/@fkusa78/sistema-jadeed-plano-maestro-una-sociedad-global-sin-dinero-en-efectivo-y-sin-contaminaci%C3%B3n-6ea2bcfcb9b8)**
 
-- ⚫🐍🤺 **Facebook del autor:** Haga clic aquí- ⚫️🐍🤺 **Writer's Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
--
+ **Facebook del autor:** Haga clic aquí- ⚫️🐍🤺 **Writer's Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
+
