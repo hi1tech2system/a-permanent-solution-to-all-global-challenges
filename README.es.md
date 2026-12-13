@@ -1,6 +1,6 @@
 🌐 Lea en su idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última actualización:** 12 de diciembre de 2026
+🆕 **Última actualización:** 13 de diciembre de 2026
 
 # Una solución permanente a todos los desafíos globales — El Sistema Moderno — Plan Maestro Completo
 
@@ -117,8 +117,8 @@
 -
 ### 🔹 Actualizaciones de Ingeniería, Sociales y Humanitarias (Parte 2) — 13 de diciembre de 2026
 
- **Tiendas Regionales de Villas y Entrega Rápida por Dron:** Habrá tiendas de villas en cada zona. Si una villa se avería o miembros de la familia desean separarse, un dron de carga pesado entrega al instante una nueva villa en la vía, conectándose con la anterior y abriendo sus puertas para facilitar el traslado, mientras la villa dañada regresa a reparación.
- **Dormitorios Individuales Insonorizados para Total Privacidad:** Dado que la familia convive las 24 horas, además del dormitorio principal doble existen dormitorios individuales insonorizados para los niños y para la privacidad personal, permitiendo que cada cónyuge hable libremente con amigos o familiares.
+- **Tiendas Regionales de Villas y Entrega Rápida por Dron:** Habrá tiendas de villas en cada zona. Si una villa se avería o miembros de la familia desean separarse, un dron de carga pesado entrega al instante una nueva villa en la vía, conectándose con la anterior y abriendo sus puertas para facilitar el traslado, mientras la villa dañada regresa a reparación.
+- **Dormitorios Individuales Insonorizados para Total Privacidad:** Dado que la familia convive las 24 horas, además del dormitorio principal doble existen dormitorios individuales insonorizados para los niños y para la privacidad personal, permitiendo que cada cónyuge hable libremente con amigos o familiares.
 - **Educación Flexible sin Restricciones y Robot Profesor de IA:** No habrá horarios rígidos ni políticas escolares obligatorias; cada niño elige cuándo y qué estudiar, cuánto descansar o si prefiere no estudiar. El robot del hogar enseña en cualquier momento materias como hardware, software y medicina del sistema.
 - **Auriculares de Traducción en Vivo en Reuniones Sociales:** En reuniones con personas de distintos idiomas, unos auriculares inalámbricos ofrecen traducción simultánea instantánea al propio idioma.
 - **Crianza Inocente, Amistades de la Infancia y Armonía Conyugal:** Los niños crecen con pura inocencia y sus amistades infantiles en línea pueden convertirse en matrimonio. Tras casarse disfrutan de una convivencia alegre sin presiones durante los años que deseen, recibiendo la novia orientación únicamente de su madre en el momento oportuno.
