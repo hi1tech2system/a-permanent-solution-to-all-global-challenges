@@ -147,5 +147,5 @@ Liberado em Domínio Público — gratuito para todo ser humano na Terra constru
 
 ## 📖 Leia o Artigo Completo Ilustrado no Medium e Participe da Discussão
 
-🔗 **[O Sistema Moderno (Plano Diretor) — Leia no Medium](https://medium.com/@furqankhurshid143/sistema-jadeed-plano-diretor-uma-sociedade-global-sem-dinheiro-f%C3%ADsico-e-sem-polui%C3%A7%C3%A3o-constru%C3%ADda-3fab7133fef8)**
+🔗 **[O Sistema Moderno (Plano Diretor) — Leia no Medium](https://medium.com/@furqankhurshid143/sistema-jadeed-plano-diretor-uma-sociedade-global-sem-dinheiro-f%C3%ADsico-e-sem-polui%C3%A7%C3%A3o-constru%C3%ADda-3fab7133fef8)
 - ⚫🐍🤺 **Writer's FB :** [Clique aqui](https://www.facebook.com/share/v/1cGqeRkjSq/)
