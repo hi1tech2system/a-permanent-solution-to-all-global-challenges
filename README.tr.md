@@ -147,6 +147,6 @@ Kamu Malı olarak yayınlanmıştır — Dünya üzerindeki her insanın hiçbir
 
 ## 📖 Medium'da Resimli Tam Makaleyi Okuyun ve Tartışmaya Katılın
 
-🔗 **[Modern Sistem (Ana Plan) — Medium'da Okuyun]((https://medium.com/@fkusa78/sistema-jadeed-plano-maestro-una-sociedad-global-sin-dinero-en-efectivo-y-sin-contaminaci%C3%B3n-6ea2bcfcb9b8)**
+🔗 **[Modern Sistem (Ana Plan) — Medium'da Okuyun](https://medium.com/@sheikh.furqan78/jadeed-sistemi-ana-plan-tek-bir-%C4%B1s%C4%B1tmal%C4%B1-maglev-hatt%C4%B1-hareketli-%C3%A7at%C4%B1-villalar%C4%B1-kablosuz-enerji-b747c75d514d)**
 
 - ⚫🐍🤺 **Writer Facebook:** [Buraya tıklayın](https://www.facebook.com/share/v/1cGqeRkjSq/)
