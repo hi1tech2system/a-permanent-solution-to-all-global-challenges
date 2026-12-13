@@ -10,8 +10,8 @@
 
 <h2>🚀 درگاه زنده و ویدیوی معرفی</h2>
 <ul>
-  <li>🗳 <strong>درگاه همه‌پرسی جهانی و مهندسی:</strong> <a href="https://google.com">برای بررسی طرح‌های مهندسی، رأی‌گیری و ارائه پیشنهادها اینجا کلیک کنید</a></li>
-  <li>🎥 <strong>ویدیوی معرفی و نمونه اولیه بصری:</strong> <a href="https://youtu.be">سیستم جدید را در یوتیوب تماشا کنید</a></li>
+  <li>🗳 <strong>درگاه همه‌پرسی جهانی و مهندسی:</strong> <a href="https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec">برای بررسی طرح‌های مهندسی، رأی‌گیری و ارائه پیشنهادها اینجا کلیک کنید</a></li>
+  <li>🎥 <strong>ویدیوی معرفی و نمونه اولیه بصری:</strong> <a href="https://youtu.be/h8Z4ZBO9JjI?si=2U2DDZ7dPJ1S9LjC">سیستم جدید را در یوتیوب تماشا کنید</a></li>
 </ul>
 
 <h2>پیشینه تاریخی و اصول بنیادین</h2>
@@ -167,7 +167,7 @@
 <h2>📖 مقاله مصور کامل را در مدیوم بخوانید و به گفت‌وگو بپیوندید</h2>
 <p>🔗 <a href="https://medium.com/@sheikh.furqan78/%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B7%D8%B1%D8%AD-%D8%AC%D8%A7%D9%85%D8%B9-%D8%AC%D8%A7%D9%85%D8%B9%D9%87-%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D9%88%D9%84-%D9%86%D9%82%D8%AF-%D9%88-%D8%A8%D8%AF%D9%88%D9%86-%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D8%A8%D8%B1-%D9%BE%D8%A7%DB%8C%D9%87-%DB%8C%DA%A9-%D8%AE%D8%B7-%D9%85%DA%AF%D9%84%D9%88-%DA%AF%D8%B1%D9%85%D8%A7%DB%8C%D8%B4%DB%8C-%D9%88%D8%A7%D8%AD%D8%AF-96236bb06a1e"><strong>سیستم جدید (طرح جامع) — در مدیوم بخوانید</strong></a></p>
 <ul>
-  <li>⚫🐍🤺 <strong>فیس‌بوک نویسنده:</strong> <a href="https://facebook.com">اینجا کلیک کنید</a></li>
+  <li>🤺🐍🌑 <strong>فیس‌بوک نویسنده:</strong> <a href="https://facebook.com">اینجا کلیک کنید</a></li>
 </ul>
 
 </div>
