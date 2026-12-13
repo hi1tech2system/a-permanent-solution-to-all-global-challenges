@@ -1,6 +1,6 @@
 🌐 Lisez dans votre langue : [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Dernière mise à jour :** 12 décembre 2026
+🆕 **Dernière mise à jour :** 13 décembre 2026
 
 # Une solution permanente à tous les défis mondiaux — Le Système Moderne — Plan Directeur Complet
 
