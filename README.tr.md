@@ -1,6 +1,6 @@
 🌐 Kendi dilinizde okuyun: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Son Güncelleme:** 12 Aralık 2026
+🆕 **Son Güncelleme:** 13 Aralık 2026
 
 # Tüm Küresel Sorunlara Kalıcı Bir Çözüm — Modern Sistem — Tam Ana Plan
 
@@ -149,7 +149,7 @@
 - **Tünelsiz Açık Hava Dağ Hatları ve Sel/Heyelan/Sağanak Koruması:** Dünyanın hiçbir yerinde tünel açılmayacaktır; tüm hatlar %100 açık havada kalacaktır. Dağ dereleri ve nehirler boyunca döşenen hatlar, şiddetli ani sellerin, kaya düşmelerinin veya sağanak yağışların (cloudburst) hatta ulaşamayacağı ve ayaklara zarar veremeyeceği yükseklik ve sağlamlıkta inşa edilir; heyelan riski taşıyan bölgelerde hatlar tamamen güvenli güzergahlardan geçirilir.
 - **Dinamik Zikzak Rotalama ve Tekrar Etmeyen 10 Yıllık Küresel Döngüler:** Bir hat dağ tepesindeki bir park merkezine çıktığında geri dönmek yerine dağın diğer yamacından inerek o bölgenin ana hatlarına bağlanır ve dinamik bir zikzak akışı oluşturur. 10 yıllık bir dünya turunu tamamlamak aynı rotayı tekrarlamak anlamına gelmez; sistem sonraki 10 yıllık döngüler için otomatik olarak yeni hatlar atar ve sakinler yeni bir park noktası seçtiğinde rotayı otomatik olarak güncelleyip değiştirir.
 - **Doğa Yürüyüşleri ve Gezintiler İçin Kişisel Robot Koruması:** Park merkezleri çevresinde yürüyüşe veya dağ gezintisine çıktığınızda ev robotunuz güvenliğiniz için size eşlik eder. Mühendisler bu robotlara, yürüyüş yolları boyunca yerleştirilen küçük kablosuz çanaklardan sürekli şarj olan süperkapasitörler veya güvenli bataryalar takabilir.
--
+
 ### 🔹 Mühendislik, Sosyal ve İnsani Güncellemeler (Bölüm 2) — 13 Aralık 2026
 
 - **Bölgesel Villa Mağazaları ve Dron ile Anında Villa Teslimatı:** Her bölgede villa mağazaları bulunacaktır. Bir villa arızalanırsa veya aile üyeleri ayrılmak isterse, ağır kargo dronu en yakın mağazadan yeni bir villayı hemen hatta getirir, mevcut villaya bağlar ve geçiş kapılarını açarak eşyalarla birlikte kolayca ayrılmalarını sağlar.
@@ -158,7 +158,7 @@
 - **Sosyal Toplantılarda Canlı Çeviri Kulaklıkları:** Farklı dilleri konuşan insanlar bir araya geldiğinde kablosuz kulaklıklar konuşmaları anında canlı olarak çevirir.
 - **Masum Yetiştirilme, Çocukluk Arkadaşlıkları ve Doğal Evlilik Uyumu:** Masumiyetle büyüyen çocukların çevrimiçi arkadaşlıkları gelecekte evliliğe dönüşebilir; yeni evliler yıllarca baskısız ve neşeli bir birliktelik yaşar, zamanı geldiğinde yalnızca gelinin annesi kızına rehberlik eder.
 - **Saygın Vefat Protokolü, Son Mesajlar, Gizli Defin ve Organ Bağışı:** Kişi vefatından önce yakınlarına iletilecek son mesajlar bırakabilir ve mezar taşı ya da gizli defin seçeneğini belirleyebilir. Vefat sonrası iki robot, dışarıdan sıradan bir villa gibi görünen mobil üniteyle cenazeyi gizlilik içinde defne götürür; isteyenler organlarını da bağışlayabilir.
--
+
 
 ## 📜 Açık Kaynak Lisansı
 
