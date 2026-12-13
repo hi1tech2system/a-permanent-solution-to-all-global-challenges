@@ -10,7 +10,7 @@
 
 <h2>🚀 البوابة المباشرة والفيديو التوضيحي</h2>
 <ul>
-  <li>🗳 <strong>بوابة الاستفتاء العالمي والهندسة:</strong> <a href=https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec">انقر هنا لمراجعة التصاميم الهندسية والتصويت وتقديم المقترحات</a></li>
+  <li>🗳 <strong>بوابة الاستفتاء العالمي والهندسة:</strong> <a href="https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec">انقر هنا لمراجعة التصاميم الهندسية والتصويت وتقديم المقترحات</a></li>
   <li>🎥 <strong>الفيديو التوضيحي والنموذج الأولي المرئي:</strong> <a href="https://youtu.be/h8Z4ZBO9JjI?si=ucp168lF7Yzq9XGu">شاهد النظام الحديث على يوتيوب</a></li>
 </ul>
 
