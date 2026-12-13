@@ -8,8 +8,8 @@
 
 ## 🚀 Portal en vivo y video conceptual
 
-- 🗳 **Portal Global de Referéndum e Ingeniería:** [Haga clic aquí para explorar los diseños de ingeniería, votar y enviar propuestas](#)
-- 🎥 **Video conceptual y prototipo visual:** [Ver El Sistema Moderno en YouTube](#)
+- 🗳 **Portal Global de Referéndum e Ingeniería:** [Haga clic aquí para explorar los diseños de ingeniería, votar y enviar propuestas](https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec)
+- 🎥 **Video conceptual y prototipo visual:** [Ver El Sistema Moderno en YouTube](https://youtu.be/h8Z4ZBO9JjI?si=Aj8z4_t3n4p-EnFS)
 
 ## Antecedentes históricos y principios fundamentales
 
@@ -112,6 +112,7 @@ Liberado al Dominio Público — gratuito para que todo ser humano en la Tierra 
 
 ## 📖 Lea el artículo completo ilustrado en Medium y únase al debate
 
-🔗 **El Sistema Moderno (Plan Maestro) — Leer en Medium**
+🔗 **El Sistema Moderno (Plan Maestro) — Leer en Medium(https://medium.com/@fkusa78/sistema-jadeed-plano-maestro-una-sociedad-global-sin-dinero-en-efectivo-y-sin-contaminaci%C3%B3n-6ea2bcfcb9b8)**
 
-- ⚫🐍🤺 **Facebook del autor:** Haga clic aquí
+- ⚫🐍🤺 **Facebook del autor:** Haga clic aquí- ⚫️🐍🤺 **Writer's Official Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
+-
