@@ -1,0 +1,150 @@
+🌐 Lisez dans votre langue : [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
+
+🆕 **Dernière mise à jour :** 12 décembre 2026
+
+# Une solution permanente à tous les défis mondiaux — Le Système Moderne — Plan Directeur Complet
+
+**À jamais open-source pour toute l'humanité — sans brevets, sans profit, sans frontières et zéro pollution.**
+
+## 🚀 Portail en direct et vidéo conceptuelle
+
+- 🗳 **Portail Mondial de Référendum et d'Ingénierie :** [Cliquez ici pour explorer les conceptions techniques, voter et soumettre des propositions](https://script.google.com/macros/s/AKfycbwY4lfP7xeE-BCn7SKSS21sT5L4KQKlGb8da5ZYnGSjr59Kk7zwTp-PYKoK6AZXr_2u1A/exec)
+- 🎥 **Vidéo conceptuelle et prototype visuel :** [Regarder Le Système Moderne sur YouTube](https://youtu.be/h8Z4ZBO9JjI?si=Aj8z4_t3n4p-EnFS)
+
+## Contexte historique et principes fondamentaux
+
+- **Origine :** Ce concept a été initialement rédigé et publié il y a seize ans (en 2010) sur des pages Facebook ; et seize ans auparavant, la vision initiale reposait principalement sur des lignes ferroviaires à courant continu (CC).
+- **Piliers fondamentaux :** Concept open-source • Construction volontaire à capital zéro • Zéro pollution • Systèmes d'énergie sans fil et de secours • Routage anonyme • Économie sans espèces avec quotas numériques.
+
+## Section 1 : Voie magnétique, pipelines souterrains et villas mobiles
+
+### 1. Voie magnétique chauffée mondiale unique (env. 7,1 à 7,6 millions de km)
+
+- **Voie unique chauffée :** Au lieu des anciennes voies à plusieurs niveaux (5+3) et des wagons suspendus en forme de losange, cette conception mise à jour utilise une seule voie magnétique chauffée qui fait fondre la neige instantanément au contact, réduisant la construction totale des voies de plus de 90 %.
+- **Priorité aux itinéraires naturels et montagneux :** La plupart des voies résidentielles traversent des chaînes de montagnes, des sommets enneigés, des vallées verdoyantes, des rivières et passent au-dessus des nuages, permettant aux villas entièrement vitrées de voyager en toute sécurité et dans un confort absolu sous la pluie, la neige, le brouillard et les nuits étoilées.
+- **Voies agricoles (espacement de 3 km) et boucles de retournement tous les 50 km :** Des voies magnétiques simples sont posées à intervalles de 3 km à travers les champs agricoles, avec des boucles de retournement croisées tous les 50 km pour un changement de ligne fluide des villas de fret et des robots agricoles.
+
+### 2. Canal souterrain à cinq conduites et lignes à courant continu (CC) de 12 V
+
+- **Cinq conduites intégrées :** Directement sous la voie unique passe un canal protégé contenant : (1) l'eau propre, (2) les eaux usées, (3) le biogaz, (4) la ligne des paraboles d'énergie naturelle (solaire, éolienne, houlomotrice et énergie de la foudre) et (5) la ligne des paraboles de stations de secours ainsi que des câbles à fibres optiques blindés.
+- **Lignes continues de 12 V CC :** Des lignes d'alimentation de 12 V en courant continu longent toute la voie pour faire fonctionner l'éclairage domestique, le chauffage et les capteurs 24h/24 et 7j/7.
+
+### 3. Villas mobiles panoramiques, espacement de 100–250 mètres et systèmes climatiques intelligents
+
+- **Tour du monde de dix ans :** Les villas mobiles panoramiques en verre à deux étages (dotées d'un salon ouvert sur le toit avec canapés et garde-corps vitrés de protection) voyagent selon un cycle mondial de 10 ans (avec un séjour maximum de 4 jours au même endroit sur des voies latérales dédiées).
+- **Protocole d'espacement de 100–250 mètres :** Une distance de 100 à 250 mètres est maintenue entre les villas sur la ligne principale (et de 50 à 150 mètres sur les voies de stationnement) afin de garantir une intimité totale, une vue dégagée, un espace aérien sûr pour les drones, une portée optimale de transmission d'énergie et un freinage sans accident.
+- **Paraboles intelligentes sur la voie (6 à 12 pouces) :** Les paraboles sans fil intégrées le long de la voie sont activées par des capteurs uniquement lorsqu'une villa passe directement au-dessus d'elles et s'éteignent immédiatement après son passage.
+- **Chauffage individuel au graphène des sièges et des lits, chauffages eau-air et auvent transparent chauffé :** Chaque canapé et chaque lit à l'intérieur de la villa et sur le toit est équipé de couches chauffantes ultra-fines et flexibles en feuille de nanographène, offrant un contrôle indépendant de la température pour chaque place du canapé, chaque lit simple et les moitiés gauche et droite des lits doubles. Des chauffages intelligents sans pales à eau-air à l'intérieur et sur le toit dirigent vers vous un air chaud confortable à l'humidité équilibrée, guidés par des capteurs infrarouges qui suivent les personnes sur le toit ouvert. En cas de pluie ou de chute de neige, un auvent parapluie se déploie automatiquement et se verrouille en place ; il peut également passer en mode entièrement transparent, permettant aux résidents de se détendre dans le salon sur le toit et de profiter de vues panoramiques même par moins 50 degrés Celsius.
+- **Verre intelligent invisible avec nanographène, infrarouge et ultrasons :** Au lieu de fils chauffants visibles, les quatre murs de verre de la villa et les garde-corps vitrés du toit utilisent un revêtement conducteur invisible en nanographène, un balayage laser infrarouge de faible puissance et une technologie de micro-vibrations ultrasoniques. Le système détecte automatiquement la direction de votre regard (ou peut être réglé manuellement pour n'importe quel côté), évaporant instantanément la neige, la glace et la condensation pour garder le verre parfaitement limpide.
+- **Ascenseur capsule intelligent, accouplement des villas et sécurité sur les pentes jusqu'à 25 degrés :** Un coin de la villa abrite un ascenseur capsule en verre pour une personne avec porte coulissante sur le toit, tandis que le coin opposé dispose d'une échelle pliante argentée d'urgence. Tout en avançant en douceur sur la voie sans s'arrêter, les villas des membres de la famille et des amis peuvent s'accoupler en toute sécurité — tant au niveau du toit que par des portes principales communicantes — permettant aux proches de circuler librement entre les villas, de se réunir et aux enfants de jouer en sécurité (tandis que de spacieux centres de rassemblement social sont utilisés pour les grandes fêtes familiales et les événements communautaires). Sur les pentes raides allant jusqu'à 25 degrés, des vérins hydrauliques sous la villa maintiennent la maison à l'horizontale, les portes vitrées du toit se verrouillent automatiquement et les chariots alimentaires tout-temps poursuivent les livraisons.
+
+## Section 2 : Drones compagnons biplaces, réseau de tours de montagne et internet à trois niveaux
+
+### 1. Drone compagnon biplace et protection à 360 degrés
+
+- **Vols de routine et évacuation d'urgence :** Un drone biplace stationné sur le toit de chaque villa effectue des vols panoramiques par temps clair, transporte les résidents vers les centres de services ou les bâtiments communautaires et assure les évacuations d'urgence, en suivant automatiquement sa villa d'origine via les cartes en direct des centres de données.
+- **Paraboles intégrées sur quatre côtés (360 degrés) et grille chauffante anti-oiseaux :** Des paraboles plates montées sur les quatre côtés et sous le drone reçoivent une alimentation prioritaire d'une parabole rotative située sur le toit de la villa. Des grilles de protection des hélices avec résistances chauffantes automatiques empêchent les blessures aux oiseaux et le givrage, tandis que des systèmes radar et laser évitent les collisions dans le brouillard dense ou les nuages.
+
+### 2. Réseau de tours de montagne (5–20 km) et système de relais universel
+
+- **Redirection de l'énergie en une milliseconde pour protéger les oiseaux :** Des tours sans fil installées de sommet en sommet à des intervalles de 5 à 20 km transmettent l'énergie en ligne droite ; si un oiseau entre dans la trajectoire du faisceau, le flux d'énergie est redirigé via les sommets adjacents gauche ou droit en 1 milliseconde.
+- **Transmission à la demande et relais universel :** Les paraboles supérieures des tours ne s'activent que lorsqu'un drone en approche envoie un signal vers l'avant. Chaque villa, drone, module de fret et robot agricole est équipé de paraboles relais pour transmettre l'énergie et les données vers l'avant par sauts de 100 à 250 mètres.
+
+### 3. Internet auto-réparateur à trois niveaux et sécurité biométrique
+
+- **Niveau 1 :** L'internet ultra-rapide est transmis à l'intérieur des faisceaux d'énergie sans fil, ce qui signifie que les données voyagent directement le long des faisceaux de puissance eux-mêmes.
+- **Niveau 2 :** Des câbles à fibres optiques blindés posés sous la voie relient tous les centres de données régionaux et centraux.
+- **Niveau 3 :** L'IA locale maintient un contrôle autonome lors de brèves interruptions de signal, tandis que les centres de données miroirs situés dans les régions enneigées, les déserts et les tours sont strictement sécurisés par authentification biométrique (iris, voix et empreintes digitales) des ingénieurs agréés.
+
+### 4. Double logistique, centres de services géographiques et usines sans humains
+
+- **Drones alimentaires et villas de fret sur voie :** Les produits agricoles frais sont livrés à l'échelle internationale par des drones cargos chauffés tout-temps, tandis que les vêtements, chaussures et autres marchandises voyagent à l'intérieur de villas de fret le long de la voie magnétique afin de libérer l'espace aérien.
+## Section 3 : Agriculture robotisée sans batteries, élevage intelligent et restauration des terres
+
+### 1. Robots agricoles à supercondensateurs (agriculture sans batteries)
+
+- Les batteries chimiques et les poteaux dans les champs agricoles sont totalement éliminés. Les robots agricoles sur chenilles fonctionnent grâce à des supercondensateurs propres, recevant de l'énergie sans fil depuis des paraboles bidirectionnelles le long des lignes de champs (espacées de 3 km) et des drones de surveillance aériens — effectuant de manière entièrement automatisée le labour, le désherbage, le semis, l'irrigation et la récolte.
+
+### 2. Fermes solaires intelligentes et recyclage de l'urée
+
+- Les fermes alimentées à l'énergie solaire sont équipées de boucles d'oreilles numériques, d'un suivi de santé en 3D, d'une traite robotisée automatisée (34,8 litres par minute) et d'un stockage frigorifique en bordure de voie à 4 °C. Les déchets d'élevage sont transformés en engrais et en biogaz via un pipeline souterrain de recyclage de l'urée.
+
+### 3. Restauration des terres stériles et parcs de montagne
+
+- Les terres arides, salines et gorgées d'eau sont restaurées à l'aide de couches de gravier, de sable et de terre végétale fertile de 2 à 4 pieds d'épaisseur pour faire pousser des forêts productrices d'oxygène et des parcs sécurisés pour enfants.
+- **Parcs de montagne :** Des jardins publics et des parcs verdoyants seront aménagés à travers les chaînes de montagnes et les vallées partout où cela est géographiquement possible pour les résidents et les voyageurs.
+
+## Section 4 : Bâtiment communautaire, famille, vie privée et justice sociale
+
+### 1. Bâtiment polyvalent communautaire, de stationnement et de loisirs (six murs et cinq sections)
+
+- Comprend des ascenseurs internes ultrarapides pour passagers, un élévateur externe à sens unique pour l'accostage des camions, des escaliers arrière en béton pour l'exercice quotidien et l'évacuation d'urgence, un parking automobile, des rayons commerciaux (vêtements, chaussures, cosmétiques), des aires de jeux pour enfants et des centres de loisirs pour adultes.
+- **Sections 1 à 4 :** Unités résidentielles familiales séparées et salles sociales pour les femmes, les hommes et les familles.
+- **Cinquième étage ou Section 5 :** Les citoyens transgenres voyagent dans des villas mobiles comme tout le monde plutôt que d'y résider en permanence ; cependant, le cinquième étage offre un espace salon confortable et respectueux pour se détendre seul ou en famille, ainsi que des zones sportives séparées pour les hommes et les femmes divisées par des cloisons internes d'intimité.
+
+### 2. Choix du conjoint, mariage et soins de maternité
+
+- Mise en relation transparente avec des profils comportementaux vérifiés par des conseillers et des dossiers de divorce neutres.
+- En cas de deuxième, troisième ou quatrième mariage (avec le consentement de la première épouse), des villas mobiles séparées et accouplables sont fournies sur la voie, préservant à la fois l'intimité personnelle et la proximité familiale.
+- Suivi médical et psychologique confidentiel, accompagné de tests ADN et hormonaux pendant la grossesse, ainsi que des options de vie indépendante pour les adultes.
+
+### 3. Protection de la jeunesse, rideaux d'intimité dans la chambre et justice sociale
+
+- Interdiction totale des cigarettes, de l'alcool et des stupéfiants. Le système comprend un espace dédié sur le toit pour les adultes après le coucher des enfants, des casiers frigorifiques verrouillés par code PIN et un robot protecteur d'enfants.
+- **Rideau d'intimité dans la chambre et commande vocale d'urgence :** Sur votre ordre, un robot appuie sur un bouton mural pour abaisser un rideau physique d'intimité devant la caméra de la chambre et verrouiller la porte ; en cas de cri ou d'appel à l'aide, le rideau se relève automatiquement et les voisins ainsi que les services d'urgence reçoivent une alerte.
+- **Justice sociale (strictement sur demande personnelle) :** Un comité en ligne de conseil psychologique composé de 5 à 10 membres examine les déclarations des parties, des témoins et les journaux des robots, puis soumet son rapport à un collège de juges pour un verdict strictement conforme à la loi.
+
+## Section 5 : Vote biométrique triple, déploiement en six mois et protocoles spéciaux pour les citoyens
+
+### 1. Vote téléphonique obligatoire et mot de passe public ouvert
+
+- Chaque fois qu'une règle ou politique du système doit être mise à jour — comme modifier la durée maximale de séjour dans un lieu prisé de 4 jours à 1 ou 2 jours — tous les citoyens adultes votent par téléphone via la voix, l'empreinte du pouce et le scan de l'iris parmi trois options : Oui, Non et Je ne sais pas. Si « Je ne sais pas » l'emporte, la politique reste rejetée pendant que le système publie des vidéos explicatives dans toutes les langues (y compris la langue des signes) pour le débat public et un nouveau vote. Le mot de passe maître du système reste publiquement ouvert afin d'empêcher toute modification cachée.
+
+### 2. Mise en œuvre mondiale progressive en six mois
+
+- **Mois 1–2 :** Les ingénieurs principaux calculent les matériaux et forment le personnel ; des vidéos explicatives et des formulaires d'inscription sont publiés avec une fenêtre de deux mois pour recueillir les commentaires du public et les propositions d'amélioration.
+- **Mois 3–4 :** Les relevés géologiques mondiaux et les données de fabrication constituent la base de données de l'offre et de la demande.
+- **Mois 5–6 :** La distribution des semences adaptées aux sols, la production en usine et l'affectation des volontaires selon leurs compétences passent en automatisation complète.
+- **Après six mois :** Le système est lancé en tant que société volontaire 100 % sans espèces.
+
+### 3. Annulation des dettes, protection des femmes et des enfants et politique pour les non-participants
+
+- Annulation immédiate de toutes les dettes et intérêts de l'ancien système dès l'inscription.
+- Les femmes et les enfants ne sont jamais entravés, même si les hommes refusent d'adhérer ; grâce à l'option d'aide d'urgence, ils sont relogés en toute sécurité dans des sanctuaires protégés situés dans des régions reculées.
+- Les hommes qui choisissent de rester en dehors du système ne peuvent utiliser ni les villas mobiles ni les voies publiques ; ils peuvent rester dans leur logement actuel et recevoir un quota alimentaire via des drones automatisés, ou demander une parcelle de terre de taille familiale pour pratiquer une agriculture indépendante.
+
+### 4. Bus médicaux de luxe temporaires et soins spéciaux pour les personnes handicapées et les personnes âgées
+
+- **Exemption totale et soutien dédié :** Toutes les personnes en situation de handicap sont entièrement exemptées de toute obligation ou travail et bénéficient gratuitement de facilités de voyage et d'hébergement avec chauffeurs personnels.
+- **Bus médicaux de luxe et circuits touristiques :** Jusqu'à l'achèvement du réseau de villas mobiles, les personnes âgées et les personnes lourdement handicapées peuvent voyager à bord de bus médicaux spécialisés à une vitesse confortable de 10 km/h, profitant de visites touristiques, de centres de santé en montagne et d'une vie sociale conviviale.
+- **Hébergement à l'hôtel et surveillance médicale 24h/24 et 7j/7 :** Des séjours dans des hôtels haut de gamme sont organisés durant les circuits, tandis que des infirmières qualifiées et des médecins spécialistes restent de garde 24h/24 et 7j/7 aussi bien dans les bus que dans les hôtels pour assurer des soins continus et un suivi médical.
+- **Équipements des bus et lien vidéo direct avec la famille :** Les bus sont équipés de canapés-lits, de salles de bains privatives, de toits panoramiques en verre, de systèmes d'alimentation en oxygène et de repas complets. De plus, des caméras modernes et des écrans vidéo en direct à chaque siège permettent aux passagers de rester en appel vidéo direct avec leur famille et leurs enfants à tout moment.
+## 🆕 Mises à jour d'ingénierie et journal des modifications — 11 décembre 2026
+
+- **Paraboles de montagne tout-temps, paratonnerres et amplification adaptative de puissance :** Toutes les paraboles de puissance sans fil installées de sommet en sommet sont dotées d'éléments chauffants intégrés en nanographène, de revêtements anti-neige et de micro-vibrations ultrasoniques pour empêcher le givrage. Des bandes micro-ondes pénétrant les intempéries et une amplification adaptative automatique de puissance garantissent une transmission ininterrompue de l'énergie et du signal même lors de violentes tempêtes de neige. De plus, un haut paratonnerre en cuivre monté au sommet de chaque tour de montagne intercepte la foudre loin des paraboles, isole les circuits sensibles en 1 milliseconde en redirigeant le flux d'énergie via les sommets voisins et achemine en toute sécurité l'énergie captée vers la ligne souterraine de paraboles d'énergie naturelle.
+- **Pont de toit antidérapant et auto-chauffant :** Si de la neige tombe sur le toit ouvert d'une villa alors que l'auvent est fermé, une grille chauffante en nanographène sous le revêtement la fait fondre automatiquement au contact. Des canaux de drainage périmétriques chauffés évacuent en toute sécurité l'eau de fonte loin des parois vitrées de la villa, tandis qu'une surface antidérapante micro-texturée garantit une marche sûre par tous les temps.
+- **Auvent intelligent hydraulique intégré au châssis et mât paratonnerre rétractable :** Les vérins hydrauliques télescopiques de l'auvent intelligent transparent sont intégrés directement dans le châssis principal de la villa, éliminant le besoin de loquets mécaniques d'angle séparés. Lorsque des nuages d'orage s'accumulent avant le début de la pluie, les vérins de l'auvent restent repliés tandis que son mât central s'élève hydrauliquement comme une tour paratonnerre — interceptant la foudre en toute sécurité et la mettant à la terre à travers le châssis vers la ligne électrique souterraine, garantissant une sécurité totale aux personnes sur le toit. Dès que la pluie ou la neige commence, les vérins s'étendent de 1 à 2 pieds au-delà des murs de la villa pour protéger le verre de l'eau et de la neige ; les résidents peuvent lever ou abaisser l'auvent pour ventiler, le déployer partiellement pour ombrager uniquement le coin salon avec canapés, ou le replier automatiquement le long des parois du toit par vent fort, le dissimulant entièrement sous un couvercle affleurant dans un compartiment caché derrière l'ascenseur capsule lorsqu'il est fermé.
+- **Hangar rétractable sous le toit pour le drone biplace :** Au lieu de rester stationné sur le toit ouvert, le drone compagnon biplace replie ses bras d'hélice après l'atterrissage et descend via une plateforme élévatrice hydraulique dans un hangar dissimulé sous le toit, sous la porte coulissante de la toiture, laissant le toit entièrement dégagé et protégeant le drone des intempéries jusqu'à son prochain vol.
+- **Livraison de repas par drone via trappe magnétique hermétique :** Lors de la livraison de repas à une villa en mouvement, le drone alimentaire synchronise précisément sa vitesse avec celle de la villa et arrime sa boîte thermique sur une trappe magnétique hermétique sur le toit, d'où le robot domestique récupère et sert les plats en toute sécurité.
+- **Visage de robot plein écran et 4 à 6 écrans en verre transparent sur pied :** Pour la communication en direct, le visage du robot domestique se transforme en un écran vidéo plein écran pendant les appels, et le robot peut placer 4 à 6 écrans en verre transparent légers et sans fil (avec projection en direct sur verre intelligent) autour du salon sur le toit afin que les membres de la famille et les amis apparaissent grandeur nature et d'une netteté cristalline, comme s'ils étaient assis juste à côté de vous.
+
+### 🔹 Mise à jour de la Section 2 — 11 décembre 2026
+
+- **Ponts maritimes multivoies en eaux peu profondes et ferries au biogaz à trois ponts pour les villas en eaux profondes :** Pour relier tous les continents en un cycle mondial unique de 10 ans à travers les étendues marines peu profondes (20 à 30 mètres de profondeur) où les îles sont proches les unes des autres — comme la chaîne d'îles reliant l'Asie à l'Australie (avec des portées d'environ 150 km) et la traversée nord reliant l'Europe à l'Amérique du Nord via l'Islande et le Groenland — des ponts maritimes multivoies seront construits. La pose de plusieurs voies magnétiques parallèles sur ces ponts permet à un grand nombre de villas de traverser simultanément sans s'arrêter. À l'inverse, dans les eaux océaniques profondes où la construction de ponts est impossible (comme entre l'Australie et la Nouvelle-Zélande ou à travers les océans ouverts), d'immenses ferries maritimes à trois ponts propulsés au biogaz propre issu du réseau mondial de pipelines souterrains de biogaz opéreront en continu. Les villas mobiles roulent directement des voies portuaires vers les premier, deuxième et troisième ponts du ferry, et dès le déchargement en Nouvelle-Zélande ou au port de destination, le ferry embarque les villas en attente pour le voyage de retour.
+- **Ferries de pêche automatisés au biogaz, surgélation rapide et livraison internationale par drones :** Pour une pêche robotisée durable dans les océans, des ferries robotisés automatisés écologiques similaires propulsés au biogaz opéreront en mer. À l'aide de capteurs intelligents et de systèmes de capture robotisée sélective, ces navires ne capturent que les poissons adultes ciblés sans nuire aux juvéniles ni aux espèces marines protégées, plaçant immédiatement les prises dans des chambres de surgélation à bord et au port, d'où des drones cargos chauffés tout-temps livrent les produits de la mer frais directement aux centres culinaires internationaux du monde entier.
+- **Service automatisé de collecte et de livraison de blanchisserie par drones :** Chaque fois que le robot domestique détecte que le panier à linge est plein, il envoie automatiquement un signal au centre de services de blanchisserie le plus proche pour dépêcher un drone de service. En synchronisant sa vitesse avec la villa en mouvement, le drone récupère le sac à linge par la trappe magnétique du toit, le transporte au centre de services pour le lavage, le séchage thermique et la désinfection, puis ramène les vêtements propres à la villa, où le robot domestique les réceptionne et les suspend directement dans votre armoire.
+- **Construction de ponts montagneux et sous-marins résistants aux séismes par des robots constructeurs de type crabe :** Au lieu de travailleurs humains et de plongeurs en eaux profondes, des robots constructeurs amphibies et étanches ressemblant à des crabes érigeront toutes les poutres, piles et structures de ponts sur les pentes montagneuses escarpées et les fonds marins peu profonds (20 à 30 mètres de profondeur). Des drones cargos lourds et des véhicules sous-marins sans pilote déploient ces robots aux coordonnées cibles, où chaque machine ancre d'abord fermement ses six ou huit pattes mécaniques dans la roche ou le fond marin pour une stabilité totale sur les pentes raides ou dans les courants océaniques. Puisant de l'énergie sans fil auprès des paraboles de montagne voisines ou de bouées relais flottantes en surface, la foreuse centrale du robot creuse des puits de fondation profonds, installe des armatures flexibles en acier inoxydable et coule du béton anti-lessivage pour achever les piles. Toutes les piles, ponts et voies magnétiques sont conçus pour résister à 100 % aux tremblements de terre, équipés d'amortisseurs, de joints de dilatation flexibles et de capteurs d'alerte précoce qui ralentissent automatiquement la circulation des villas quelques secondes avant l'arrivée des ondes sismiques.
+
+### 🔹 Mise à jour de la Section 5 — 12 décembre 2026
+
+- **Lancement officiel de la construction après six mois et transition depuis l'ancien système :** Après l'achèvement de l'étude géologique mondiale et de l'inscription volontaire sur six mois, la sortie de l'ancien système financier s'achève et la construction pratique commence officiellement. Des usines robotisées destinées à fabriquer des villas mobiles et des voies magnétiques sont implantées dans chaque région, où le personnel masculin travaille avec un jour de repos hebdomadaire obligatoire, tandis que les femmes participent volontairement à des tâches légères telles que l'informatique, la cuisine, la blanchisserie et la garde d'enfants. Au lieu de fabriquer de nouveaux bus pour transporter les travailleurs, les bus existants sont utilisés et les voitures mises à disposition volontairement sont déployées via une application partagée de transport et de livraison. Pendant ce temps, les personnes âgées, malades et handicapées partent en avance pour des tours du monde à bord de bus médicaux de luxe, où elles peuvent également suivre l'avancement des travaux en direct sur des écrans. La construction débute par les voies de montagne et les paraboles d'énergie verte, suivies des voies agricoles et des entrepôts, et s'achève par la pose de voies urbaines à la place des maisons situées sur le tracé — en donnant la priorité au relogement des personnes âgées, des femmes et des enfants dans des villas mobiles — tandis que les anciennes villes sont transformées en terres agricoles, leurs gravats de construction servent à ériger des digues anti-inondation le long des rivières, et la vieille ferraille ainsi que les automobiles sont recyclées dans le nouveau système.
+
+## 📜 Licence Open-Source
+
+Placé dans le Domaine Public — libre pour chaque être humain sur Terre de construire, améliorer et distribuer sans aucun brevet ni profit commercial.
+
+## 📖 Lisez l'article complet illustré sur Medium et rejoignez la discussion
+
+🔗 **[Le Système Moderne (Plan Directeur) — Lire sur Medium]((https://medium.com/@fkusa78/syst%C3%A8me-jadeed-plan-directeur-une-soci%C3%A9t%C3%A9-mondiale-sans-argent-liquide-et-sans-pollution-5ed31cdbabe8)**
+[Cliquez ici](ASLI_FB_LINK)
+- ⚫️🐍🤺 **Writer's Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
