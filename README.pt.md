@@ -149,7 +149,7 @@
 - **Trilhos de Montanha ao Ar Livre (Zero Túneis) e Proteção contra Enchentes e Deslizamentos:** Nenhum túnel será escavado em lugar algum; todos os trilhos permanecem 100% ao ar livre. Os trilhos construídos ao longo de riachos e rios de montanha têm altura e resistência extremas para que enchentes severas, avalanches de pedras ou trombas d'água (cloudbursts) não alcancem o trilho nem danifiquem os pilares, com rotas seguras em áreas sujeitas a deslizamentos de terra.
 - **Roteamento em Zigue-Zague e Ciclos Globais Não Repetitivos de 10 Anos:** Quando um trilho sobe até um hub de estacionamento no topo de uma montanha, ele desce pelo lado oposto para se conectar aos trilhos principais daquela região, criando um fluxo dinâmico em zigue-zague. Ao completar um ciclo global de 10 anos, o sistema seleciona automaticamente novos trilhos para os ciclos seguintes e atualiza ou alterna as rotas sempre que os moradores escolherem um novo local para estacionar.
 - **Escolta de Robô Pessoal para Caminhadas e Aventuras:** Sempre que você sair para caminhar ou fazer trilhas de aventura ao redor dos hubs de estacionamento, seu robô doméstico o acompanhará para sua segurança. Os engenheiros podem equipá-los com supercapacitores ou baterias seguras que são recarregadas sem fio por pequenas antenas instaladas ao longo das trilhas.
--
+
 ### 🔹 Atualizações de Engenharia, Sociais e Humanitárias (Parte 2) — 13 de dezembro de 2026
 
 - **Lojas Regionais de Vilas e Entrega Rápida por Drone:** Cada região contará com lojas de vilas. Se uma vila apresentar defeito ou familiares desejarem se separar, um drone de carga pesada entrega imediatamente uma nova vila no trilho, acoplando-se à antiga e abrindo as portas internas para a mudança.
@@ -158,7 +158,7 @@
 - **Fones de Tradução ao Vivo em Encontros Sociais:** Fones sem fio fornecem tradução simultânea instantânea em encontros com pessoas de diferentes idiomas.
 - **Criação Inocente, Amizades de Infância e Harmonia Conjugal:** Crianças crescem com pura inocência e amizades de infância online podem virar casamento. Os recém-casados convivem sem pressa por anos se desejarem, cabendo apenas à mãe da noiva orientar a filha no momento certo.
 - **Protocolo Digno de Fim de Vida, Mensagens Finais, Sepultamento Anônimo e Doação de Órgãos:** É possível deixar mensagens póstumas e escolher entre lápide ou sepultamento anônimo sigiloso. Dois robôs realizam o traslado em uma unidade idêntica por fora a uma vila comum, e quem desejar pode doar seus órgãos.
--
+
 
 ## 📜 Licença de Código Aberto
 
