@@ -232,7 +232,7 @@
 
 --------
   
-  <li>🤺🐍🌑 <strong>مصنف کا فیس بک:</strong> <a href="https://www.facebook.com/share/v/1CXwgg7Wzm/"> hi naدیکھیں</a></li>
+  <li>🤺🐍🌑 <strong>مصنف کا فیس بک:</strong> <a href="https://www.facebook.com/share/v/1CXwgg7Wzm/"> na hi دیکھیں</a></li>
 </ul>
 
 </div>
