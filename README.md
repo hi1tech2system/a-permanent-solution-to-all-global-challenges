@@ -165,4 +165,15 @@ Dedicated to the Public Domain (**CC0 1.0 Universal**) — Free for every human 
 ## 📖 Read the Full Illustrated Article & Join the Discussion on Medium
 🔗 **[Jadeed System (Master Blueprint) — Read on Medium](https://medium.com/@fkusa78/jadeed-system-master-blueprint-a-zero-cash-zero-pollution-global-society-built-around-a-single-dbf455882e68)**
 
-- ⚫️🐍🤺 **Writer's Official Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
+🌐 Official Website
+
+English:
+Visit our official blog for complete articles, blueprints, and detailed system updates:
+👉 [Click Here to Visit Official Website](https://hitechjadeedsystem.blogspot.com/2026/12/a-permanent-solution-to-all-global.html)
+
+[Official Facebook Page link:](https://www.facebook.com/share/1HVM7qtzyK/)
+
+-------------
+
+
+- ⚫️🐍🤺 **Writer's Facebook:** [Connect on Facebook](https://www.facebook.com/share/v/1cGqeRkjSq/)
