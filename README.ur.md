@@ -220,6 +220,13 @@
 <h2>📜 اوپن سورس لائسنس</h2>
 <p>پبلک ڈومین کے لیے وقف — زمین کے ہر انسان کے لیے بغیر کسی پیٹنٹ یا منافع کے بنانے، بہتر کرنے اور شیئر کرنے کے لیے مفت۔</p>
 
+## 🌐 Official Website / بلاگ لنک
+مکمل مضامین اور تفصیلات پڑھنے کے لیے ہماری ویب سائٹ وزٹ کریں:
+👉 [یہاں کلک کریں - Jadeed System Blueprint](https://hitechjadeedsystem.blogspot.com/2026/12/blog-post.html)
+
+official Facebook page:
+(https://www.facebook.com/share/1DJqgsm6KA/)
+
 <h2>📖 میڈیم پر مکمل با تصویر مضمون پڑھیں اور بحث میں شامل ہوں</h2>
 <p>🔗 <a href="https://medium.com/@fkusa78/%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B3%D8%B3%D9%B9%D9%85-%D9%85%D8%A7%D8%B3%D9%B9%D8%B1-%D8%A8%D9%84%DB%8C%D9%88-%D9%BE%D8%B1%D9%86%D9%B9-jadeed-system-urdu-%D8%A7%DB%8C%DA%A9-%DB%81%DB%8C%D9%B9%DA%88-%D9%85%DB%8C%DA%AF%D9%84%DB%8C%D9%88-%D9%B9%D8%B1%DB%8C%DA%A9-%D9%85%D9%88%D8%A8%D8%A7%D8%A6%D9%84-%D8%B1%D9%88%D9%81-%D9%B9%D8%A7%D9%BE-%D9%88%D9%84%D8%A7%D8%B2-c30fb52242fa"><strong>جدید سسٹم (ماسٹر بلیو پرنٹ) — میڈیم پر پڑھیں</strong></a></p>
 <ul>
