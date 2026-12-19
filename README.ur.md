@@ -222,9 +222,9 @@
 
 ## 🌐 Official Website / بلاگ لنک
 مکمل مضامین اور تفصیلات پڑھنے کے لیے ہماری ویب سائٹ وزٹ کریں:
-👉 [یہاں کلک کریں - Jadeed System Blueprint](https://hitechjadeedsystem.blogspot.com/2026/12/blog-post.html)
+👈 [یہاں کلک کریں - Jadeed System Blueprint](https://hitechjadeedsystem.blogspot.com/2026/12/blog-post.html)
 
-👉[Official Facebook page](https://www.facebook.com/share/1DJqgsm6KA/)
+👈[Official Facebook page](https://www.facebook.com/share/1DJqgsm6KA/)
 
 <h2>📖 میڈیم پر مکمل با تصویر مضمون پڑھیں اور بحث میں شامل ہوں</h2>
 <p>🔗 <a href="https://medium.com/@fkusa78/%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B3%D8%B3%D9%B9%D9%85-%D9%85%D8%A7%D8%B3%D9%B9%D8%B1-%D8%A8%D9%84%DB%8C%D9%88-%D9%BE%D8%B1%D9%86%D9%B9-jadeed-system-urdu-%D8%A7%DB%8C%DA%A9-%DB%81%DB%8C%D9%B9%DA%88-%D9%85%DB%8C%DA%AF%D9%84%DB%8C%D9%88-%D9%B9%D8%B1%DB%8C%DA%A9-%D9%85%D9%88%D8%A8%D8%A7%D8%A6%D9%84-%D8%B1%D9%88%D9%81-%D9%B9%D8%A7%D9%BE-%D9%88%D9%84%D8%A7%D8%B2-c30fb52242fa"><strong>جدید سسٹم (ماسٹر بلیو پرنٹ) — میڈیم پر پڑھیں</strong></a></p>
@@ -232,7 +232,7 @@
 
 --------
   
-  <li>🤺🐍🌑 <strong>مصنف کا فیس بک:</strong> <a href="https://www.facebook.com/share/v/1CXwgg7Wzm/">دیکھیں</a></li>
+  <li>🤺🐍🌑 <strong>مصنف کا فیس بک:</strong> <a href="https://www.facebook.com/share/v/1CXwgg7Wzm/">دیکھیں na hi</a></li>
 </ul>
 
 </div>
