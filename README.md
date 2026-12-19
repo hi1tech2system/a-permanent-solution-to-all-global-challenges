@@ -171,9 +171,9 @@ English:
 Visit our official blog for complete articles, blueprints, and detailed system updates:
 👉 [Click Here to Visit Official Website](https://hitechjadeedsystem.blogspot.com/2026/12/a-permanent-solution-to-all-global.html)
 
-👉 Hi Tech Jadeed System[Official Facebook Page:](https://www.facebook.com/share/1HVM7qtzyK/)
+👉 Hi Tech Jadeed System [Official Facebook Page](https://www.facebook.com/share/1HVM7qtzyK/)
 
 -------------
 
 
-- ⚫️🐍🤺 **Writer's Facebook:** [Click here](https://www.facebook.com/share/v/1cGqeRkjSq/)
+- ⚫️🐍🤺 **Writer's Facebook** [Click here](https://www.facebook.com/share/v/1cGqeRkjSq/)
