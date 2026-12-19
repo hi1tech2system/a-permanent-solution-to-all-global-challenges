@@ -224,7 +224,7 @@
 مکمل مضامین اور تفصیلات پڑھنے کے لیے ہماری ویب سائٹ وزٹ کریں:
 👉 [یہاں کلک کریں - Jadeed System Blueprint](https://hitechjadeedsystem.blogspot.com/2026/12/blog-post.html)
 
-[Official Facebook page]
+Official Facebook page:
 https://www.facebook.com/share/1DJqgsm6KA/
 
 <h2>📖 میڈیم پر مکمل با تصویر مضمون پڑھیں اور بحث میں شامل ہوں</h2>
