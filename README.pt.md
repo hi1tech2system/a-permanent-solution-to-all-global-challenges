@@ -1,6 +1,6 @@
 🌐 Leia no seu idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última atualização:** 19 de dezembro de 2026
+🆕 **Última atualização:** 21 de dezembro de 2026
 
 # Uma Solução Permanente para Todos os Desafios Globais — O Sistema Moderno — Plano Diretor Completo
 
@@ -183,6 +183,10 @@ Por exemplo, assim que todos os cadastros forem concluídos após 6 meses — e 
 • Auditorias de Engenharia e Trilhos de Fábrica Fechados com Vidro: Engenheiros itinerantes inspecionarão a infraestrutura e as fábricas de manufatura em todos os centros. Trilhos dedicados passarão diretamente por dentro das fábricas de manufatura (que produzem vilas móveis, calçados e mercadorias) para que as crianças que viajam nas vilas possam assistir ao vivo como os produtos são feitos, fechados em vidro hermético para que nenhum odor químico tóxico ou fumaça jamais entre nas vilas.
 
 • Futura Votação Biométrica e Regra de Alteração de Políticas: Qualquer alteração futura de política será decidida por meio de votação por voz, impressão digital e leitura de íris entre três opções: Sim (Yes), Não (No) e Não Sei (I Don't Know). Por exemplo, se os cidadãos propuserem reduzir a estadia máxima em um local de 4 dias para 2 dias e "Não Sei" vencer, a alteração proposta permanece cancelada e a política existente (estadia de 4 dias) permanece inalterada.
+
+### 🔹 Instalações de Cozinha no Local em Três Turnos para Grandes Acampamentos de Construção (Atualização de 21 de dezembro de 2026)
+
+• Cozinhas dedicadas 24/7 nos acampamentos para equipes de turno: Nas principais zonas de construção onde forem instalados grandes acampamentos de trabalhadores, serão montadas cozinhas completas diretamente no local. Essas instalações prepararão refeições frescas três vezes ao dia para atender os engenheiros e construtores que trabalham nos turnos da manhã, tarde e noite, garantindo que cada equipe receba comida quente e nutritiva no horário certo, sem precisar sair do acampamento.
 
 ## 📜 Licença de Código Aberto
 
