@@ -1,6 +1,6 @@
 🌐 Lisez dans votre langue : [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Dernière mise à jour :** 19 décembre 2026
+🆕 **Dernière mise à jour :** 21 décembre 2026
 
 # Une solution permanente à tous les défis mondiaux — Le Système Moderne — Plan Directeur Complet
 
@@ -179,6 +179,11 @@ Par exemple, une fois toutes les inscriptions terminées après 6 mois — et qu
 • Audits d'ingénierie et voies d'usine vitrées : Des ingénieurs itinérants inspecteront les infrastructures et les usines de fabrication à travers les centres. Des voies dédiées traverseront directement les usines de fabrication (produisant des villas mobiles, des chaussures et des biens) afin que les enfants voyageant en villa puissent observer en direct comment les produits sont fabriqués, le tout enfermé dans un verre hermétique afin qu'aucune odeur chimique toxique ni fumée ne pénètre jamais dans les villas.
 
 • Futur vote biométrique et règle de modification des politiques : Toute modification future des politiques sera décidée par vote vocal, empreinte digitale et scan de l'iris selon trois options : Oui (Yes), Non (No) et Je ne sais pas (I Don't Know). Par exemple, si les citoyens proposent de réduire le séjour maximum dans un lieu de 4 jours à 2 jours et que « Je ne sais pas » l'emporte, la modification proposée reste annulée et la politique existante (séjour de 4 jours) demeure inchangée.
+
+### 🔹 Installations de Cuisine sur Site en Trois Équipes pour les Grands Camps de Construction (Mise à jour du 21 décembre 2026)
+
+• Cuisines de camp dédiées 24h/24 et 7j/7 pour les équipes en rotation : Dans les principales zones de construction où d'importants camps de travailleurs sont installés, des cuisines complètes seront aménagées directement sur place. Ces installations prépareront des repas frais trois fois par jour pour servir les ingénieurs et les bâtisseurs travaillant en équipes du matin, de l'après-midi et de nuit, garantissant ainsi à chaque équipe une nourriture chaude et nutritive à l'heure, sans avoir à quitter le camp.
+
 ## 📜 Licence Open-Source
 
 Placé dans le Domaine Public — libre pour chaque être humain sur Terre de construire, améliorer et distribuer sans aucun brevet ni profit commercial.
