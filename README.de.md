@@ -1,6 +1,6 @@
 🌐 In Ihrer Sprache lesen: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Letzte Aktualisierung:** 19. Dezember 2026
+🆕 **Letzte Aktualisierung:** 21. Dezember 2026
 
 # Eine dauerhafte Lösung für alle globalen Herausforderungen — Das Moderne System — Vollständiger Masterplan
 
@@ -184,6 +184,10 @@ Sobald beispielsweise nach 6 Monaten alle Registrierungen abgeschlossen sind –
 • Ingenieur-Audits & glasumschlossene Fabrikstrecken: Reisende Ingenieure werden Infrastrukturen und Produktionsfabriken in allen Zentren inspizieren. Spezielle Strecken führen direkt durch Produktionsfabriken (die mobile Villen, Schuhe und Güter herstellen), sodass Kinder, die in Villen reisen, live beobachten können, wie Produkte hergestellt werden; diese sind in luftdichtem Glas eingeschlossen, sodass niemals giftige chemische Gerüche oder Dämpfe in die Villen gelangen.
 
 • Zukünftige biometrische Abstimmung & Regel für Richtlinienänderungen: Jede zukünftige Richtlinienänderung wird per Sprach-, Fingerabdruck- und Iris-Scan-Abstimmung über drei Optionen entschieden: Ja (Yes), Nein (No) und Ich weiß nicht (I Don't Know). Wenn Bürger beispielsweise vorschlagen, die maximale Aufenthaltsdauer an einem Ort von 4 Tagen auf 2 Tage zu reduzieren, und „Ich weiß nicht“ gewinnt, bleibt die vorgeschlagene Änderung aufgehoben und die bestehende Richtlinie (4 Tage Aufenthalt) unverändert.
+
+### 🔹 Vor-Ort-Küchenanlagen im Drei-Schicht-Betrieb für große Baustellencamps (Aktualisierung vom 21. Dezember 2026)
+
+• Rund um die Uhr betriebene Camp-Küchen für Schichtteams: In großen Baugebieten, in denen umfangreiche Arbeiterlager eingerichtet werden, entstehen direkt vor Ort voll ausgestattete Großküchen. Diese Einrichtungen bereiten dreimal täglich frische Mahlzeiten zu, um Ingenieure und Bauarbeiter in der Früh-, Spät- und Nachtschicht zu versorgen – damit jedes Team pünktlich warmes, nahrhaftes Essen erhält, ohne das Camp verlassen zu müssen.
 
 ## 📜 Open-Source-Lizenz
 
