@@ -1,6 +1,6 @@
 🌐 Lisez dans votre langue : [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Dernière mise à jour :** 13 décembre 2026
+🆕 **Dernière mise à jour :** 19 décembre 2026
 
 # Une solution permanente à tous les défis mondiaux — Le Système Moderne — Plan Directeur Complet
 
@@ -158,6 +158,27 @@
 - **Protocole funéraire digne, derniers messages, sépulture anonyme et don d'organes :** Chacun peut enregistrer des messages transmis après son décès et choisir une pierre tombale ou une sépulture anonyme confidentielle. Deux robots transportent le défunt dans une unité ressemblant à une villa ordinaire en toute discrétion, et le don d'organes reste possible sur volontariat.
 -
 
+
+🆕 Mises à jour du 19 décembre 2026
+
+
+Dernière mise à jour — 19 décembre 2026 (Gestion après 6 mois, allocation transparente de la nourriture, soutien à la construction, télémédecine en direct et politique de vote biométrique)
+
+Par exemple, une fois toutes les inscriptions terminées après 6 mois — et que les administrateurs auront vérifié les données sur tous les citoyens inscrits, les réserves alimentaires disponibles et les matériaux de construction — la gestion pratique débutera selon le cadre suivant :
+
+• Allocation numérique transparente de la nourriture et des fournitures : Après 6 mois, les citoyens pourront consulter la disponibilité alimentaire quotidienne directement sur leur téléphone portable — en voyant clairement ce qui a été attribué pour eux et leur famille dans les magasins ou primeurs à proximité (comme 1 kg de lentilles, 1 kg de riz, 0,5 kg de poulet, 2 mangues ou 2 bananes). Leur sélection sera enregistrée sur leurs données mobiles et mise à jour dans la base de données centrale. Les citoyens sans téléphone portable peuvent se rendre directement dans les magasins pour choisir parmi les articles disponibles, et le commerçant enregistrera leur choix à l'aide de leur identifiant unique (Unique ID) — garantissant une consommation équilibrée sans aucun gaspillage.
+
+• Repas prêts à consommer, blanchisserie hebdomadaire et soutien en rations mensuelles pendant la construction : Jusqu'à ce que le système complet soit construit, si vous êtes occupé à travailler sur la construction du système et incapable de cuisiner à la maison, des repas fraîchement préparés (tels que petit-déjeuner, pain/roti, currys, riz, lentilles, légumes ou poulet) seront disponibles dans les hôtels à proximité avec des options de livraison à domicile. De même, si vous n'avez pas le temps de faire la lessive, des services de blanchisserie hebdomadaires seront disponibles auprès des laveries voisines. En outre, la direction organisera des livraisons hebdomadaires ou mensuelles de rations sèches à domicile — ou des options de retrait sur place — comprenant farine, ghee/huile, épices et autres produits essentiels, tandis que les fruits et légumes frais pourront être récupérés directement en magasin ou reçus étape par étape via la livraison à domicile et la livraison par drone.
+
+• Affectations basées sur les compétences et utilisation des véhicules inutilisés : Les administrateurs garantiront un accès équitable à la nourriture, au logement et aux soins de santé pour chacun, en attribuant des tâches en fonction du profil enregistré de chaque personne. Par exemple, un agriculteur qui travaillait auparavant seul pourra désormais bénéficier de 4 assistants ou d'un tracteur avec chauffeur. Les véhicules auparavant stationnés et inutilisés seront mis à contribution pour la distribution de nourriture, le transport de matériaux de construction pour bâtir le nouveau système et le déplacement efficace des personnes.
+
+• Enregistrement des chambres libres et hébergement des travailleurs : Lors de l'inscription, les citoyens enregistreront également toute chambre libre dans leur logement pour héberger les ingénieurs et travailleurs de la construction en visite, parallèlement aux arrangements de logement locaux ou aux campements dédiés aux travailleurs (tandis que les familles restent en sécurité chez elles). Chacun coopérera de tout cœur sachant qu'une fois la construction terminée, l'humanité sera définitivement libérée du labeur de l'ancien système.
+
+• Centres médicaux, soins en villa et télémédecine robotique en direct : Seuls les patients nécessitant des soins hospitaliers spécialisés seront admis dans les Centres Médicaux (Medical Hubs), tandis que tous les autres patients recevront médicaments et soins directement à l'intérieur de leurs villas mobiles. Les médecins et infirmiers hospitaliers des Centres Médicaux seront robotisés, tandis que les médecins et infirmiers voyageant dans des villas mobiles itinérantes pourront examiner les patients, consulter les rapports, donner des instructions aux robots ou administrer des traitements avant de poursuivre leur route (les médecins visiteurs suivants mettant à jour les dossiers médicaux). De plus, tout patient peut rester connecté avec son médecin préféré directement depuis sa villa : le robot médecin de la villa se connecte à ce médecin, affichant le visage en direct du médecin sur l'écran du robot du patient et le visage en direct du patient sur l'écran du robot à l'intérieur de la propre villa du médecin pour des consultations en temps réel et des ajustements d'ordonnances. D'autres médecins et infirmiers peuvent également surveiller à distance les patients du centre depuis leurs villas via les caméras et flux audio des robots du centre.
+
+• Audits d'ingénierie et voies d'usine vitrées : Des ingénieurs itinérants inspecteront les infrastructures et les usines de fabrication à travers les centres. Des voies dédiées traverseront directement les usines de fabrication (produisant des villas mobiles, des chaussures et des biens) afin que les enfants voyageant en villa puissent observer en direct comment les produits sont fabriqués, le tout enfermé dans un verre hermétique afin qu'aucune odeur chimique toxique ni fumée ne pénètre jamais dans les villas.
+
+• Futur vote biométrique et règle de modification des politiques : Toute modification future des politiques sera décidée par vote vocal, empreinte digitale et scan de l'iris selon trois options : Oui (Yes), Non (No) et Je ne sais pas (I Don't Know). Par exemple, si les citoyens proposent de réduire le séjour maximum dans un lieu de 4 jours à 2 jours et que « Je ne sais pas » l'emporte, la modification proposée reste annulée et la politique existante (séjour de 4 jours) demeure inchangée.
 ## 📜 Licence Open-Source
 
 Placé dans le Domaine Public — libre pour chaque être humain sur Terre de construire, améliorer et distribuer sans aucun brevet ni profit commercial.
