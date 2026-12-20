@@ -1,6 +1,6 @@
 🌐 Kendi dilinizde okuyun: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Son Güncelleme:** 19 Aralık 2026
+🆕 **Son Güncelleme:** 21 Aralık 2026
 
 # Tüm Küresel Sorunlara Kalıcı Bir Çözüm — Modern Sistem — Tam Ana Plan
 
@@ -183,6 +183,10 @@ Son Güncelleme — 19 Aralık 2026 (6 Ay Sonrası Yönetim, Şeffaf Gıda Dağ�
 • Mühendislik Denetimleri ve Camla Kaplı Fabrika Hatları: Gezici mühendisler merkezlerdeki altyapıyı ve üretim fabrikalarını denetleyecektir. Villalarda seyahat eden çocukların ürünlerin nasıl yapıldığını canlı olarak izleyebilmeleri için üretim fabrikalarının (mobil villalar, ayakkabılar ve eşyalar üreten) tam içinden özel hatlar geçecek; villalara hiçbir zehirli kimyasal koku veya dumanın girmemesi için bu hatlar hava geçirmez camla kapatılacaktır.
 
 • Gelecekteki Biyometrik Oylama ve Politika Değişikliği Kuralı: Gelecekteki herhangi bir politika değişikliğine; ses, parmak izi ve iris taraması oylaması yoluyla üç seçenek üzerinden karar verilecektir: Evet (Yes), Hayır (No) ve Bilmiyorum (I Don't Know). Örneğin, vatandaşlar bir konumdaki maksimum kalış süresinin 4 günden 2 güne düşürülmesini önerirse ve "Bilmiyorum" seçeneği kazanırsa, önerilen değişiklik iptal edilmiş sayılır ve mevcut politika (4 günlük kalış) değişmeden kalır.
+
+### 🔹 Büyük İnşaat Kampları İçin Üç Vardiyalı Yerinde Mutfak Tesisleri (21 Aralık 2026 Güncellemesi)
+
+• Vardiyalı Ekipler İçin 7/24 Özel Kamp Mutfakları: Büyük işçi kamplarının kurulduğu ana inşaat bölgelerinde, doğrudan sahada tam donanımlı mutfaklar oluşturulacaktır. Bu tesisler sabah, akşam ve gece vardiyalarında çalışan mühendislere ve inşaat işçilerine hizmet vermek üzere günde üç kez taze yemek pişirecek ve her ekibin kamptan ayrılmadan tam vaktinde sıcak ve besleyici yiyeceklere ulaşmasını sağlayacaktır.
 
 
 
