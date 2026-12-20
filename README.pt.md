@@ -1,6 +1,6 @@
 🌐 Leia no seu idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última atualização:** 13 de dezembro de 2026
+🆕 **Última atualização:** 19 de dezembro de 2026
 
 # Uma Solução Permanente para Todos os Desafios Globais — O Sistema Moderno — Plano Diretor Completo
 
@@ -159,6 +159,27 @@
 - **Criação Inocente, Amizades de Infância e Harmonia Conjugal:** Crianças crescem com pura inocência e amizades de infância online podem virar casamento. Os recém-casados convivem sem pressa por anos se desejarem, cabendo apenas à mãe da noiva orientar a filha no momento certo.
 - **Protocolo Digno de Fim de Vida, Mensagens Finais, Sepultamento Anônimo e Doação de Órgãos:** É possível deixar mensagens póstumas e escolher entre lápide ou sepultamento anônimo sigiloso. Dois robôs realizam o traslado em uma unidade idêntica por fora a uma vila comum, e quem desejar pode doar seus órgãos.
 
+
+🆕 Atualizações de 19 de dezembro de 2026
+
+
+Última Atualização — 19 de dezembro de 2026 (Gestão Pós-6 Meses, Alocação Transparente de Alimentos, Apoio à Construção, Telemedicina ao Vivo e Política de Votação Biométrica)
+
+Por exemplo, assim que todos os cadastros forem concluídos após 6 meses — e os administradores tiverem verificado os dados de todos os cidadãos cadastrados, reservas de alimentos disponíveis e materiais de construção — a gestão prática começará sob a seguinte estrutura:
+
+• Alocação Digital Transparente de Alimentos e Suprimentos: Após 6 meses, os cidadãos poderão visualizar a disponibilidade diária de alimentos diretamente em seus celulares — vendo claramente o que foi alocado para eles e suas famílias em lojas próximas ou quitandas (como 1 kg de lentilhas, 1 kg de arroz, 0,5 kg de frango, 2 mangas ou 2 bananas). Sua seleção será registrada em seus dados móveis e atualizada no banco de dados central. Cidadãos sem celular podem visitar as lojas diretamente para escolher entre os itens disponíveis, e o comerciante registrará sua escolha usando seu ID Único (Unique ID) — garantindo consumo equilibrado com desperdício zero.
+
+• Refeições Prontas, Lavanderia Semanal e Apoio de Ração Mensal Durante a Construção: Até que o sistema completo seja construído, se você estiver ocupado trabalhando na construção do sistema e não puder cozinhar em casa, refeições recém-preparadas (como café da manhã, pão/roti, ensopados, arroz, lentilhas, legumes ou frango) estarão disponíveis em hotéis próximos com opções de entrega em domicílio. Da mesma forma, se você não tiver tempo para lavar roupas, serviços semanais de lavanderia estarão disponíveis nas lavanderias próximas. Além disso, a administração organizará entregas semanais ou mensais de rações secas nas residências — ou opções de retirada pessoal — incluindo farinha, ghee/óleo, temperos e outros itens essenciais, enquanto frutas e vegetais frescos podem ser retirados diretamente nas lojas ou recebidos passo a passo via entrega em domicílio e entrega por drone.
+
+• Atribuições Baseadas em Habilidades e Utilização de Veículos Ociosos: Os administradores garantirão acesso justo a alimentos, moradia e saúde para todos, atribuindo funções com base no perfil cadastrado de cada pessoa. Por exemplo, um agricultor que antes trabalhava sozinho poderá agora receber 4 ajudantes ou um trator com motorista. Veículos anteriormente estacionados e ociosos serão colocados em uso para distribuição de alimentos, transporte de materiais de construção para edificar o novo sistema e locomoção eficiente de pessoas.
+
+• Cadastro de Quartos Extras e Acomodação de Trabalhadores: Durante o cadastro, os cidadãos também registrarão quaisquer quartos extras em suas casas para acomodar engenheiros e trabalhadores da construção visitantes, juntamente com arranjos de moradia local ou acampamentos dedicados aos trabalhadores (enquanto as famílias permanecem seguras em suas casas). Todos cooperarão de todo o coração sabendo que, uma vez concluída a construção, a humanidade estará permanentemente livre do trabalho árduo do antigo sistema.
+
+• Centros Médicos, Atendimento na Vila e Telemedicina Robótica ao Vivo: Apenas pacientes que necessitem de cuidados hospitalares especializados serão internados nos Centros Médicos (Medical Hubs), enquanto todos os outros pacientes receberão medicamentos e cuidados diretamente dentro de suas vilas móveis. Os médicos e enfermeiros hospitalares nos Centros Médicos serão robóticos, enquanto médicos e enfermeiros que viajam em vilas móveis itinerantes poderão examinar pacientes, revisar exames, instruir robôs ou administrar tratamentos antes de seguir viagem (com os médicos visitantes subsequentes atualizando os históricos médicos). Além disso, qualquer paciente pode permanecer conectado ao seu médico preferido diretamente de sua vila: o robô médico da vila conecta-se a esse médico, exibindo o rosto ao vivo do médico na tela do robô do paciente e o rosto ao vivo do paciente na tela do robô dentro da própria vila do médico para consultas em tempo real e ajustes de receitas. Outros médicos e enfermeiros também podem monitorar remotamente os pacientes do centro a partir de suas vilas por meio das câmeras e transmissões de áudio dos robôs do centro.
+
+• Auditorias de Engenharia e Trilhos de Fábrica Fechados com Vidro: Engenheiros itinerantes inspecionarão a infraestrutura e as fábricas de manufatura em todos os centros. Trilhos dedicados passarão diretamente por dentro das fábricas de manufatura (que produzem vilas móveis, calçados e mercadorias) para que as crianças que viajam nas vilas possam assistir ao vivo como os produtos são feitos, fechados em vidro hermético para que nenhum odor químico tóxico ou fumaça jamais entre nas vilas.
+
+• Futura Votação Biométrica e Regra de Alteração de Políticas: Qualquer alteração futura de política será decidida por meio de votação por voz, impressão digital e leitura de íris entre três opções: Sim (Yes), Não (No) e Não Sei (I Don't Know). Por exemplo, se os cidadãos propuserem reduzir a estadia máxima em um local de 4 dias para 2 dias e "Não Sei" vencer, a alteração proposta permanece cancelada e a política existente (estadia de 4 dias) permanece inalterada.
 
 ## 📜 Licença de Código Aberto
 
