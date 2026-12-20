@@ -1,6 +1,6 @@
 🌐 Kendi dilinizde okuyun: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Son Güncelleme:** 13 Aralık 2026
+🆕 **Son Güncelleme:** 19 Aralık 2026
 
 # Tüm Küresel Sorunlara Kalıcı Bir Çözüm — Modern Sistem — Tam Ana Plan
 
@@ -158,6 +158,29 @@
 - **Sosyal Toplantılarda Canlı Çeviri Kulaklıkları:** Farklı dilleri konuşan insanlar bir araya geldiğinde kablosuz kulaklıklar konuşmaları anında canlı olarak çevirir.
 - **Masum Yetiştirilme, Çocukluk Arkadaşlıkları ve Doğal Evlilik Uyumu:** Masumiyetle büyüyen çocukların çevrimiçi arkadaşlıkları gelecekte evliliğe dönüşebilir; yeni evliler yıllarca baskısız ve neşeli bir birliktelik yaşar, zamanı geldiğinde yalnızca gelinin annesi kızına rehberlik eder.
 - **Saygın Vefat Protokolü, Son Mesajlar, Gizli Defin ve Organ Bağışı:** Kişi vefatından önce yakınlarına iletilecek son mesajlar bırakabilir ve mezar taşı ya da gizli defin seçeneğini belirleyebilir. Vefat sonrası iki robot, dışarıdan sıradan bir villa gibi görünen mobil üniteyle cenazeyi gizlilik içinde defne götürür; isteyenler organlarını da bağışlayabilir.
+
+
+🆕 19 Aralık 2026 Güncellemeleri
+
+
+Son Güncelleme — 19 Aralık 2026 (6 Ay Sonrası Yönetim, Şeffaf Gıda Dağıtımı, İnşaat Desteği, Canlı Tele-Tıp ve Biyometrik Oylama Politikası)
+
+Örneğin, 6 ay sonra tüm kayıtlar tamamlandığında —ve yöneticiler kayıtlı tüm vatandaşlar, mevcut gıda rezervleri ve inşaat malzemeleri hakkındaki verileri doğruladığında— pratik yönetim aşağıdaki çerçeve kapsamında başlayacaktır:
+
+• Şeffaf Dijital Gıda ve Tedarik Dağıtımı: 6 ay sonra vatandaşlar günlük gıda mevcudiyetini doğrudan cep telefonlarından görebilecek —yakındaki mağazalarda veya manavlarda kendileri ve aileleri için nelerin tahsis edildiğini (örneğin 1 kg mercimek, 1 kg pirinç, 0,5 kg tavuk, 2 mango veya 2 muz gibi) açıkça takip edebileceklerdir. Seçimleri mobil verilerine kaydedilecek ve merkezi veri tabanında güncellenecektir. Cep telefonu olmayan vatandaşlar mevcut ürünler arasından seçim yapmak için doğrudan mağazaları ziyaret edebilir ve mağaza sahibi onların Benzersiz Kimliğini (Unique ID) kullanarak seçimlerini kaydeder —böylece sıfır israfla dengeli tüketim sağlanır.
+
+• İnşaat Sürecinde Hazır Yemekler, Haftalık Çamaşırhane ve Aylık Erzak Desteği: Tam sistem inşa edilene kadar, sistem inşaatında çalışmakla meşgulseniz ve evde yemek pişiremiyorsanız, yakındaki otellerde eve teslim seçenekleriyle birlikte taze hazırlanmış yemekler (kahvaltı, ekmek/roti, sulu yemekler, pirinç, mercimek, sebze veya tavuk gibi) mevcut olacaktır. Benzer şekilde, çamaşır yıkamaya vaktiniz yoksa yakındaki çamaşırhanelerden haftalık çamaşırhane hizmetleri sunulacaktır. Ayrıca yönetim, un, sade yağ/sıvı yağ, baharatlar ve diğer temel ihtiyaçları içeren haftalık veya aylık kuru erzak teslimatlarını evlere ulaştıracak veya kendin al seçenekleri sunacak; taze sebze ve meyveler ise doğrudan mağazalardan alınabilecek veya adım adım eve teslimat ve drone teslimatı yoluyla temin edilebilecektir.
+
+• Beceriye Dayalı Görevlendirmeler ve Atıl Araçların Kullanımı: Yöneticiler herkes için gıda, barınma ve sağlık hizmetlerine adil erişim sağlayacak ve her kişinin kayıtlı profiline göre görev ataması yapacaktır. Örneğin, daha önce tek başına çalışan bir çiftçiye artık 4 yardımcı veya sürücülü bir traktör sağlanabilecektir. Daha önce park halinde duran atıl araçlar; gıda dağıtımı, yeni sistemin inşası için inşaat malzemelerinin taşınması ve insanların verimli bir şekilde ulaşımı için kullanılacaktır.
+
+• Boş Oda Kaydı ve İşçi Konaklaması: Kayıt sırasında vatandaşlar, yerel konaklama düzenlemeleri veya özel işçi kamplarının yanı sıra (aileler kendi evlerinde güvende kalırken) ziyarete gelen inşaat mühendislerini ve işçilerini ağırlamak üzere evlerindeki boş odaları da kaydettireceklerdir. İnşaat tamamlandığında insanlığın eski sistemin emeğinden kalıcı olarak kurtulacağını bilen herkes tüm kalbiyle iş birliği yapacaktır.
+
+• Tıp Merkezleri, Villa İçi Bakım ve Canlı Robotik Tele-Tıp: Yalnızca uzman hastane bakımı gerektiren hastalar Tıp Merkezlerine (Medical Hubs) kabul edilecek, diğer tüm hastalar ise ilaçlarını ve bakımlarını doğrudan mobil villalarının içinde alacaklardır. Tıp Merkezlerindeki hastane doktorları ve hemşireleri robotik olacak, gezici mobil villalarda seyahat eden doktor ve hemşireler ise yollarına devam etmeden önce hastaları muayene edebilecek, raporları inceleyebilecek, robotlara talimat verebilecek veya tedavi uygulayabilecektir (sonradan gelen ziyaretçi doktorlar tıbbi geçmişi güncelleyecektir). Ayrıca, herhangi bir hasta doğrudan kendi villasından tercih ettiği doktorla bağlantıda kalabilir: villanın doktor robotu o doktora bağlanarak gerçek zamanlı konsültasyon ve reçete düzenlemeleri için doktorun canlı yüzünü hastanın robot ekranında, hastanın canlı yüzünü ise doktorun kendi villasındaki robot ekranında gösterir. Diğer doktor ve hemşireler de merkez robot kameraları ve ses akışları aracılığıyla kendi villalarından merkezdeki hastaları uzaktan izleyebilirler.
+
+• Mühendislik Denetimleri ve Camla Kaplı Fabrika Hatları: Gezici mühendisler merkezlerdeki altyapıyı ve üretim fabrikalarını denetleyecektir. Villalarda seyahat eden çocukların ürünlerin nasıl yapıldığını canlı olarak izleyebilmeleri için üretim fabrikalarının (mobil villalar, ayakkabılar ve eşyalar üreten) tam içinden özel hatlar geçecek; villalara hiçbir zehirli kimyasal koku veya dumanın girmemesi için bu hatlar hava geçirmez camla kapatılacaktır.
+
+• Gelecekteki Biyometrik Oylama ve Politika Değişikliği Kuralı: Gelecekteki herhangi bir politika değişikliğine; ses, parmak izi ve iris taraması oylaması yoluyla üç seçenek üzerinden karar verilecektir: Evet (Yes), Hayır (No) ve Bilmiyorum (I Don't Know). Örneğin, vatandaşlar bir konumdaki maksimum kalış süresinin 4 günden 2 güne düşürülmesini önerirse ve "Bilmiyorum" seçeneği kazanırsa, önerilen değişiklik iptal edilmiş sayılır ve mevcut politika (4 günlük kalış) değişmeden kalır.
+
 
 
 ## 📜 Açık Kaynak Lisansı
