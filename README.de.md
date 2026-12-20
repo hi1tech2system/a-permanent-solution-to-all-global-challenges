@@ -1,6 +1,6 @@
 🌐 In Ihrer Sprache lesen: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Letzte Aktualisierung:** 13. Dezember 2026
+🆕 **Letzte Aktualisierung:** 19. Dezember 2026
 
 # Eine dauerhafte Lösung für alle globalen Herausforderungen — Das Moderne System — Vollständiger Masterplan
 
@@ -159,6 +159,28 @@
 - **Unschuldige Erziehung, Kindheitsfreundschaften & Eheharmonie:** Kinder wachsen in reiner Unschuld auf, und online gepflegte Kindheitsfreundschaften können später zur Ehe führen. Frischvermählte leben jahrelang ohne Druck spielerisch zusammen, bis allein die Mutter der Braut ihre Tochter zu gegebener Zeit behutsam aufklärt.
 - **Würdevolles Abschiedsprotokoll, letzte Botschaften, anonyme Bestattung & Organspende:** Vor dem Tod können Abschiedsnachrichten hinterlassen und zwischen Grabstein oder geheimer anonymer Bestattung gewählt werden. Zwei Roboter überführen den Verstorbenen diskret in einer Einheit, die außen wie eine normale Villa aussieht; zudem ist Organspende möglich.
 
+
+
+🆕 Updates vom 19. Dezember 2026
+
+
+Neuestes Update — 19. Dezember 2026 (Management nach 6 Monaten, transparente Lebensmittelzuteilung, Bauunterstützung, Live-Telemedizin & biometrische Abstimmungspolitik)
+
+Sobald beispielsweise nach 6 Monaten alle Registrierungen abgeschlossen sind – und die Administratoren die Daten aller registrierten Bürger, der verfügbaren Lebensmittelreserven und der Baumaterialien überprüft haben –, beginnt die praktische Verwaltung nach folgendem Rahmen:
+
+• Transparente digitale Lebensmittel- und Versorgungsgüterzuteilung: Nach 6 Monaten können Bürger die tägliche Lebensmittelverfügbarkeit direkt auf ihren Mobiltelefonen einsehen – und klar erkennen, was für sie und ihre Familie in nahegelegenen Geschäften oder Gemüseläden zugeteilt wurde (z. B. 1 kg Linsen, 1 kg Reis, 0,5 kg Hähnchen, 2 Mangos oder 2 Bananen). Ihre Auswahl wird in ihren mobilen Daten erfasst und in der zentralen Datenbank aktualisiert. Bürger ohne Mobiltelefon können direkt Geschäfte aufsuchen, um aus den verfügbaren Artikeln auszuwählen, und der Ladenbesitzer erfasst ihre Wahl mithilfe ihrer eindeutigen ID (Unique ID) – was einen ausgewogenen Verbrauch ohne jegliche Verschwendung gewährleistet.
+
+• Fertige Mahlzeiten, wöchentliche Wäscherei & monatliche Rationsunterstützung während des Baus: Bis das vollständige System aufgebaut ist, stehen Ihnen, falls Sie mit Arbeiten am Systemaufbau beschäftigt sind und nicht zu Hause kochen können, frisch zubereitete Mahlzeiten (wie Frühstück, Brot/Roti, Currys, Reis, Linsen, Gemüse oder Hähnchen) in nahegelegenen Hotels inklusive Hauslieferoptionen zur Verfügung. Ebenso stehen Ihnen, falls Sie keine Zeit zum Wäschewaschen haben, wöchentliche Wäschereidienste von nahegelegenen Wäschereien zur Verfügung. Darüber hinaus organisiert die Verwaltung wöchentliche oder monatliche Lieferungen von Trockenrationen nach Hause – oder Selbstabholungsoptionen – einschließlich Mehl, Ghee/Öl, Gewürzen und anderen Grundnahrungsmitteln, während frisches Obst und Gemüse direkt in Geschäften abgeholt oder schrittweise per Hauslieferung und Drohnenlieferung empfangen werden kann.
+
+• Fähigkeitsbasierte Aufgaben & Nutzung ungenutzter Fahrzeuge: Administratoren gewährleisten einen fairen Zugang zu Lebensmitteln, Wohnraum und Gesundheitsversorgung für alle und weisen Aufgaben basierend auf dem registrierten Profil jeder Person zu. Beispielsweise kann ein Landwirt, der zuvor allein gearbeitet hat, nun 4 Helfer oder einen Traktor mit Fahrer erhalten. Zuvor geparkte, ungenutzte Fahrzeuge werden für die Lebensmittelverteilung, den Transport von Baumaterialien für den Aufbau des neuen Systems und die effiziente Beförderung von Menschen eingesetzt.
+
+• Registrierung freier Zimmer & Arbeiterunterkünfte: Bei der Registrierung melden Bürger auch alle freien Zimmer in ihren Häusern an, um anreisende Bauingenieure und Arbeiter unterzubringen, ergänzt durch lokale Wohnarrangements oder spezielle Arbeiterunterkünfte (während Familien sicher in ihren Häusern bleiben). Jeder wird von ganzem Herzen mitarbeiten, in dem Wissen, dass die Menschheit nach Abschluss der Bauarbeiten dauerhaft von der Mühsal des alten Systems befreit sein wird.
+
+• Medizinische Zentren, Pflege in der Villa & Live-Roboter-Telemedizin: Nur Patienten, die eine spezialisierte Krankenhausbehandlung benötigen, werden in Medizinische Zentren (Medical Hubs) aufgenommen, während alle anderen Patienten Medikamente und Pflege direkt in ihren mobilen Villen erhalten. Krankenhausärzte und Pflegekräfte in den Medizinischen Zentren werden robotergestützt sein, während Ärzte und Pflegekräfte, die in reisenden mobilen Villen unterwegs sind, Patienten untersuchen, Berichte prüfen, Roboter anweisen oder Behandlungen durchführen können, bevor sie weiterreisen (wobei nachfolgende besuchende Ärzte die Krankengeschichten aktualisieren). Darüber hinaus kann jeder Patient direkt von seiner Villa aus mit seinem bevorzugten Arzt verbunden bleiben: Der Arzt-Roboter der Villa verbindet sich mit diesem Arzt und zeigt das Live-Gesicht des Arztes auf dem Roboterbildschirm des Patienten sowie das Live-Gesicht des Patienten auf dem Roboterbildschirm in der eigenen Villa des Arztes für Echtzeit-Konsultationen und Rezeptanpassungen an. Andere Ärzte und Pflegekräfte können Zentrumspatienten ebenfalls über Kameras und Audio-Feeds der Zentrumsroboter von ihren Villen aus fernüberwachen.
+
+• Ingenieur-Audits & glasumschlossene Fabrikstrecken: Reisende Ingenieure werden Infrastrukturen und Produktionsfabriken in allen Zentren inspizieren. Spezielle Strecken führen direkt durch Produktionsfabriken (die mobile Villen, Schuhe und Güter herstellen), sodass Kinder, die in Villen reisen, live beobachten können, wie Produkte hergestellt werden; diese sind in luftdichtem Glas eingeschlossen, sodass niemals giftige chemische Gerüche oder Dämpfe in die Villen gelangen.
+
+• Zukünftige biometrische Abstimmung & Regel für Richtlinienänderungen: Jede zukünftige Richtlinienänderung wird per Sprach-, Fingerabdruck- und Iris-Scan-Abstimmung über drei Optionen entschieden: Ja (Yes), Nein (No) und Ich weiß nicht (I Don't Know). Wenn Bürger beispielsweise vorschlagen, die maximale Aufenthaltsdauer an einem Ort von 4 Tagen auf 2 Tage zu reduzieren, und „Ich weiß nicht“ gewinnt, bleibt die vorgeschlagene Änderung aufgehoben und die bestehende Richtlinie (4 Tage Aufenthalt) unverändert.
 
 ## 📜 Open-Source-Lizenz
 
