@@ -1,6 +1,6 @@
 🌐 Leia no seu idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última atualização:** 21 de dezembro de 2026
+🆕 **Última atualização:** 24 de dezembro de 2026
 
 # Uma Solução Permanente para Todos os Desafios Globais — O Sistema Moderno — Plano Diretor Completo
 
@@ -187,6 +187,12 @@ Por exemplo, assim que todos os cadastros forem concluídos após 6 meses — e 
 ### 🔹 Instalações de Cozinha no Local em Três Turnos para Grandes Acampamentos de Construção (Atualização de 21 de dezembro de 2026)
 
 • Cozinhas dedicadas 24/7 nos acampamentos para equipes de turno: Nas principais zonas de construção onde forem instalados grandes acampamentos de trabalhadores, serão montadas cozinhas completas diretamente no local. Essas instalações prepararão refeições frescas três vezes ao dia para atender os engenheiros e construtores que trabalham nos turnos da manhã, tarde e noite, garantindo que cada equipe receba comida quente e nutritiva no horário certo, sem precisar sair do acampamento.
+
+🔹 Atualização de Engenharia e Proteção Juvenil — 24 de dezembro de 2026
+• Proteção Absoluta da Nova Geração e Remoção de Vídeo (Referência: Parte 4, Seção 3 — Proteção Juvenil): Cigarros, álcool e drogas são estritamente proibidos para a nova geração para que os jovens nunca os vejam ou saibam de sua existência. O acesso via armários ocultos com código e compartimentos à prova de som (usados apenas após as crianças dormirem) é permitido exclusivamente a adultos do antigo sistema já habituados, sob a estrita condição de nunca exibi-los às crianças. Além disso, assim que a administração lançar o formulário oficial deste sistema, o vídeo atual mostrando fumo e bebida será excluído permanentemente.
+
+
+• Observação Prática em Vilas Familiares e Filtragem de Ar Emissão Zero (Referência: Atualização de 19 de dezembro de 2026 — Trilhos de Fábrica Envidraçados): Quando as vilas móveis das famílias passarem pelos trilhos fechados com vidro hermético dentro das fábricas de produção, as crianças desenvolverão naturalmente o gosto por aprender ao observar como os produtos são feitos, podendo escolher livremente estudar a área que desejarem. Junto a essa proteção hermética, filtros de ar industriais avançados serão instalados em todas as fábricas para que nenhum ar poluído ou fumaça escape para o exterior.
 
 ## 📜 Licença de Código Aberto
 
