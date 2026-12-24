@@ -1,6 +1,6 @@
 🌐 Kendi dilinizde okuyun: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Son Güncelleme:** 21 Aralık 2026
+🆕 **Son Güncelleme:** 24 Aralık 2026
 
 # Tüm Küresel Sorunlara Kalıcı Bir Çözüm — Modern Sistem — Tam Ana Plan
 
@@ -187,6 +187,12 @@ Son Güncelleme — 19 Aralık 2026 (6 Ay Sonrası Yönetim, Şeffaf Gıda Dağ�
 ### 🔹 Büyük İnşaat Kampları İçin Üç Vardiyalı Yerinde Mutfak Tesisleri (21 Aralık 2026 Güncellemesi)
 
 • Vardiyalı Ekipler İçin 7/24 Özel Kamp Mutfakları: Büyük işçi kamplarının kurulduğu ana inşaat bölgelerinde, doğrudan sahada tam donanımlı mutfaklar oluşturulacaktır. Bu tesisler sabah, akşam ve gece vardiyalarında çalışan mühendislere ve inşaat işçilerine hizmet vermek üzere günde üç kez taze yemek pişirecek ve her ekibin kamptan ayrılmadan tam vaktinde sıcak ve besleyici yiyeceklere ulaşmasını sağlayacaktır.
+
+🔹 Mühendislik ve Yeni Nesil Koruma Güncellemesi — 24 Aralık 2026
+• Yeni Neslin Tam Korunması ve Video Silme Politikası (Referans: Bölüm 4, Kısım 3 — Gençliğin Korunması): Gelecek nesillerin sigara, alkol ve uyuşturucuyu hiç görmemesi ve bilmemesi için bunlar yeni nesle kesinlikle yasaktır. Şifreli gizli dolaplar ve ses yalıtımlı bölmeler (yalnızca çocuklar uyuduktan sonra kullanılabilir), yalnızca eski sistemden bu maddelere zaten alışkın olan yetişkinlere, çocuklara veya yeni nesle asla göstermemek şartıyla izin verilir. Ayrıca yönetim bu sistemin resmi formunu yayınladığı anda sigara ve içki içeren mevcut video kalıcı olarak silinecektir.
+
+
+• Aile Villaları İçin Pratik Gözlem ve Fabrikalarda Sıfır Emisyonlu Hava Filtrasyonu (Referans: 19 Aralık 2026 Güncellemesi — Cam Kapalı Fabrika Hatları): Ailelerin mobil villaları üretim fabrikalarının içindeki hava geçirmez camla kaplı hatlardan geçerken, çocuklar üretim sürecini izleyerek doğal bir öğrenme merakı kazanacak ve ardından istedikleri alanda özgürce eğitim alabileceklerdir. Bu hava geçirmez cam korumasına ek olarak, dışarıya asla kirli hava veya duman çıkmaması için tüm fabrikalarda gelişmiş endüstriyel hava filtreleri kurulacaktır.
 
 
 
