@@ -1,7 +1,7 @@
 🌐 Read in your language / اپنی زبان میں پڑھیں:
 [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 Last Updated: December 21, 2026
+🆕 Last Updated: December 24, 2026
 
 # A Permanent Solution to All Global Challenges — JADEED SYSTEM — COMPLETE MASTER BLUEPRINT
 
@@ -157,6 +157,10 @@ For example, once all registrations are completed after 6 months—and administr
 ### 🔹 On-Site Three-Shift Kitchen Facilities for Large Construction Camps (December 21, 2026 Update)
 
 • Dedicated 24/7 Camp Kitchens for Shift Crews: At major construction zones where large worker camps are set up, full-scale kitchens will be established right on site. These facilities will cook fresh meals three times a day to serve engineers and builders working across morning, evening, and night shifts—ensuring every crew gets hot, nutritious food on schedule without leaving the camp.
+
+🔹 Engineering & Youth Protection Update — December 24, 2026
+• Absolute Protection of the New Generation & Video Removal Policy (Reference: Part 4, Section 3 — Youth Protection): Cigarettes, alcohol, and intoxicants are strictly prohibited for the new generation so that future youth never see, hear about, or become aware of these substances. Access via code-locked concealed fridge cabinets and isolated soundproof compartments (used strictly after children are asleep) is permitted exclusively for adults from the old system who are already accustomed to them—under the strict condition that they never display or expose these substances to children or the new generation. Furthermore, as soon as the management launches the official registration form for this system, the current demonstration video showing smoking and drinking will be permanently deleted.
+• Zero-Emission Industrial Filtration & Practical Observation for Families' Mobile Villas (Reference: December 19, 2026 Update — Engineering Audits & Glass-Enclosed Factory Tracks): When families' mobile villas travel along the airtight glass-enclosed tracks passing through production factories, children naturally observe how products are made, sparking genuine curiosity and a passion to learn so they can freely choose to study whichever field interests them. Alongside this airtight glass protection, advanced multi-stage industrial air filtration systems will be installed in all factories so that polluted air, fumes, or smoke never escape outside into the environment either.
 
 ---
 
