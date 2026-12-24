@@ -1,6 +1,6 @@
 🌐 Lea en su idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última actualización:** 19 de diciembre de 2026
+🆕 **Última actualización:** 24 de diciembre de 2026
 
 # Una solución permanente a todos los desafíos globales — El Sistema Moderno — Plan Maestro Completo
 
@@ -145,6 +145,12 @@ Por ejemplo, una vez que se completen todos los registros después de 6 meses �
 • Auditorías de ingeniería y vías de fábrica cerradas con vidrio: Los ingenieros itinerantes inspeccionarán la infraestructura y las fábricas de manufactura en todos los centros. Vías dedicadas pasarán directamente a través de las fábricas de manufactura (que producen villas móviles, zapatos y bienes) para que los niños que viajan en villas puedan ver en vivo cómo se fabrican los productos, encerradas en vidrio hermético para que ningún olor químico tóxico o humo entre jamás en las villas.
 
 • Futura votación biométrica y regla de cambio de políticas: Cualquier cambio futuro de política se decidirá mediante votación por voz, huella dactilar y escaneo de iris entre tres opciones: Sí (Yes), No (No) y No lo sé (I Don't Know). Por ejemplo, si los ciudadanos proponen reducir la estancia máxima en una ubicación de 4 días a 2 días y gana "No lo sé", el cambio propuesto permanece cancelado y la política existente (estancia de 4 días) se mantiene sin cambios.
+
+🔹 Actualización de Ingeniería y Protección Juvenil — 24 de diciembre de 2026
+• Protección Absoluta de la Nueva Generación y Eliminación de Video (Referencia: Parte 4, Sección 3 — Protección Juvenil): Los cigarrillos, el alcohol y los estupefacientes están estrictamente prohibidos para la nueva generación para que los jóvenes nunca los vean ni sepan de su existencia. El acceso mediante gabinetes ocultos con código y compartimentos insonorizados (usados solo cuando los niños duermen) se permite exclusivamente a adultos del antiguo sistema ya acostumbrados a ellos, bajo la estricta condición de nunca mostrarlos ni exponerlos a los niños. Además, en cuanto la administración lance el formulario oficial de este sistema, el video actual que muestra tabaco y alcohol será eliminado permanentemente.
+
+
+• Observación Práctica desde Villas Familiares y Filtración de Aire Cero Emisiones (Referencia: Actualización del 19 de diciembre de 2026 — Vías de Fábrica Cerradas con Vidrio): Cuando las villas móviles de las familias pasen por las vías cerradas con vidrio hermético dentro de las fábricas de producción, los niños despertarán de forma natural su curiosidad y pasión por aprender al observar cómo se fabrican los productos, permitiéndoles estudiar libremente el campo que elijan. Junto con esta protección hermética, se instalarán filtros de aire industriales avanzados en todas las fábricas para que nunca salga aire contaminado ni humo al exterior.
 
 ## 📜 Licencia de código abierto
 
