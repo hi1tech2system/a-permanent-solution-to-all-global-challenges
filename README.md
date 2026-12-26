@@ -1,7 +1,7 @@
 🌐 Read in your language / اپنی زبان میں پڑھیں:
 [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 Last Updated: December 24, 2026
+🆕 Last Updated: December 26, 2026
 
 # A Permanent Solution to All Global Challenges — JADEED SYSTEM — COMPLETE MASTER BLUEPRINT
 
@@ -162,6 +162,54 @@ For example, once all registrations are completed after 6 months—and administr
 • Absolute Protection of the New Generation & Video Removal Policy (Reference: Part 4, Section 3 — Youth Protection): Cigarettes, alcohol, and intoxicants are strictly prohibited for the new generation so that future youth never see, hear about, or become aware of these substances. Access via code-locked concealed fridge cabinets and isolated soundproof compartments (used strictly after children are asleep) is permitted exclusively for adults from the old system who are already accustomed to them—under the strict condition that they never display or expose these substances to children or the new generation. Furthermore, as soon as the management launches the official registration form for this system, the current demonstration video showing smoking and drinking will be permanently deleted.
 
 • Zero-Emission Industrial Filtration & Practical Observation for Families' Mobile Villas (Reference: December 19, 2026 Update — Engineering Audits & Glass-Enclosed Factory Tracks): When families' mobile villas travel along the airtight glass-enclosed tracks passing through production factories, children naturally observe how products are made, sparking genuine curiosity and a passion to learn so they can freely choose to study whichever field interests them. Alongside this airtight glass protection, advanced multi-stage industrial air filtration systems will be installed in all factories so that polluted air, fumes, or smoke never escape outside into the environment either.
+
+JADEED SYSTEM - CHANGE LOG (December 26, 2026)
+
+1. TRACK PLANNING AND ROTATION
+Before: Villas could stay up to 4 days, but track capacity was not calculated.
+Now:
+- Planning figure: at least 3 billion villas for 8 billion people.
+- At first, only about 1-2% of villas move at one time. The rest stay in multi-row parking yards.
+- Each villa stays up to 4 days, then travels for about 1-2.5 hours to its next stop.
+- Popular scenic spots may limit stays to 1-2 days.
+- As robots extract more iron and build more track, the moving share rises step by step (1%, 3%, 5%, then 10%).
+- The 10% goal needs about 30-75 million km of track, roughly 4-10 times the initial plan.
+Why: The initial track cannot carry 10% of all villas at once. These figures are estimates for engineers to check.
+
+2. VILLA SIZE
+Before: Different sizes by family were not clearly defined.
+Now: Villas are smaller or larger according to family members, with one standard width, rail base and docking door.
+Why: Saves material and lets every villa use every track.
+
+3. BEDROOM PRIVACY
+Before: Bedroom camera with a privacy shutter and audio override.
+Now: No camera in any bedroom. An emergency button unlocks the door and alerts neighbors and the emergency pod.
+Why: Complete privacy.
+
+4. MARRIAGE AGE
+Before: No minimum age was clearly written.
+Now: Minimum 18 for both men and women, with the free consent of both.
+Why: Protection of young people.
+
+5. SYSTEM PASSWORD
+Before: The core password was open to the public.
+Now: The code is public. A secret machine-generated random number protects the password, with key pieces held by people in many regions (for example, 70 of 100 needed). No DNA is used.
+Why: Everyone can inspect the system, but no single person can secretly change it.
+
+6. VOTING LIMITS
+Before: Policy changes were voted as Yes, No or I Don't Know.
+Now: The three options remain. General rules change with 51% Yes votes. Privacy, marriage age 18, and protection of women and children need at least 80%.
+Why: A small majority should not remove basic rights.
+
+HOW TO SUGGEST THE NEXT UPDATE
+Date:
+Topic:
+Before:
+Proposed change:
+Why:
+Possible risk or problem:
+Vote result:
+```
 
 ---
 
