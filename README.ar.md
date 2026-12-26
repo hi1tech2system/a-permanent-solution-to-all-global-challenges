@@ -9,7 +9,7 @@
 
 <p>🌐 Read in your language / اقرأ بلغتك: <a href="README.md">English</a> | <a href="README.ur.md">اردو</a> | <a href="README.hi.md">हिंदी</a> | <a href="README.ar.md">العربية</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.pt.md">Português</a> | <a href="README.ru.md">Русский</a> | <a href="README.zh.md">中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ko.md">한국어</a> | <a href="README.tr.md">Türkçe</a> | <a href="README.fa.md">فارسی</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
 
-<p>🆕 <strong>آخر تحديث:</strong> December 2026,24</p>
+<p>🆕 <strong>آخر تحديث:</strong> December 2026,26</p>
 
 <h1>حل دائم لجميع التحديات العالمية — النظام الحديث — المخطط الرئيسي الكامل</h1>
 
