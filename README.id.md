@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="IMG-20261226-WA0000.jpg" width="32%" />
+  <img src="IMG-20261226-WA0001.jpg" width="32%" />
+  <img src="IMG-20261226-WA0002.jpg" width="32%" />
+</p>
+
 🌐 Baca dalam bahasa Anda: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Pembaruan Terakhir:** 24 Desember 2026
+🆕 **Pembaruan Terakhir:** 26 Desember 2026
 
 # Solusi Permanen untuk Semua Tantangan Global — Sistem Modern — Cetak Biru Lengkap
 
@@ -195,6 +201,91 @@ Sebagai contoh, setelah semua pendaftaran selesai setelah 6 bulan—dan administ
 • Observasi Praktis untuk Vila Keluarga & Filtrasi Udara Nol-Emisi di Pabrik (Referensi: Pembaruan 19 Desember 2026 — Jalur Pabrik Tertutup Kaca): Ketika vila berjalan milik keluarga melintasi jalur tertutup kaca kedap udara di dalam pabrik produksi, anak-anak akan secara alami menumbuhkan minat belajar saat melihat proses pembuatan produk, sehingga mereka bebas memilih bidang studi apa pun yang diminati. Bersamaan dengan perlindungan kaca kedap udara ini, filter udara industri canggih akan dipasang di semua pabrik sehingga udara tercemar atau asap tidak pernah keluar ke lingkungan.
 
 
+IDE TERBUKA (OPEN IDEA)
+Ini hanyalah sebuah ide untuk sistem baru. Ini milik semua orang.
+Anda tidak perlu datang ke blog atau portal ini untuk mendiskusikannya. Para insinyur dan masyarakat bebas untuk mempelajarinya, mengujinya, mengubahnya, dan mengembangkannya dengan cara mereka sendiri.
+Tambahkan setiap saran yang baik, dan ikuti panduan masyarakat dalam setiap hal.
+Portal yang ditautkan di bawah ini terbuka bagi siapa saja yang ingin membagikan karyanya.
+
+Cara membaca: Baca cetak biru (blueprint) aslinya terlebih dahulu, lalu baca pembaruan sesuai urutan tanggal untuk melihat bagaimana sistem berkembang selangkah demi selangkah.
+
+----------------------------------------
+
+SISTEM JADEED - CATATAN PERUBAHAN (26 Desember 2026)
+
+1. PERENCANAAN DAN ROTASI JALUR
+Sebelumnya: Vila dapat tinggal hingga 4 hari, tetapi kapasitas jalur belum dihitung.
+Sekarang:
+- Angka perencanaan: setidaknya 3 miliar vila untuk 8 miliar orang.
+- Pada awalnya, hanya sekitar 1-2% vila yang bergerak dalam satu waktu. Sisanya tetap berada di area parkir multi-baris.
+- Setiap vila tinggal hingga 4 hari, lalu menempuh perjalanan sekitar 1-2,5 jam ke pemberhentian berikutnya.
+- Tempat wisata populer dapat membatasi masa tinggal hingga 1-2 hari.
+- Seiring robot mengekstraksi lebih banyak besi dan membangun lebih banyak jalur, porsi vila yang bergerak meningkat selangkah demi selangkah (1%, 3%, 5%, lalu 10%).
+- Target 10% membutuhkan sekitar 30-75 juta km jalur, kira-kira 4-10 kali lipat dari rencana awal.
+Mengapa: Jalur awal tidak dapat menampung 10% dari seluruh vila sekaligus. Angka-angka ini adalah perkiraan untuk diperiksa oleh para insinyur.
+
+2. UKURAN VILA
+Sebelumnya: Ukuran yang berbeda berdasarkan keluarga belum didefinisikan dengan jelas.
+Sekarang: Vila berukuran lebih kecil atau lebih besar sesuai jumlah anggota keluarga, dengan satu lebar standar, dasar rel, dan pintu dok yang sama.
+Mengapa: Menghemat material dan memungkinkan setiap vila menggunakan setiap jalur.
+
+3. PRIVASI KAMAR TIDUR
+Sebelumnya: Kamera kamar tidur dengan penutup privasi dan penonaktifan audio.
+Sekarang: Tidak ada kamera di kamar tidur mana pun. Tombol darurat akan membuka kunci pintu dan memberi peringatan kepada tetangga serta kapsul darurat.
+Mengapa: Privasi penuh.
+
+4. USIA PERNIKAHAN
+Sebelumnya: Belum ada usia minimum yang tertulis dengan jelas.
+Sekarang: Minimum 18 tahun baik untuk pria maupun wanita, dengan persetujuan bebas dari keduanya.
+Mengapa: Perlindungan bagi generasi muda.
+
+5. KATA SANDI SISTEM
+Sebelumnya: Kata sandi utama terbuka untuk umum.
+Sekarang: Kodenya bersifat publik. Angka acak rahasia yang dibuat oleh mesin melindungi kata sandi, dengan potongan kunci dipegang oleh orang-orang di banyak wilayah (misalnya, diperlukan 70 dari 100). Tidak ada DNA yang digunakan.
+Mengapa: Semua orang dapat memeriksa sistem, tetapi tidak ada satu orang pun yang dapat mengubahnya secara diam-diam.
+
+6. BATASAN PEMUNGUTAN SUARA
+Sebelumnya: Perubahan kebijakan dipilih dengan Ya, Tidak, atau Tidak Tahu.
+Sekarang: Ketiga pilihan tetap ada. Aturan umum berubah dengan 51% suara Ya. Privasi, usia pernikahan 18 tahun, serta perlindungan perempuan dan anak memerlukan setidaknya 80%.
+Mengapa: Mayoritas kecil tidak boleh menghapus hak-hak dasar.
+
+7. UKURAN DRONE BERDASARKAN RUMAH TANGGA
+Sebelumnya: Satu drone pendamping 2 kursi di setiap vila.
+Sekarang:
+- Satu orang: drone 1 kursi
+- Pasangan: drone 2 kursi
+- Keluarga: drone 4 kursi
+Mengapa: Setiap rumah tangga mendapatkan drone yang sesuai dengan ukurannya, sehingga menghemat material dan daya.
+Insinyur: Periksa ukuran drone, berat, pasokan daya, dan ruang hanggar untuk setiap model.
+
+----------------------------------------
+
+CARA MENYARANKAN PEMBARUAN BERIKUTNYA
+Tanggal: 26 Desember 2026
+Topik:
+Sebelumnya:
+Usulan perubahan:
+Mengapa:
+Kemungkinan risiko atau masalah:
+Hasil pemungutan suara:
+
+
+## 🖼️ Foto-Foto Sistem Jadeed (23 Desain dan Peta)
+
+<p align="center">
+<img src="IMG-20261226-WA0000.jpg" width="48%" /> <img src="IMG-20261226-WA0001.jpg" width="48%" />
+<img src="IMG-20261226-WA0002.jpg" width="48%" /> <img src="IMG-20261226-WA0003.jpg" width="48%" />
+<img src="IMG-20261226-WA0004.jpg" width="48%" /> <img src="IMG-20261226-WA0005.jpg" width="48%" />
+<img src="IMG-20261226-WA0006.jpg" width="48%" /> <img src="IMG-20261226-WA0007.jpg" width="48%" />
+<img src="IMG-20261226-WA0008.jpg" width="48%" /> <img src="IMG-20261226-WA0009.jpg" width="48%" />
+<img src="IMG-20261226-WA0010.jpg" width="48%" /> <img src="IMG-20261226-WA0011.jpg" width="48%" />
+<img src="IMG-20261226-WA0012.jpg" width="48%" /> <img src="IMG-20261226-WA0013.jpg" width="48%" />
+<img src="IMG-20261226-WA0014.jpg" width="48%" /> <img src="IMG-20261226-WA0015.jpg" width="48%" />
+<img src="IMG-20261226-WA0016.jpg" width="48%" /> <img src="IMG-20261226-WA0017.jpg" width="48%" />
+<img src="IMG-20261226-WA0018.jpg" width="48%" /> <img src="IMG-20261226-WA0019.jpg" width="48%" />
+<img src="IMG-20261226-WA0020.jpg" width="48%" /> <img src="IMG-20261226-WA0021.jpg" width="48%" />
+<img src="IMG-20261226-WA0022.jpg" width="48%" />
+</p>
 ## 📜 Lisensi Sumber Terbuka (Open-Source)
 
 Dirilis ke Domain Publik — gratis bagi setiap manusia di Bumi untuk dibangun, disempurnakan, dan didistribusikan tanpa paten maupun keuntungan komersial apa pun.
