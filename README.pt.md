@@ -1,6 +1,13 @@
+<p align="center">
+  <img src="IMG-20261226-WA0000.jpg" width="32%" />
+  <img src="IMG-20261226-WA0001.jpg" width="32%" />
+  <img src="IMG-20261226-WA0002.jpg" width="32%" />
+</p>
+
+
 🌐 Leia no seu idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última atualização:** 24 de dezembro de 2026
+🆕 **Última atualização:** 26 de dezembro de 2026
 
 # Uma Solução Permanente para Todos os Desafios Globais — O Sistema Moderno — Plano Diretor Completo
 
@@ -193,6 +200,92 @@ Por exemplo, assim que todos os cadastros forem concluídos após 6 meses — e 
 
 
 • Observação Prática em Vilas Familiares e Filtragem de Ar Emissão Zero (Referência: Atualização de 19 de dezembro de 2026 — Trilhos de Fábrica Envidraçados): Quando as vilas móveis das famílias passarem pelos trilhos fechados com vidro hermético dentro das fábricas de produção, as crianças desenvolverão naturalmente o gosto por aprender ao observar como os produtos são feitos, podendo escolher livremente estudar a área que desejarem. Junto a essa proteção hermética, filtros de ar industriais avançados serão instalados em todas as fábricas para que nenhum ar poluído ou fumaça escape para o exterior.
+
+IDEIA ABERTA (OPEN IDEA)
+Esta é apenas uma ideia para um novo sistema. Ela pertence a todos.
+Você não precisa vir a este blog ou portal para discuti-la. Engenheiros e o público são livres para estudá-la, testá-la, alterá-la e desenvolvê-la à sua própria maneira.
+Adicione cada boa sugestão e siga a orientação do público em cada assunto.
+O portal com link abaixo está aberto para qualquer pessoa que deseje compartilhar seu trabalho.
+
+Como ler: Primeiro leia o projeto original, depois leia as atualizações em ordem de data para ver como o sistema se desenvolve passo a passo.
+
+----------------------------------------
+
+SISTEMA JADEED - REGISTRO DE ALTERAÇÕES (26 de dezembro de 2026)
+
+1. PLANEJAMENTO E ROTAÇÃO DE TRILHOS
+Antes: As vilas podiam ficar até 4 dias, mas a capacidade dos trilhos não foi calculada.
+Agora:
+- Número de planejamento: pelo menos 3 bilhões de vilas para 8 bilhões de pessoas.
+- No início, apenas cerca de 1-2% das vilas se movem ao mesmo tempo. O restante permanece em pátios de estacionamento de várias fileiras.
+- Cada vila permanece por até 4 dias e depois viaja por cerca de 1-2,5 horas até sua próxima parada.
+- Pontos turísticos populares podem limitar as estadias a 1-2 dias.
+- À medida que os robôs extraem mais ferro e constroem mais trilhos, a parcela em movimento aumenta passo a passo (1%, 3%, 5%, depois 10%).
+- A meta de 10% precisa de cerca de 30-75 milhões de km de trilhos, aproximadamente 4-10 vezes o plano inicial.
+Por quê: O trilho inicial não suporta 10% de todas as vilas de uma vez. Esses números são estimativas para os engenheiros verificarem.
+
+2. TAMANHO DA VILA
+Antes: Tamanhos diferentes por família não estavam claramente definidos.
+Agora: As vilas são menores ou maiores de acordo com os membros da família, com uma largura padrão, base de trilho e porta de acoplamento únicas.
+Por quê: Economiza material e permite que cada vila use cada trilho.
+
+3. PRIVACIDADE DO QUARTO
+Antes: Câmera no quarto com obturador de privacidade e desativação de áudio.
+Agora: Nenhuma câmera em nenhum quarto. Um botão de emergência destranca a porta e alerta os vizinhos e a cápsula de emergência.
+Por quê: Privacidade completa.
+
+4. IDADE PARA CASAMENTO
+Antes: Nenhuma idade mínima estava claramente escrita.
+Agora: Mínimo de 18 anos para homens e mulheres, com o livre consentimento de ambos.
+Por quê: Proteção dos jovens.
+
+5. SENHA DO SISTEMA
+Antes: A senha principal era aberta ao público.
+Agora: O código é público. Um número aleatório secreto gerado por máquina protege a senha, com partes da chave mantidas por pessoas em várias regiões (por exemplo, 70 de 100 necessárias). Nenhum DNA é usado.
+Por quê: Todos podem inspecionar o sistema, mas nenhuma pessoa sozinha pode alterá-lo secretamente.
+
+6. LIMITES DE VOTAÇÃO
+Antes: As mudanças de política eram votadas como Sim, Não ou Não Sei.
+Agora: As três opções permanecem. Regras gerais mudam com 51% de votos Sim. Privacidade, idade de casamento de 18 anos e proteção de mulheres e crianças precisam de pelo menos 80%.
+Por quê: Uma pequena maioria não deve remover direitos básicos.
+
+7. TAMANHO DO DRONE POR FAMÍLIA
+Antes: Um drone acompanhante de 2 lugares em cada vila.
+Agora:
+- Pessoa sozinha: drone de 1 lugar
+- Casal: drone de 2 lugares
+- Família: drone de 4 lugares
+Por quê: Cada família recebe um drone adequado ao seu tamanho, o que economiza material e energia.
+Engenheiros: verificar o tamanho, peso, fonte de alimentação e espaço no hangar para cada modelo.
+
+----------------------------------------
+
+COMO SUGERIR A PRÓXIMA ATUALIZAÇÃO
+Data: 26 de dezembro de 2026
+Tópico:
+Antes:
+Alteração proposta:
+Por quê:
+Possível risco ou problema:
+Resultado da votação:
+
+## 🖼️ Fotos do Sistema Jadeed (23 Projetos e Mapas)
+
+<p align="center">
+<img src="IMG-20261226-WA0000.jpg" width="48%" /> <img src="IMG-20261226-WA0001.jpg" width="48%" />
+<img src="IMG-20261226-WA0002.jpg" width="48%" /> <img src="IMG-20261226-WA0003.jpg" width="48%" />
+<img src="IMG-20261226-WA0004.jpg" width="48%" /> <img src="IMG-20261226-WA0005.jpg" width="48%" />
+<img src="IMG-20261226-WA0006.jpg" width="48%" /> <img src="IMG-20261226-WA0007.jpg" width="48%" />
+<img src="IMG-20261226-WA0008.jpg" width="48%" /> <img src="IMG-20261226-WA0009.jpg" width="48%" />
+<img src="IMG-20261226-WA0010.jpg" width="48%" /> <img src="IMG-20261226-WA0011.jpg" width="48%" />
+<img src="IMG-20261226-WA0012.jpg" width="48%" /> <img src="IMG-20261226-WA0013.jpg" width="48%" />
+<img src="IMG-20261226-WA0014.jpg" width="48%" /> <img src="IMG-20261226-WA0015.jpg" width="48%" />
+<img src="IMG-20261226-WA0016.jpg" width="48%" /> <img src="IMG-20261226-WA0017.jpg" width="48%" />
+<img src="IMG-20261226-WA0018.jpg" width="48%" /> <img src="IMG-20261226-WA0019.jpg" width="48%" />
+<img src="IMG-20261226-WA0020.jpg" width="48%" /> <img src="IMG-20261226-WA0021.jpg" width="48%" />
+<img src="IMG-20261226-WA0022.jpg" width="48%" />
+</p>
+
 
 ## 📜 Licença de Código Aberto
 
