@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="IMG-20261226-WA0000.jpg" width="32%" />
+  <img src="IMG-20261226-WA0001.jpg" width="32%" />
+  <img src="IMG-20261226-WA0002.jpg" width="32%" />
+</p>
+
 🌐 Kendi dilinizde okuyun: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Son Güncelleme:** 24 Aralık 2026
+🆕 **Son Güncelleme:** 26 Aralık 2026
 
 # Tüm Küresel Sorunlara Kalıcı Bir Çözüm — Modern Sistem — Tam Ana Plan
 
@@ -195,6 +201,91 @@ Son Güncelleme — 19 Aralık 2026 (6 Ay Sonrası Yönetim, Şeffaf Gıda Dağ�
 • Aile Villaları İçin Pratik Gözlem ve Fabrikalarda Sıfır Emisyonlu Hava Filtrasyonu (Referans: 19 Aralık 2026 Güncellemesi — Cam Kapalı Fabrika Hatları): Ailelerin mobil villaları üretim fabrikalarının içindeki hava geçirmez camla kaplı hatlardan geçerken, çocuklar üretim sürecini izleyerek doğal bir öğrenme merakı kazanacak ve ardından istedikleri alanda özgürce eğitim alabileceklerdir. Bu hava geçirmez cam korumasına ek olarak, dışarıya asla kirli hava veya duman çıkmaması için tüm fabrikalarda gelişmiş endüstriyel hava filtreleri kurulacaktır.
 
 
+AÇIK FİKİR (OPEN IDEA)
+Bu sadece yeni bir sistem için bir fikirdir. Herkese aittir.
+Bunu tartışmak için bu bloga veya portala gelmenize gerek yoktur. Mühendisler ve halk, kendi yöntemleriyle bunu incelemekte, test etmekte, değiştirmekte ve üzerine inşa etmekte özgürdür.
+Her iyi öneriyi ekleyin ve her konuda halkın rehberliğini alın.
+Aşağıda bağlantısı verilen portal, çalışmasını paylaşmak isteyen herkese açıktır.
+
+Nasıl okunur: Sistemin adım adım nasıl geliştiğini görmek için önce orijinal taslağı (planı), ardından tarih sırasına göre güncellemeleri okuyun.
+
+----------------------------------------
+
+JADEED SİSTEMİ - DEĞİŞİKLİK GÜNLÜĞÜ (26 Aralık 2026)
+
+1. RAY PLANLAMASI VE ROTASYON
+Önce: Villalar 4 güne kadar kalabiliyordu, ancak ray kapasitesi hesaplanmamıştı.
+Şimdi:
+- Planlama rakamı: 8 milyar insan için en az 3 milyar villa.
+- Başlangıçta, aynı anda villaların yalnızca yaklaşık %1-2'si hareket eder. Geri kalanı çok sıralı park alanlarında kalır.
+- Her villa en fazla 4 gün kalır, ardından bir sonraki durağına yaklaşık 1-2,5 saat boyunca seyahat eder.
+- Popüler manzaralı yerler konaklamaları 1-2 gün ile sınırlayabilir.
+- Robotlar daha fazla demir çıkardıkça ve daha fazla ray inşa ettikçe, hareket eden pay adım adım artar (%1, %3, %5, ardından %10).
+- %10 hedefi, ilk planın yaklaşık 4-10 katı olan 30-75 milyon km civarında ray gerektirir.
+Neden: İlk ray sistemi aynı anda tüm villaların %10'unu taşıyamaz. Bu rakamlar mühendislerin kontrol etmesi için tahminlerdir.
+
+2. VİLLA BOYUTU
+Önce: Aileye göre farklı boyutlar açıkça tanımlanmamıştı.
+Şimdi: Villalar aile üyelerine göre daha küçük veya daha büyüktür; ancak tek bir standart genişliğe, ray tabanına ve kenetlenme kapısına sahiptir.
+Neden: Malzeme tasarrufu sağlar ve her villanın her rayı kullanmasına olanak tanır.
+
+3. YATAK ODASI GİZLİLİĞİ
+Önce: Gizlilik kapağı ve ses kapatma özelliği olan yatak odası kamerası.
+Şimdi: Hiçbir yatak odasında kamera yoktur. Acil durum düğmesi kapının kilidini açar ve komşular ile acil durum kapsülüne uyarı gönderir.
+Neden: Tam gizlilik.
+
+4. EVLİLİK YAŞI
+Önce: Asgari yaş açıkça yazılmamıştı.
+Şimdi: Hem erkekler hem de kadınlar için, her ikisinin de özgür rızasıyla en az 18 yaş.
+Neden: Gençlerin korunması.
+
+5. SİSTEM ŞİFRESİ
+Önce: Ana şifre halka açıktı.
+Şimdi: Kod halka açıktır. Makine tarafından oluşturulan gizli bir rastgele sayı şifreyi korur ve anahtar parçaları birçok bölgedeki kişiler tarafından tutulur (örneğin, 100 parçadan 70'i gereklidir). DNA kullanılmaz.
+Neden: Herkes sistemi inceleyebilir, ancak tek bir kişi onu gizlice değiştiremez.
+
+6. OYLAMA SINIRLARI
+Önce: Politika değişiklikleri Evet, Hayır veya Bilmiyorum olarak oylanıyordu.
+Şimdi: Üç seçenek de kalır. Genel kurallar %51 Evet oyu ile değişir. Gizlilik, 18 evlilik yaşı ve kadınların ve çocukların korunması en az %80 oy gerektirir.
+Neden: Küçük bir çoğunluk temel hakları ortadan kaldırmamalıdır.
+
+7. HANE BÜYÜKLÜĞÜNE GÖRE DRONE BOYUTU
+Önce: Her villada 2 kişilik bir refakatçi drone.
+Şimdi:
+- Tek kişi: 1 kişilik drone
+- Çift: 2 kişilik drone
+- Aile: 4 kişilik drone
+Neden: Her hane kendi boyutuna uygun bir drone alır, bu da malzeme ve güç tasarrufu sağlar.
+Mühendisler: Her model için drone boyutunu, ağırlığını, güç kaynağını ve hangar alanını kontrol edin.
+
+----------------------------------------
+
+BİR SONRAKİ GÜNCELLEME NASIL ÖNERİLİR
+Tarih: 26 Aralık 2026
+Konu:
+Önce:
+Önerilen değişiklik:
+Neden:
+Olası risk veya sorun:
+Oylama sonucu:
+
+
+## 🖼️ Jadeed Sistemi Fotoğrafları (23 Tasarım ve Harita)
+
+<p align="center">
+<img src="IMG-20261226-WA0000.jpg" width="48%" /> <img src="IMG-20261226-WA0001.jpg" width="48%" />
+<img src="IMG-20261226-WA0002.jpg" width="48%" /> <img src="IMG-20261226-WA0003.jpg" width="48%" />
+<img src="IMG-20261226-WA0004.jpg" width="48%" /> <img src="IMG-20261226-WA0005.jpg" width="48%" />
+<img src="IMG-20261226-WA0006.jpg" width="48%" /> <img src="IMG-20261226-WA0007.jpg" width="48%" />
+<img src="IMG-20261226-WA0008.jpg" width="48%" /> <img src="IMG-20261226-WA0009.jpg" width="48%" />
+<img src="IMG-20261226-WA0010.jpg" width="48%" /> <img src="IMG-20261226-WA0011.jpg" width="48%" />
+<img src="IMG-20261226-WA0012.jpg" width="48%" /> <img src="IMG-20261226-WA0013.jpg" width="48%" />
+<img src="IMG-20261226-WA0014.jpg" width="48%" /> <img src="IMG-20261226-WA0015.jpg" width="48%" />
+<img src="IMG-20261226-WA0016.jpg" width="48%" /> <img src="IMG-20261226-WA0017.jpg" width="48%" />
+<img src="IMG-20261226-WA0018.jpg" width="48%" /> <img src="IMG-20261226-WA0019.jpg" width="48%" />
+<img src="IMG-20261226-WA0020.jpg" width="48%" /> <img src="IMG-20261226-WA0021.jpg" width="48%" />
+<img src="IMG-20261226-WA0022.jpg" width="48%" />
+</p>
 
 ## 📜 Açık Kaynak Lisansı
 
