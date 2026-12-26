@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="IMG-20261226-WA0000.jpg" width="32%" />
+  <img src="IMG-20261226-WA0001.jpg" width="32%" />
+  <img src="IMG-20261226-WA0002.jpg" width="32%" />
+</p>
+
 🌐 In Ihrer Sprache lesen: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
 🆕 **Letzte Aktualisierung:** 24. Dezember 2026
@@ -161,6 +167,91 @@
 - **Echtzeit-Übersetzungskopfhörer bei Treffen:** Kabellose Ohrhörer übersetzen Gespräche bei mehrsprachigen Begegnungen sofort live in die eigene Sprache.
 - **Unschuldige Erziehung, Kindheitsfreundschaften & Eheharmonie:** Kinder wachsen in reiner Unschuld auf, und online gepflegte Kindheitsfreundschaften können später zur Ehe führen. Frischvermählte leben jahrelang ohne Druck spielerisch zusammen, bis allein die Mutter der Braut ihre Tochter zu gegebener Zeit behutsam aufklärt.
 - **Würdevolles Abschiedsprotokoll, letzte Botschaften, anonyme Bestattung & Organspende:** Vor dem Tod können Abschiedsnachrichten hinterlassen und zwischen Grabstein oder geheimer anonymer Bestattung gewählt werden. Zwei Roboter überführen den Verstorbenen diskret in einer Einheit, die außen wie eine normale Villa aussieht; zudem ist Organspende möglich.
+
+OFFENE IDEE (OPEN IDEA)
+Dies ist nur eine Idee für ein neues System. Sie gehört jedem.
+Sie müssen nicht auf diesen Blog oder dieses Portal kommen, um darüber zu diskutieren. Ingenieure und die Öffentlichkeit können sie frei studieren, testen, ändern und auf ihre eigene Weise darauf aufbauen.
+Fügen Sie jeden guten Vorschlag hinzu und lassen Sie sich in jeder Angelegenheit von der Öffentlichkeit leiten.
+Das unten verlinkte Portal steht jedem offen, der seine Arbeit teilen möchte.
+
+Lesehinweis: Lesen Sie zuerst den ursprünglichen Bauplan und dann die Aktualisierungen in chronologischer Reihenfolge, um zu sehen, wie sich das System Schritt für Schritt entwickelt.
+
+----------------------------------------
+
+JADEED SYSTEM - ÄNDERUNGSPROTOKOLL (26. Dezember 2026)
+
+1. SCHIENENPLANUNG UND ROTATION
+Vorher: Villen konnten bis zu 4 Tage bleiben, aber die Schienenkapazität wurde nicht berechnet.
+Jetzt:
+- Planungszahl: mindestens 3 Milliarden Villen für 8 Milliarden Menschen.
+- Zuerst bewegen sich nur etwa 1–2 % der Villen gleichzeitig. Der Rest bleibt auf mehrreihigen Parkplätzen.
+- Jede Villa bleibt bis zu 4 Tage und fährt dann etwa 1–2,5 Stunden zu ihrem nächsten Halt.
+- Beliebte Aussichtspunkte können den Aufenthalt auf 1–2 Tage begrenzen.
+- Wenn Roboter mehr Eisen abbauen und mehr Schienen bauen, steigt der bewegliche Anteil Schritt für Schritt (1 %, 3 %, 5 %, dann 10 %).
+- Das 10-%-Ziel erfordert etwa 30–75 Millionen km Schienen, ungefähr das 4- bis 10-fache des ursprünglichen Plans.
+Warum: Die anfängliche Strecke kann nicht 10 % aller Villen gleichzeitig tragen. Diese Zahlen sind Schätzungen zur Überprüfung durch Ingenieure.
+
+2. VILLENGRÖSSE
+Vorher: Unterschiedliche Größen je nach Familie waren nicht klar definiert.
+Jetzt: Villen sind je nach Familienmitgliedern kleiner oder größer, mit einer einheitlichen Standardbreite, Schienenbasis und Andocktür.
+Warum: Spart Material und ermöglicht es jeder Villa, jedes Gleis zu nutzen.
+
+3. PRIVATSPHÄRE IM SCHLAFZIMMER
+Vorher: Schlafzimmerkamera mit Sichtschutzblende und Audio-Deaktivierung.
+Jetzt: Keine Kamera in irgendeinem Schlafzimmer. Ein Notfallknopf entriegelt die Tür und alarmiert Nachbarn sowie die Notfallkapsel.
+Warum: Vollständige Privatsphäre.
+
+4. HEIRATSALTER
+Vorher: Es war kein Mindestalter klar festgelegt.
+Jetzt: Mindestens 18 Jahre für Männer und Frauen, mit freier Zustimmung beider.
+Warum: Schutz junger Menschen.
+
+5. SYSTEMPASSWORT
+Vorher: Das Hauptpasswort war öffentlich zugänglich.
+Jetzt: Der Code ist öffentlich. Eine geheime, maschinell erzeugte Zufallszahl schützt das Passwort, wobei Schlüsselteile von Menschen in vielen Regionen aufbewahrt werden (zum Beispiel sind 70 von 100 erforderlich). Es wird keine DNA verwendet.
+Warum: Jeder kann das System überprüfen, aber keine Einzelperson kann es heimlich ändern.
+
+6. ABSTIMMUNGSGRENZEN
+Vorher: Über Richtlinienänderungen wurde mit Ja, Nein oder Ich weiß nicht abgestimmt.
+Jetzt: Die drei Optionen bleiben bestehen. Allgemeine Regeln ändern sich mit 51 % Ja-Stimmen. Privatsphäre, Heiratsalter 18 sowie der Schutz von Frauen und Kindern erfordern mindestens 80 %.
+Warum: Eine knappe Mehrheit sollte keine Grundrechte abschaffen können.
+
+7. DROHNENGRÖSSE NACH HAUSHALT
+Vorher: Eine 2-sitzige Begleitdrohne auf jeder Villa.
+Jetzt:
+- Einzelperson: 1-sitzige Drohne
+- Paar: 2-sitzige Drohne
+- Familie: 4-sitzige Drohne
+Warum: Jeder Haushalt erhält eine Drohne, die seiner Größe entspricht, was Material und Energie spart.
+Ingenieure: Drohnengröße, Gewicht, Stromversorgung und Hangarplatz für jedes Modell prüfen.
+
+----------------------------------------
+
+WIE MAN DAS NÄCHSTE UPDATE VORSCHLÄGT
+Datum: 26. Dezember 2026
+Thema:
+Vorher:
+Vorgeschlagene Änderung:
+Warum:
+Mögliches Risiko oder Problem:
+Abstimmungsergebnis:
+
+## 🖼️ Fotos des Jadeed-Systems (23 Entwürfe und Karten)
+
+<p align="center">
+<img src="IMG-20261226-WA0000.jpg" width="48%" /> <img src="IMG-20261226-WA0001.jpg" width="48%" />
+<img src="IMG-20261226-WA0002.jpg" width="48%" /> <img src="IMG-20261226-WA0003.jpg" width="48%" />
+<img src="IMG-20261226-WA0004.jpg" width="48%" /> <img src="IMG-20261226-WA0005.jpg" width="48%" />
+<img src="IMG-20261226-WA0006.jpg" width="48%" /> <img src="IMG-20261226-WA0007.jpg" width="48%" />
+<img src="IMG-20261226-WA0008.jpg" width="48%" /> <img src="IMG-20261226-WA0009.jpg" width="48%" />
+<img src="IMG-20261226-WA0010.jpg" width="48%" /> <img src="IMG-20261226-WA0011.jpg" width="48%" />
+<img src="IMG-20261226-WA0012.jpg" width="48%" /> <img src="IMG-20261226-WA0013.jpg" width="48%" />
+<img src="IMG-20261226-WA0014.jpg" width="48%" /> <img src="IMG-20261226-WA0015.jpg" width="48%" />
+<img src="IMG-20261226-WA0016.jpg" width="48%" /> <img src="IMG-20261226-WA0017.jpg" width="48%" />
+<img src="IMG-20261226-WA0018.jpg" width="48%" /> <img src="IMG-20261226-WA0019.jpg" width="48%" />
+<img src="IMG-20261226-WA0020.jpg" width="48%" /> <img src="IMG-20261226-WA0021.jpg" width="48%" />
+<img src="IMG-20261226-WA0022.jpg" width="48%" />
+</p>
 
 
 
