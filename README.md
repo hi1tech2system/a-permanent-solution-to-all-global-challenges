@@ -224,7 +224,7 @@ Proposed change:
 Why:
 Possible risk or problem:
 Vote result:
-```
+
 ## 🖼️ Photos of the Hi Tech Jadeed System (23 Designs & Maps)
 
 <p align="center">
