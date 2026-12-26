@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="IMG-20261226-WA0000.jpg" width="32%" />
+  <img src="IMG-20261226-WA0001.jpg" width="32%" />
+  <img src="IMG-20261226-WA0002.jpg" width="32%" />
+</p>
+
 🌐 Lea en su idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última actualización:** 24 de diciembre de 2026
+🆕 **Última actualización:** 26 de diciembre de 2026
 
 # Una solución permanente a todos los desafíos globales — El Sistema Moderno — Plan Maestro Completo
 
@@ -151,6 +157,91 @@ Por ejemplo, una vez que se completen todos los registros después de 6 meses �
 
 
 • Observación Práctica desde Villas Familiares y Filtración de Aire Cero Emisiones (Referencia: Actualización del 19 de diciembre de 2026 — Vías de Fábrica Cerradas con Vidrio): Cuando las villas móviles de las familias pasen por las vías cerradas con vidrio hermético dentro de las fábricas de producción, los niños despertarán de forma natural su curiosidad y pasión por aprender al observar cómo se fabrican los productos, permitiéndoles estudiar libremente el campo que elijan. Junto con esta protección hermética, se instalarán filtros de aire industriales avanzados en todas las fábricas para que nunca salga aire contaminado ni humo al exterior.
+
+IDEA ABIERTA (OPEN IDEA)
+Esta es solo una idea para un nuevo sistema. Pertenece a todos.
+No necesitas venir a este blog o portal para discutirla. Los ingenieros y el público son libres de estudiarla, probarla, cambiarla y desarrollarla a su manera.
+Añade cada buena sugerencia y toma la guía del público en cada asunto.
+El portal enlazado abajo está abierto para cualquiera que desee compartir su trabajo.
+
+Cómo leer: Primero lee el plano original, luego lee las actualizaciones por orden de fecha para ver cómo se desarrolla el sistema paso a paso.
+
+----------------------------------------
+
+SISTEMA JADEED - REGISTRO DE CAMBIOS (26 de diciembre de 2026)
+
+1. PLANIFICACIÓN Y ROTACIÓN DE VÍAS
+Antes: Las villas podían quedarse hasta 4 días, pero no se calculó la capacidad de las vías.
+Ahora:
+- Cifra de planificación: al menos 3 mil millones de villas para 8 mil millones de personas.
+- Al principio, solo alrededor del 1-2% de las villas se mueven a la vez. El resto permanece en patios de estacionamiento de varias filas.
+- Cada villa permanece hasta 4 días, luego viaja durante aproximadamente 1-2.5 horas hasta su próxima parada.
+- Los lugares escénicos populares pueden limitar las estancias a 1-2 días.
+- A medida que los robots extraen más hierro y construyen más vías, la proporción en movimiento aumenta paso a paso (1%, 3%, 5%, luego 10%).
+- El objetivo del 10% necesita entre 30 y 75 millones de km de vías, aproximadamente de 4 a 10 veces el plan inicial.
+Por qué: La vía inicial no puede soportar el 10% de todas las villas a la vez. Estas cifras son estimaciones para que los ingenieros las verifiquen.
+
+2. TAMAÑO DE LA VILLA
+Antes: Los diferentes tamaños según la familia no estaban claramente definidos.
+Ahora: Las villas son más pequeñas o más grandes según los miembros de la familia, con un ancho estándar, base de riel y puerta de acoplamiento únicas.
+Por qué: Ahorra material y permite que cada villa use cada vía.
+
+3. PRIVACIDAD DEL DORMITORIO
+Antes: Cámara en el dormitorio con obturador de privacidad y anulación de audio.
+Ahora: Sin cámaras en ningún dormitorio. Un botón de emergencia desbloquea la puerta y alerta a los vecinos y a la cápsula de emergencia.
+Por qué: Privacidad completa.
+
+4. EDAD PARA CONTRAER MATRIMONIO
+Antes: No había una edad mínima escrita claramente.
+Ahora: Mínimo 18 años tanto para hombres como para mujeres, con el libre consentimiento de ambos.
+Por qué: Protección de los jóvenes.
+
+5. CONTRASEÑA DEL SISTEMA
+Antes: La contraseña principal estaba abierta al público.
+Ahora: El código es público. Un número aleatorio secreto generado por máquina protege la contraseña, con piezas clave en manos de personas en muchas regiones (por ejemplo, se necesitan 70 de 100). No se utiliza ADN.
+Por qué: Todos pueden inspeccionar el sistema, pero ninguna persona por sí sola puede cambiarlo en secreto.
+
+6. LÍMITES DE VOTACIÓN
+Antes: Los cambios de política se votaban como Sí, No o No lo sé.
+Ahora: Las tres opciones permanecen. Las reglas generales cambian con el 51% de votos afirmativos. La privacidad, la edad mínima de matrimonio de 18 años y la protección de mujeres y niños necesitan al menos el 80%.
+Por qué: Una pequeña mayoría no debe eliminar derechos básicos.
+
+7. TAMAÑO DEL DRON POR HOGAR
+Antes: Un dron acompañante de 2 plazas en cada villa.
+Ahora:
+- Persona sola: dron de 1 plaza
+- Pareja: dron de 2 plazas
+- Familia: dron de 4 plazas
+Por qué: Cada hogar recibe un dron que se ajusta a su tamaño, lo que ahorra material y energía.
+Ingenieros: verificar el tamaño, peso, suministro de energía y espacio de hangar para cada modelo.
+
+----------------------------------------
+
+CÓMO SUGERIR LA PRÓXIMA ACTUALIZACIÓN
+Fecha: 26 de diciembre de 2026
+Tema:
+Antes:
+Cambio propuesto:
+Por qué:
+Posible riesgo o problema:
+Resultado de la votación:
+
+## 🖼️ Fotos del Sistema Jadeed (23 Diseños y Mapas)
+
+<p align="center">
+<img src="IMG-20261226-WA0000.jpg" width="48%" /> <img src="IMG-20261226-WA0001.jpg" width="48%" />
+<img src="IMG-20261226-WA0002.jpg" width="48%" /> <img src="IMG-20261226-WA0003.jpg" width="48%" />
+<img src="IMG-20261226-WA0004.jpg" width="48%" /> <img src="IMG-20261226-WA0005.jpg" width="48%" />
+<img src="IMG-20261226-WA0006.jpg" width="48%" /> <img src="IMG-20261226-WA0007.jpg" width="48%" />
+<img src="IMG-20261226-WA0008.jpg" width="48%" /> <img src="IMG-20261226-WA0009.jpg" width="48%" />
+<img src="IMG-20261226-WA0010.jpg" width="48%" /> <img src="IMG-20261226-WA0011.jpg" width="48%" />
+<img src="IMG-20261226-WA0012.jpg" width="48%" /> <img src="IMG-20261226-WA0013.jpg" width="48%" />
+<img src="IMG-20261226-WA0014.jpg" width="48%" /> <img src="IMG-20261226-WA0015.jpg" width="48%" />
+<img src="IMG-20261226-WA0016.jpg" width="48%" /> <img src="IMG-20261226-WA0017.jpg" width="48%" />
+<img src="IMG-20261226-WA0018.jpg" width="48%" /> <img src="IMG-20261226-WA0019.jpg" width="48%" />
+<img src="IMG-20261226-WA0020.jpg" width="48%" /> <img src="IMG-20261226-WA0021.jpg" width="48%" />
+<img src="IMG-20261226-WA0022.jpg" width="48%" />
+</p>
 
 ## 📜 Licencia de código abierto
 
