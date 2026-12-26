@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="IMG-20261226-WA0000.jpg" width="32%" />
+  <img src="IMG-20261226-WA0001.jpg" width="32%" />
+  <img src="IMG-20261226-WA0002.jpg" width="32%" />
+</p>
+
 🌐 Read in your language / اپنی زبان میں پڑھیں:
 [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
@@ -210,6 +216,24 @@ Why:
 Possible risk or problem:
 Vote result:
 ```
+
+
+## 🖼️ Photos of the Hi Tech Jadeed System (23 Designs & Maps)
+
+<p align="center">
+  <img src="IMG-20261226-WA0000.jpg" width="48%" /> <img src="IMG-20261226-WA0001.jpg" width="48%" />
+  <img src="IMG-20261226-WA0002.jpg" width="48%" /> <img src="IMG-20261226-WA0003.jpg" width="48%" />
+  <img src="IMG-20261226-WA0004.jpg" width="48%" /> <img src="IMG-20261226-WA0005.jpg" width="48%" />
+  <img src="IMG-20261226-WA0006.jpg" width="48%" /> <img src="IMG-20261226-WA0007.jpg" width="48%" />
+  <img src="IMG-20261226-WA0008.jpg" width="48%" /> <img src="IMG-20261226-WA0009.jpg" width="48%" />
+  <img src="IMG-20261226-WA0010.jpg" width="48%" /> <img src="IMG-20261226-WA0011.jpg" width="48%" />
+  <img src="IMG-20261226-WA0012.jpg" width="48%" /> <img src="IMG-20261226-WA0013.jpg" width="48%" />
+  <img src="IMG-20261226-WA0014.jpg" width="48%" /> <img src="IMG-20261226-WA0015.jpg" width="48%" />
+  <img src="IMG-20261226-WA0016.jpg" width="48%" /> <img src="IMG-20261226-WA0017.jpg" width="48%" />
+  <img src="IMG-20261226-WA0018.jpg" width="48%" /> <img src="IMG-20261226-WA0019.jpg" width="48%" />
+  <img src="IMG-20261226-WA0020.jpg" width="48%" /> <img src="IMG-20261226-WA0021.jpg" width="48%" />
+  <img src="IMG-20261226-WA0022.jpg" width="48%" />
+</p>
 
 ---
 
