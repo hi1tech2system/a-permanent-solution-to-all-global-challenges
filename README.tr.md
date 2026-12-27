@@ -1,3 +1,8 @@
+**Explore the paradise my way 🌏🙂**
+
+![Jadeed System Paradise View 1](IMG-20261227-WA0000.jpg)
+![Jadeed System Paradise View 2](IMG-20261227-WA0001.jpg)
+
 <p align="center">
   <img src="IMG-20261226-WA0000.jpg" width="32%" />
   <img src="IMG-20261226-WA0001.jpg" width="32%" />
@@ -6,7 +11,7 @@
 
 🌐 Kendi dilinizde okuyun: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Son Güncelleme:** 26 Aralık 2026
+🆕 **Son Güncelleme:** 27 Aralık 2026
 
 # Tüm Küresel Sorunlara Kalıcı Bir Çözüm — Modern Sistem — Tam Ana Plan
 
@@ -269,6 +274,76 @@ Neden:
 Olası risk veya sorun:
 Oylama sonucu:
 
+
+JADEED SYSTEM - DEĞİŞİKLİK GÜNLÜĞÜ (27 Aralık 2026)
+
+8. İKLİM TERCİHİ (ÖZEL VEYA RASTGELE) VE 10/40 YILLIK KÜRESEL TUR
+
+Önce: Villalar, kişisel hava durumu tercihleri veya genişletilmiş ray ağını kapsayacak bir zaman çizelgesi olmadan tek bir 10 yıllık küresel turda seyahat ediyordu.
+
+Şimdi:
+- Haneler Özel İklim Tercihleri veya Rastgele Hava Durumu Modu arasında seçim yapabilir:
+  * Özel Mod (Üç Kademeli):
+    - %50 Birinci Tercih (ör. Soğuk, Ilıman veya Sıcak)
+    - %30-40 İkinci Tercih
+    - %10-20 Üçüncü Tercih (her ailenin güzel mevsimlerde okyanusları, açık tarım alanlarını, vadileri ve tüm kıtaları da deneyimlemesini sağlar)
+  * Rastgele Hava Durumu Modu: Sistem, dengeli bir sürpriz tur için villayı farklı iklimler, mevsimler ve manzaralar (karlı zirveler, ılıman vadiler, sıcak kıyılar ve açık tarlalar) arasında otomatik olarak döndürür.
+- Güncelleme Sıklığı: Yapay zeka yönlendirmesinin ray yoğunluğu olmadan uzun vadeli mevsimsel turları sorunsuz planlayabilmesi için haneler hava durumu tercihlerini yılda bir kez (veya 6 ayda bir) güncelleyebilir—ancak tıbbi veya sağlık ihtiyaçları için her zaman anında değişikliklere izin verilir.
+- 10 Yıllık Küresel Döngü: Tüm kıtalardan geçerek dünya etrafında tam bir turu tamamlar.
+- 40 Yıllık Tam Ray Turu: Genişletilmiş küresel ray ağının tamamını (30-75 milyon km) kapsar, böylece sakinler zamanla Dünya üzerindeki her manzaralı rotayı deneyimleyebilir.
+
+Neden: Kişisel özgürlüğü sorunsuz küresel ray planlamasıyla dengeler ve tek bir iklim bölgesinde aşırı kalabalık yaratmadan herkesin okyanusları, tarlaları ve tüm kıtaları keşfetmesini sağlar.
+
+9. SOSYAL SEYAHAT MODU (AİLE GRUBU, TOPLULUK VEYA RASTGELE)
+
+Önce: Villa yönlendirmesi, hanelerin seçilmiş yol arkadaşlarıyla mı, kendi topluluklarıyla mı yoksa rastgele küresel komşularla mı seyahat edeceğini belirtmiyordu.
+
+Şimdi: Haneler mobil uygulama üzerinden sosyal seyahat modlarını istedikleri zaman seçebilir ve değiştirebilir:
+- Aile ve Arkadaş Grubu: Bağlantılı villalar aynı rota üzerinde art arda birlikte seyahat eder ve yan yana park eder, böylece aileler villalarını birbirine kenetleyebilir ve çocuklar birlikte oynayabilir.
+- Topluluk Modu: Villalar, aynı dili, kültürü veya topluluk tercihlerini paylaşan hanelerle yan yana yönlendirilir ve park edilir.
+- Rastgele Küresel Karışım: Villalar, kültürel alışveriş için her durakta değişen küresel komşularla bağımsız olarak seyahat eder (canlı çeviri kulaklıklarıyla desteklenir).
+
+Neden: İster yakın aile bağları, ister tanıdık topluluk arkadaşlığı, ister yeni küresel dostluklar istesinler, her ailenin sosyal konforuna saygı duyar.
+
+10. GECE RAY PROTOKOLÜ: TEDARİK, ACİL DURUMLAR VE SÜRPRİZ TERCİH SEYAHATİ
+
+Önce: Gece ve gündüz ray kullanımı ayrılmamıştı; bu da uyku sırasında manzaraların kaçırılmasına ve yük ile yolcu villaları arasında yoğunluğa yol açma riski taşıyordu.
+
+Şimdi:
+- Normal Villalar İçin Gece Parkı: Geceleri normal konut villaları park alanlarında park halinde kalır, böylece aileler huzurlu bir uyku uyur ve gündüz manzaralarını asla kaçırmaz.
+- Yüksek Hızlı Gece Ekspres Koridoru: Normal villalar park halindeyken, açık ana raylar geceleri dört öncelikli işlem için yüksek hızlı ekspres moduna geçer:
+  1. Uluslararası Tedarik ve Kargo Villaları: Yüksek hızlı kargo villaları tüm bölgelerde gıda, giyim ve temel ihtiyaç maddelerini dengelemek için gece boyunca dünya çapında seyahat eder.
+  2. Tıbbi ve İklim Değişikliği Acil Durumları: Bir doktor hastanın sağlığı için belirli bir iklime (ör. sıcak, kuru veya serin) acil geçiş önerirse, villası gece boyunca yüksek hızda doğrudan o hava bölgesine seyahat eder.
+  3. Acil Ailevi Durumlar: Birinin uzun mesafedeki bir yakınına acilen ulaşması gerekirse, villası gündüz trafik gecikmeleri olmadan yüksek hızlı gece rayı üzerinden seyahat eder.
+  4. Sürpriz Gece Tercih Yönlendirmesi ve Önceden Yüklenmiş Yemekler: Hanenin iklim ve rota tercihlerini dengelemek için sistem, bir villayı sürpriz bir yolculuk olarak gece boyunca yüksek hızda yönlendirebilir—böylece sakinler nefes kesici yeni bir manzarada uyanır. Yüksek hızlı rota boyunca yemek merkezlerinde durmak mümkün olmayabileceğinden, yola çıkmadan önce yemek merkezlerinden alınan taze yemekler villanın buzdolabına önceden yerleştirilir ve ev robotu bunları fırında ısıtarak sıcak servis eder.
+
+Neden: 24 saatlik ray verimliliğini en üst düzeye çıkarır, ailelere huzurlu uyku ve gündüz gezisi garanti eder, küresel tedarik zincirlerini gece boyunca dengede tutar ve yemek kesintisi olmadan sorunsuz yüksek hızlı acil durum ve sürpriz tercih seyahati sağlar.
+
+11. ESNEK HALK TERCİHİ, İSTEĞE BAĞLI KAMERALAR, ANONİM CANLI TV YAYINLARI VE ANLAŞMAZLIK ÇÖZÜM PROTOKOLÜ
+
+Önce: Hiçbir koşulda yatak odalarında kameraya izin verilmiyordu; kadınların veya çocukların güvenlik talepleri, ev robotunun dış kamera izlemesi, canlı manzara paylaşımı, ev TV ekranlarından anonim küresel canlı yayın izleme veya ev robotunun doğrudan anlaşmazlık bildirmesi bu bölümde detaylandırılmamıştı.
+
+Şimdi:
+
+- Sistem Kesin veya Nihai Değildir — Halkın Değiştirme Özgürlüğü: Bu sistem hiçbir şekilde kesin veya nihai değildir. Halk, ihtiyaçları ve ortak kararları doğrultusunda sistemin herhangi bir bölümünü değiştirme, uyarlama ve geliştirme konusunda tamamen özgürdür.
+
+- Dış Sensörler, 7/24 Ev Robotu İzlemesi ve Canlı Manzara Paylaşımı: Varsayılan olarak her villanın dış çevresinde güvenlik sensörleri ve kameralar bulunur ve tam çevre güvenliği için ev robotu tarafından sürekli izlenir. Ayrıca sakinler, park halindeki villalarda bulunanlar da dahil olmak üzere arkadaşları ve akrabalarıyla dış kamera canlı yayınlarını gönüllü olarak paylaşabilir; böylece sevdikleri farklı bölgeleri önceden canlı olarak gezebilir ve zihnen zinde ve güncel kalabilirler.
+
+- 4 Günlük Konaklamalarda Ev TV Ekranında Anonim Canlı Kamera Yayınları: Sakinler, 4 günlük konaklamaları sırasında (veya herhangi bir zamanda) dünyanın herhangi bir bölgesinden canlı dış mekan kamera görüntülerini doğrudan ev TV ekranlarından izleyebilirler. Tam gizlilik ilkesi gereği izleyiciler kameranın hangi villaya monte edildiğini asla bilmez; böylece her ailenin mahremiyeti korunur.
+
+- İsteğe Bağlı İç Kameralar ve Kadınların/Çocukların Doğan Talep Hakkı: İç yatak odaları varsayılan olarak kamerasız kalır; ancak isteyen her aile (örneğin yalnızca çocuk odasına) gönüllü olarak güvenlik kamerası taktırabilir. Ayrıca, bir kadın veya çocuk kendini güvensiz hissettiği her an kişisel korunma amacıyla doğrudan sistemden güvenlik kamerası kurulmasını talep edebilir.
+
+- Aşamalı Anlaşmazlık Çözümü (Komşu veya Ev Robotu Bildirimleri) ve Son Çare Olarak Yatak Odası Kamerası Protokolü:
+
+  1. Çevrimiçi Psikolojik Danışmanlık: Komşulardan — veya doğrudan ev robotunun kendisinden — bir villadaki sürekli tartışma veya aile içi anlaşmazlıklarla ilgili tekrarlanan şikayetler gelirse, her iki tarafı dinlemek ve yapıcı tavsiyeler sunmak üzere çevrimiçi psikolojik danışman paneli devreye girer.
+
+  2. Villanın Ortak Alanlarında Güvenlik Kameraları: Danışmanlığa rağmen sorun devam ederse, danışmanlar güvenliği sağlamak amacıyla villanın ortak yaşam alanlarına genel güvenlik kameraları kurulması talimatını verebilir.
+
+  3. Kesinlikle Son Aşama (Last Level) Olarak Yatak Odası Kamerası: Ana yatak odasına kamera kurulması kesinlikle en son çare olarak ayrılmıştır ve yalnızca önceki tüm arabuluculuk ve genel izleme yöntemleri ciddi zararı önlemede başarısız olursa uygulanır.
+
+Neden: Sistemin esnek ve halkın kontrolünde kalmasını sağlar, robot destekli dış kameralarla güvenliği korurken kimsenin kimliğini ifşa etmeden canlı dünya manzaralarının paylaşılmasına ve izlenmesine olanak tanır, kadınlara, çocuklara ve hatta ev robotuna güvenli olmayan anlaşmazlıkları bildirme veya kamera talep etme yetkisi verir ve anlaşmazlıkları yatak odası mahremiyetine dokunmadan önce psikolojik danışmanlıkla barışçıl biçimde çözer.
+
+Dünyayı kendi tarzımda keşfet (Explore the world my way) 🌏🙂
 
 ## 🖼️ Jadeed Sistemi Fotoğrafları (23 Tasarım ve Harita)
 
