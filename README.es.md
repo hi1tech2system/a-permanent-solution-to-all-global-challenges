@@ -1,3 +1,7 @@
+**Explore the paradise my way 🌏🙂**
+
+![Jadeed System Paradise View 1](IMG-20261227-WA0000.jpg)
+![Jadeed System Paradise View 2](IMG-20261227-WA0001.jpg)
 <p align="center">
   <img src="IMG-20261226-WA0000.jpg" width="32%" />
   <img src="IMG-20261226-WA0001.jpg" width="32%" />
@@ -6,7 +10,7 @@
 
 🌐 Lea en su idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última actualización:** 26 de diciembre de 2026
+🆕 **Última actualización:** 27 de diciembre de 2026
 
 # Una solución permanente a todos los desafíos globales — El Sistema Moderno — Plan Maestro Completo
 
@@ -225,6 +229,76 @@ Cambio propuesto:
 Por qué:
 Posible riesgo o problema:
 Resultado de la votación:
+
+JADEED SYSTEM - REGISTRO DE CAMBIOS (27 de diciembre de 2026)
+
+8. PREFERENCIA CLIMÁTICA (PERSONALIZADA O ALEATORIA) Y CIRCUITO GLOBAL DE 10/40 AÑOS
+
+Antes: Las villas viajaban en un único circuito global de 10 años sin preferencias climáticas personales ni un cronograma para cubrir la red de vías ampliada.
+
+Ahora:
+- Los hogares pueden elegir entre Preferencias Climáticas Personalizadas o Modo Clima Aleatorio:
+  * Modo Personalizado (Tres Niveles):
+    - 50% Primera Preferencia (ej. Frío, Templado o Cálido)
+    - 30-40% Segunda Preferencia
+    - 10-20% Tercera Preferencia (asegurando que cada familia también experimente océanos, campos agrícolas abiertos, valles y todos los continentes durante estaciones agradables)
+  * Modo Clima Aleatorio: El sistema rota automáticamente la villa a través de diversos climas, estaciones y paisajes (picos nevados, valles templados, costas cálidas y campos abiertos) para un recorrido sorpresa equilibrado.
+- Frecuencia de actualización: Los hogares pueden actualizar su preferencia climática una vez al año (o cada 6 meses) para que el enrutamiento por IA planifique circuitos estacionales a largo plazo sin congestión—permitiendo cambios instantáneos en cualquier momento por necesidades médicas o de salud.
+- Circuito Global de 10 Años: Completa una vuelta entera alrededor del mundo a través de todos los continentes.
+- Tour Completo de Vías de 40 Años: Cubre toda la red global de vías ampliada (30-75 millones de km) para que los residentes puedan disfrutar de cada ruta panorámica de la Tierra con el tiempo.
+
+Por qué: Equilibra la libertad personal con una programación fluida de las vías globales, asegurando que todos exploren océanos, campos y todos los continentes sin sobrecargar ninguna zona climática.
+
+9. MODO DE VIAJE SOCIAL (GRUPO FAMILIAR, COMUNIDAD O ALEATORIO)
+
+Antes: El enrutamiento de las villas no especificaba si los hogares viajaban junto a compañeros elegidos, su comunidad o vecinos globales aleatorios.
+
+Ahora: Los hogares pueden elegir y cambiar su modo de viaje social en cualquier momento a través de la aplicación móvil:
+- Grupo de Familiares y Amigos: Las villas vinculadas viajan juntas en secuencia por la misma ruta y estacionan lado a lado para que las familias puedan acoplar sus villas y los niños jueguen juntos.
+- Modo Comunidad: Las villas se enrutan y estacionan junto a hogares que comparten el mismo idioma, cultura o preferencias comunitarias.
+- Mezcla Global Aleatoria: Las villas viajan de forma independiente con vecinos globales rotativos en cada parada para el intercambio cultural (con el apoyo de auriculares de traducción en vivo).
+
+Por qué: Respeta la comodidad social de cada familia, ya sea que deseen unión familiar cercana, compañía comunitaria conocida o nuevas amistades globales.
+
+10. PROTOCOLO DE VÍA NOCTURNA: SUMINISTROS, EMERGENCIAS Y VIAJES SORPRESA DE PREFERENCIA
+
+Antes: El uso de la vía entre el día y la noche no estaba separado, con el riesgo de perder vistas panorámicas mientras se duerme y generar congestión entre villas de carga y de pasajeros.
+
+Ahora:
+- Estacionamiento Nocturno para Villas Regulares: Por la noche, las villas residenciales regulares permanecen estacionadas en los patios de estacionamiento para que las familias duerman tranquilamente y no se pierdan las vistas diurnas.
+- Corredor Nocturno Expreso de Alta Velocidad: Con las villas regulares estacionadas, las vías principales abiertas cambian al modo expreso de alta velocidad por la noche para cuatro operaciones prioritarias:
+  1. Villas Internacionales de Suministro y Carga: Las villas de carga de alta velocidad viajan por todo el mundo durante la noche para equilibrar alimentos, ropa y bienes esenciales en todas las regiones.
+  2. Emergencias Médicas y de Cambio Climático: Si un médico recomienda un traslado inmediato a un clima específico (ej. cálido, seco o fresco) por la salud de un paciente, su villa viaja a alta velocidad durante la noche directamente a esa zona climática.
+  3. Emergencias Familiares Urgentes: Si alguien debe llegar urgentemente junto a un ser querido a larga distancia, su villa viaja por la vía nocturna de alta velocidad sin retrasos por el tráfico diurno.
+  4. Enrutamiento Nocturno Sorpresa y Comidas Precargadas: Para equilibrar las preferencias climáticas y de ruta del hogar, el sistema también puede enrutar una villa a alta velocidad durante la noche como un viaje sorpresa, permitiendo a los residentes despertar en un paisaje nuevo e impresionante. Dado que detenerse en los centros de cocina a lo largo de la ruta de alta velocidad puede no ser posible, se almacenan comidas frescas de los centros de cocina en el refrigerador de la villa antes de partir, y el robot doméstico las calienta en el horno y las sirve calientes.
+
+Por qué: Maximiza la eficiencia de las vías las 24 horas, garantiza un sueño tranquilo y turismo diurno para las familias, mantiene equilibradas las cadenas de suministro globales durante la noche y permite viajes rápidos de emergencia y sorpresa sin interrupciones en las comidas.
+
+11. ELECCIÓN PÚBLICA FLEXIBLE, CÁMARAS OPCIONALES, TRANSMISIONES EN VIVO ANÓNIMAS EN TV Y PROTOCOLO DE RESOLUCIÓN DE CONFLICTOS
+
+Antes: No se permitían cámaras en ningún dormitorio bajo ninguna circunstancia, y tampoco se detallaban las solicitudes personales de seguridad de mujeres o niños, la vigilancia exterior del robot, el intercambio de video en vivo, las transmisiones globales anónimas en TV ni los reportes directos de conflictos por parte del robot doméstico.
+
+Ahora:
+
+- No es definitivo — Abierto a la elección y modificación del público: Este sistema no es de ninguna manera absoluto ni definitivo. El público es completamente libre de modificar, adaptar y mejorar cualquier parte según sus necesidades y decisiones colectivas.
+
+- Sensores exteriores, vigilancia 24/7 del robot doméstico y video en vivo compartido: Por defecto, cada villa cuenta con sensores y cámaras de seguridad exteriores monitoreados continuamente por el robot del hogar. Además, los residentes pueden compartir voluntariamente las transmisiones en vivo de sus cámaras exteriores con amigos y familiares (incluidos los que están en villas estacionadas) para que conozcan diversas regiones en tiempo real y se mantengan mentalmente renovados.
+
+- Vistas anónimas (Anonymous) de cámaras globales en vivo en la TV del hogar: Durante sus estancias de 4 días (o en cualquier momento), los residentes pueden ver transmisiones en vivo de paisajes desde cualquier región del mundo en la pantalla de su TV, con total anonimato para que los espectadores nunca sepan en qué villa está instalada la cámara, protegiendo la privacidad de cada familia.
+
+- Cámaras interiores opcionales y solicitud directa de mujeres o niños: Los dormitorios interiores permanecen sin cámaras por defecto, pero cualquier hogar puede solicitar voluntariamente cámaras de seguridad (por ejemplo, solo en la habitación de los niños). Asimismo, si una mujer o un niño se siente inseguro en cualquier momento, puede solicitar directamente al sistema la instalación de cámaras para su protección.
+
+- Resolución escalonada de conflictos (reportes de vecinos o del robot del hogar) y cámara en el dormitorio como último recurso:
+
+  1. Consulta psicológica en línea: Si el sistema recibe quejas repetidas de los vecinos —o un reporte directo del propio robot del hogar— sobre disputas continuas o conflictos domésticos en una villa, se activa de inmediato un panel de consultores psicológicos en línea para escuchar a ambas partes y ofrecer orientación constructiva.
+
+  2. Cámaras de seguridad en áreas generales de la villa: Si el conflicto persiste a pesar de la asesoría, los consultores pueden ordenar la instalación de cámaras en las áreas comunes de la villa para garantizar la seguridad.
+
+  3. Cámara en el dormitorio como estricto último nivel (Last Level): Instalar una cámara dentro del dormitorio principal se reserva estrictamente como el último recurso absoluto, aplicado solo si toda mediación previa y vigilancia general fallan en detener un daño grave y continuo.
+
+Por qué: Garantiza que el sistema siga siendo flexible y dirigido por las personas, protege el perímetro de cada villa con vigilancia robótica permitiendo compartir vistas o ver transmisiones anónimas sin revelar identidades, empodera a mujeres, niños y al robot doméstico para reportar conflictos o pedir seguridad, y resuelve disputas pacíficamente mediante asesoría psicológica antes de afectar la privacidad del dormitorio.
+
+Explora el mundo a mi manera (Explore the world my way) 🌏🙂
 
 ## 🖼️ Fotos del Sistema Jadeed (23 Diseños y Mapas)
 
