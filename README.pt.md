@@ -1,3 +1,8 @@
+**Explore the paradise my way 🌏🙂**
+
+![Jadeed System Paradise View 1](IMG-20261227-WA0000.jpg)
+![Jadeed System Paradise View 2](IMG-20261227-WA0001.jpg)
+
 <p align="center">
   <img src="IMG-20261226-WA0000.jpg" width="32%" />
   <img src="IMG-20261226-WA0001.jpg" width="32%" />
@@ -7,7 +12,7 @@
 
 🌐 Leia no seu idioma: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Última atualização:** 26 de dezembro de 2026
+🆕 **Última atualização:** 27 de dezembro de 2026
 
 # Uma Solução Permanente para Todos os Desafios Globais — O Sistema Moderno — Plano Diretor Completo
 
@@ -268,6 +273,76 @@ Alteração proposta:
 Por quê:
 Possível risco ou problema:
 Resultado da votação:
+
+JADEED SYSTEM - REGISTRO DE ALTERAÇÕES (27 de dezembro de 2026)
+
+8. PREFERÊNCIA CLIMÁTICA (PERSONALIZADA OU ALEATÓRIA) E CIRCUITO GLOBAL DE 10/40 ANOS
+
+Antes: As vilas viajavam em um único circuito global de 10 anos sem preferências climáticas pessoais ou um cronograma para cobrir a rede de trilhos expandida.
+
+Agora:
+- As famílias podem escolher entre Preferências Climáticas Personalizadas ou Modo Clima Aleatório:
+  * Modo Personalizado (Três Níveis):
+    - 50% Primeira Preferência (ex. Frio, Ameno ou Quente)
+    - 30-40% Segunda Preferência
+    - 10-20% Terceira Preferência (garantindo que cada família também vivencie oceanos, campos agrícolas abertos, vales e todos os continentes durante estações agradáveis)
+  * Modo Clima Aleatório: O sistema alterna automaticamente a vila por diversos climas, estações e paisagens (picos nevados, vales amenos, costas quentes e campos abertos) para um passeio surpresa equilibrado.
+- Frequência de atualização: As famílias podem atualizar sua preferência climática uma vez por ano (ou a cada 6 meses) para que o roteamento por IA planeje circuitos sazonais de longo prazo sem congestionamento—permitindo alterações instantâneas a qualquer momento por necessidades médicas ou de saúde.
+- Circuito Global de 10 Anos: Completa uma volta inteira ao redor do mundo por todos os continentes.
+- Tour Completo pelos Trilhos de 40 Anos: Cobre toda a rede global de trilhos expandida (30-75 milhões de km) para que os moradores possam conhecer cada rota panorâmica da Terra ao longo do tempo.
+
+Por quê: Equilibra a liberdade pessoal com o agendamento fluido dos trilhos globais, garantindo que todos explorem oceanos, campos e todos os continentes sem superlotar nenhuma zona climática.
+
+9. MODO DE VIAGEM SOCIAL (GRUPO FAMILIAR, COMUNIDADE OU ALEATÓRIO)
+
+Antes: O roteamento das vilas não especificava se as famílias viajavam ao lado de companheiros escolhidos, sua comunidade ou vizinhos globais aleatórios.
+
+Agora: As famílias podem escolher e alterar seu modo de viagem social a qualquer momento pelo aplicativo móvel:
+- Grupo de Família e Amigos: As vilas vinculadas viajam juntas em sequência na mesma rota e estacionam lado a lado para que as famílias possam acoplar suas vilas e as crianças brinquem juntas.
+- Modo Comunidade: As vilas são roteadas e estacionadas ao lado de famílias que compartilham o mesmo idioma, cultura ou preferências comunitárias.
+- Mistura Global Aleatória: As vilas viajam de forma independente com vizinhos globais rotativos a cada parada para intercâmbio cultural (com o apoio de fones de tradução ao vivo).
+
+Por quê: Respeita o conforto social de cada família, seja para estreitar laços familiares, ter a companhia de uma comunidade familiar ou fazer novas amizades globais.
+
+10. PROTOCOLO DE TRILHO NOTURNO: SUPRIMENTOS, EMERGÊNCIAS E VIAGENS SURPRESA DE PREFERÊNCIA
+
+Antes: O uso dos trilhos entre o dia e a noite não era separado, correndo o risco de perder vistas panorâmicas durante o sono e gerar congestionamento entre vilas de carga e de passageiros.
+
+Agora:
+- Estacionamento Noturno para Vilas Regulares: À noite, as vilas residenciais regulares permanecem estacionadas nos pátios de estacionamento para que as famílias tenham um sono tranquilo e nunca percam as paisagens diurnas.
+- Corredor Noturno Expresso de Alta Velocidade: Com as vilas regulares estacionadas, os trilhos principais livres mudam para o modo expresso de alta velocidade à noite para quatro operações prioritárias:
+  1. Vilas Internacionais de Suprimento e Carga: Vilas de carga de alta velocidade viajam pelo mundo durante a noite para equilibrar alimentos, roupas e bens essenciais em todas as regiões.
+  2. Emergências Médicas e de Mudança Climática: Se um médico recomendar uma mudança imediata para um clima específico (ex. quente, seco ou frio) para a saúde de um paciente, sua vila viaja em alta velocidade durante a noite diretamente para essa zona climática.
+  3. Emergências Familiares Urgentes: Se alguém precisar chegar urgentemente até um ente querido a longa distância, sua vila viaja pelo trilho noturno de alta velocidade sem atrasos do tráfego diurno.
+  4. Roteamento Noturno Surpresa e Refeições Pré-Carregadas: Para equilibrar as preferências climáticas e de rota da família, o sistema também pode rotear uma vila em alta velocidade durante a noite como uma viagem surpresa—permitindo que os moradores acordem em uma nova paisagem deslumbrante. Como parar nos centros de culinária ao longo da rota de alta velocidade pode não ser possível, refeições frescas dos centros de culinária são pré-estocadas na geladeira da vila antes da partida, e o robô doméstico as aquece no forno e as serve quentes.
+
+Por quê: Maximiza a eficiência dos trilhos 24 horas por dia, garante sono tranquilo e passeios diurnos para as famílias, mantém as cadeias de suprimentos globais equilibradas durante a noite e permite viagens rápidas de emergência e surpresa sem interrupções nas refeições.
+
+11. ESCOLHA PÚBLICA FLEXÍVEL, CÂMERAS OPCIONAIS, TRANSMISSÕES AO VIVO ANÔNIMAS NA TV E PROTOCOLO DE RESOLUÇÃO DE CONFLITOS
+
+Antes: Nenhuma câmera era permitida em qualquer quarto sob nenhuma circunstância, e nem os pedidos pessoais de segurança de mulheres ou crianças, o monitoramento externo pelo robô, o compartilhamento de vídeo ao vivo, as transmissões globais anônimas na TV ou os relatos diretos de conflitos pelo robô doméstico eram detalhados nesta seção.
+
+Agora:
+
+- Não é definitivo — Aberto à escolha e modificação pública: Este sistema não é de forma alguma absoluto ou definitivo. O público é totalmente livre para modificar, adaptar e melhorar qualquer parte dele de acordo com suas necessidades e decisões coletivas.
+
+- Sensores externos, vigilância 24/7 do robô doméstico e vídeo ao vivo compartilhado: Por padrão, sensores e câmeras de segurança externos são instalados ao redor de cada vila e monitorados continuamente pelo robô doméstico. Além disso, os moradores podem compartilhar voluntariamente transmissões ao vivo de suas câmeras externas com amigos e parentes (incluindo os que estão em vilas estacionadas) para que conheçam diversas regiões em tempo real e permaneçam mentalmente atualizados.
+
+- Visualizações anônimas (Anonymous) de câmeras globais ao vivo na TV de casa: Durante suas estadias de 4 dias (ou a qualquer momento), os moradores podem assistir a transmissões ao vivo de paisagens de qualquer região do mundo na tela da TV de casa — com total anonimato para que os espectadores nunca saibam em qual vila a câmera está instalada, protegendo a privacidade de cada família.
+
+- Câmeras internas opcionais e solicitação direta por mulheres ou crianças: Os quartos internos permanecem sem câmeras por padrão, mas qualquer família pode solicitar câmeras de segurança voluntariamente (como apenas no quarto das crianças). Além disso, se uma mulher ou criança se sentir insegura a qualquer momento, poderá solicitar diretamente ao sistema a instalação de câmeras para sua proteção.
+
+- Resolução escalonada de conflitos (relatos de vizinhos ou do robô doméstico) e câmera no quarto como último recurso:
+
+  1. Consulta psicológica on-line: Se o sistema receber reclamações repetidas de vizinhos — ou um relato direto do próprio robô doméstico — sobre disputas contínuas ou conflitos domésticos em uma vila, um painel de consultores psicológicos on-line é ativado imediatamente para ouvir ambas as partes e oferecer conselhos construtivos.
+
+  2. Câmeras de segurança nas áreas gerais da vila: Se o conflito persistir apesar do aconselhamento, os consultores podem instruir o sistema a instalar câmeras de segurança nas áreas comuns da vila.
+
+  3. Câmera no quarto como estrito último nível (Last Level): Instalar uma câmera dentro do quarto principal é reservado estritamente como o último recurso absoluto, aplicado apenas se toda mediação anterior e monitoramento geral falharem em impedir danos graves e contínuos.
+
+Por quê: Garante que o sistema permaneça flexível e controlado pelo povo, protege cada vila com vigilância robótica permitindo compartilhar paisagens ou assistir transmissões anônimas sem expor identidades, capacita mulheres, crianças e o robô doméstico a relatar conflitos ou pedir segurança, e resolve disputas pacificamente por meio de aconselhamento psicológico antes de afetar a privacidade do quarto.
+
+Explore o mundo do meu jeito (Explore the world my way) 🌏🙂
 
 ## 🖼️ Fotos do Sistema Jadeed (23 Projetos e Mapas)
 
