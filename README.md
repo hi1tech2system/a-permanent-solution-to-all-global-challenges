@@ -11,7 +11,7 @@
 🌐 Read in your language / اپنی زبان میں پڑھیں:
 [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 Last Updated: December 26, 2026
+🆕 Last Updated: December 27, 2026
 
 # A Permanent Solution to All Global Challenges — JADEED SYSTEM — COMPLETE MASTER BLUEPRINT
 
@@ -228,6 +228,77 @@ Proposed change:
 Why:
 Possible risk or problem:
 Vote result:
+
+JADEED SYSTEM - CHANGE LOG (December 27, 2026)
+
+8. CLIMATE PREFERENCE (CUSTOM OR RANDOM) & 10/40-YEAR GLOBAL CIRCUIT
+
+Before: Villas traveled on a single 10-year global circuit without personal weather preferences or a timeline for covering the expanded track network.
+
+Now:
+- Households can choose between Custom Climate Preferences or Random Weather Mode:
+  * Custom Mode (Three Tiers):
+    - 50% First Preference (e.g., Cold, Medium, or Hot)
+    - 30-40% Second Preference
+    - 10-20% Third Preference (ensuring every family still experiences oceans, open agricultural fields, valleys, and all continents during pleasant seasons)
+  * Random Weather Mode: The system automatically rotates the villa across diverse climates, seasons, and landscapes (snowy peaks, mild valleys, warm coasts, and open fields) for a balanced surprise tour.
+- Update Frequency: Households can update their weather preference once every year (or every 6 months) so AI routing can smoothly plan long-term seasonal circuits without track congestion—while instant changes are permitted anytime for medical or health needs.
+- 10-Year Global Loop: Completes one full circuit around the world across all continents.
+- 40-Year Full Track Tour: Covers the entire expanded global track network (30-75 million km) so residents can experience every scenic route on Earth over time.
+
+Why: Balances personal freedom with smooth global track scheduling, ensuring everyone explores oceans, fields, and all continents without overcrowding any single climate zone.
+
+9. SOCIAL TRAVEL MODE (FAMILY GROUP, COMMUNITY, OR RANDOM)
+
+Before: Villa routing did not specify whether households travel alongside chosen companions, their community, or random global neighbors.
+
+Now: Households can choose and switch their social travel mode anytime via the mobile app:
+- Family & Friends Group: Linked villas travel together in sequence on the same route and park side-by-side so families can interlock villas and children can play together.
+- Community Mode: Villas are routed and parked alongside households sharing the same language, culture, or community preferences.
+- Random Global Mix: Villas travel independently with rotating global neighbors at every stop for cultural exchange (supported by live translation earpieces).
+
+Why: Respects each family's social comfort—whether they want close family bonding, familiar community company, or new global friendships.
+
+10. NIGHTTIME TRACK PROTOCOL: SUPPLY, EMERGENCIES & SURPRISE PREFERENCE TRAVEL
+
+Before: Track usage between day and night was not separated, risking missed scenic views during sleep and congestion between cargo and passenger villas.
+
+Now:
+- Nighttime Parking for Regular Villas: At night, regular residential villas remain parked in parking yards so families enjoy peaceful sleep and never miss scenic daytime views.
+- High-Speed Night Express Corridor: With regular villas parked, the open main tracks switch to high-speed express mode at night for four priority operations:
+  1. International Supply & Cargo Villas: High-speed cargo villas travel worldwide overnight to balance food, clothing, and essential goods across all regions.
+  2. Medical & Climate-Change Emergencies: If a doctor recommends an immediate move to a specific climate (e.g., warm, dry, or cool) for a patient's health, their villa travels at high speed overnight directly to that weather zone.
+  3. Urgent Family Emergencies: If someone must reach a loved one urgently over a long distance, their villa travels via the high-speed night track without daytime traffic delays.
+  4. Surprise Overnight Preference Routing & Pre-Loaded Meals: To balance household climate and route preferences, the system may also route a villa at high speed overnight as a surprise journey—allowing residents to wake up in a breathtaking new landscape. Since stopping at cooking hubs along the high-speed route may not be possible, fresh meals from cooking hubs are pre-stocked in the villa's refrigerator before departure, and the home robot warms them in the oven and serves them hot.
+
+Why: Maximizes 24-hour track efficiency, guarantees peaceful sleep and daytime sightseeing for families, keeps global supply chains balanced overnight, and enables seamless high-speed emergency and surprise preference travel without meal interruptions.
+
+
+11. FLEXIBLE PUBLIC CHOICE, OPTIONAL CAMERAS, ANONYMOUS LIVE SCENIC TV FEEDS & CONFLICT RESOLUTION PROTOCOL
+
+Before: No cameras were permitted in any bedroom under any circumstances, and neither personal safety requests by women or children, exterior robot monitoring, live scenic video sharing, anonymous global live TV feeds, nor direct conflict reporting by the home robot were detailed in this section.
+
+Now:
+
+- Not Final — Open to Public Choice & Modification: This system is by no means absolute or final. The public is completely free to modify, adapt, and improve any part of it according to their needs and collective decisions.
+
+- Exterior Sensors, 24/7 Home Robot Watch & Live Video Sharing: By default, exterior sensors and security cameras are installed around the outside of every villa, continuously monitored by the household robot for complete perimeter safety. Residents can also voluntarily share live exterior camera feeds with friends and relatives (including those in parked villas) so loved ones can experience diverse regions in real time and stay mentally refreshed and updated.
+
+- Anonymous Global Live Cam Views on Home TV Screens: During their 4-day stays (or anytime), residents can also watch live exterior scenic camera feeds from any region of the world directly on their home TV screen—with complete anonymity so viewers never know which specific villa the camera is mounted on, protecting every household's privacy while letting everyone explore the world virtually.
+
+- Optional Interior Cameras & Direct Requests by Women or Children: While interior bedrooms remain camera-free by default, any household can voluntarily request security cameras—such as placing them solely in the children's room. Furthermore, if a woman or child ever feels insecure or unsafe, they can directly request the system to install security cameras for their personal protection.
+
+- Tiered Conflict Resolution (Neighbor or Home Robot Reports) & Last-Resort Bedroom Camera Protocol:
+
+  1. Online Psychological Consultation: If the system receives repeated complaints from neighbors—or an automated alert/report directly from the household robot itself—regarding ongoing disputes, aggression, or domestic conflicts inside a villa, an online psychological consultant panel is immediately activated to listen to both parties privately and offer calm, constructive advice.
+
+  2. General Villa Security Cameras: If the conflict persists despite counseling, the consultants may instruct the system to install general security cameras inside the villa's common living areas to ensure safety.
+
+  3. Bedroom Camera as the Strict Last Level: Installing a camera inside a master bedroom is strictly reserved as the absolute last resort—applied only if all prior mediation and general monitoring fail to resolve severe, ongoing harm.
+
+Why: Guarantees that the system remains flexible and people-driven, protects every villa's perimeter via robot-monitored sensors while letting families share scenic views or watch anonymous live global TV feeds without compromising anyone's identity, empowers women, children, and even the household robot to report unsafe conflicts or request cameras, and resolves disputes peacefully through psychological counseling before ever touching personal bedroom privacy.
+
+Explore the world my way 🌏🙂
 
 ## 🖼️ Photos of the Hi Tech Jadeed System (23 Designs & Maps)
 
