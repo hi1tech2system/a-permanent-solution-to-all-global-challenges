@@ -1,3 +1,7 @@
+**Explore the paradise my way 🌏🙂**
+
+![Jadeed System Paradise View 1](IMG-20261227-WA0000.jpg)
+![Jadeed System Paradise View 2](IMG-20261227-WA0001.jpg)
 <p align="center">
   <img src="IMG-20261226-WA0000.jpg" width="32%" />
   <img src="IMG-20261226-WA0001.jpg" width="32%" />
