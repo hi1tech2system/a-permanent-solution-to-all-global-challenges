@@ -1,3 +1,8 @@
+**Explore the paradise my way 🌏🙂**
+
+![Jadeed System Paradise View 1](IMG-20261227-WA0000.jpg)
+![Jadeed System Paradise View 2](IMG-20261227-WA0001.jpg)
+
 <p align="center">
   <img src="IMG-20261226-WA0000.jpg" width="32%" />
   <img src="IMG-20261226-WA0001.jpg" width="32%" />
@@ -7,7 +12,7 @@
 
 🌐 Lisez dans votre langue : [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Dernière mise à jour :** 26 décembre 2026
+🆕 **Dernière mise à jour :** 27 décembre 2026
 
 # Une solution permanente à tous les défis mondiaux — Le Système Moderne — Plan Directeur Complet
 
@@ -265,6 +270,78 @@ Changement proposé :
 Pourquoi :
 Risque ou problème possible :
 Résultat du vote :
+
+JADEED SYSTEM - ÄNDERUNGSPROTOKOLL (27. Dezember 2026)
+
+8. KLIMAPRÄFERENZ (INDIVIDUELL ODER ZUFÄLLIG) & 10/40-JAHRES-WELTRUNDREISE
+
+Vorher: Villen fuhren auf einer einzigen 10-jährigen Weltroute ohne persönliche Wetterpräferenzen oder einen Zeitplan zur Abdeckung des erweiterten Schienennetzes.
+
+Jetzt:
+- Haushalte können zwischen Individuellen Klimapräferenzen oder dem Zufälligen Wettermodus wählen:
+  * Individueller Modus (Drei Stufen):
+    - 50% Erste Präferenz (z. B. Kalt, Gemäßigt oder Warm)
+    - 30-40% Zweite Präferenz
+    - 10-20% Dritte Präferenz (um sicherzustellen, dass jede Familie auch Ozeane, offene Agrarfelder, Täler und alle Kontinente zu angenehmen Jahreszeiten erlebt)
+  * Zufälliger Wettermodus: Das System lässt die Villa automatisch durch verschiedene Klimazonen, Jahreszeiten und Landschaften (schneebedeckte Gipfel, milde Täler, warme Küsten und offene Felder) für eine ausgewogene Überraschungstour rotieren.
+- Aktualisierungshäufigkeit: Haushalte können ihre Wetterpräferenz einmal im Jahr (oder alle 6 Monate) aktualisieren, damit die KI-Routenplanung langfristige saisonale Routen reibungslos und ohne Staus planen kann—während sofortige Änderungen jederzeit aus medizinischen oder gesundheitlichen Gründen erlaubt sind.
+- 10-Jahres-Weltschleife: Vollendet eine komplette Umrundung der Welt über alle Kontinente hinweg.
+- 40-Jahres-Gesamtstreckentour: Deckt das gesamte erweiterte globale Schienennetz (30-75 Millionen km) ab, sodass Bewohner im Laufe der Zeit jede landschaftlich reizvolle Strecke der Erde erleben können.
+
+Warum: Bringt persönliche Freiheit mit einer reibungslosen globalen Streckenplanung in Einklang und stellt sicher, dass jeder Ozeane, Felder und alle Kontinente erkundet, ohne eine einzelne Klimazone zu überlasten.
+
+9. SOZIALER REISEMODUS (FAMILIENGRUPPE, GEMEINSCHAFT ODER ZUFÄLLIG)
+
+Vorher: Bei der Routenplanung der Villen war nicht festgelegt, ob Haushalte zusammen mit gewählten Begleitern, ihrer Gemeinschaft oder zufälligen globalen Nachbarn reisen.
+
+Jetzt: Haushalte können ihren sozialen Reisemodus jederzeit über die mobile App auswählen und wechseln:
+- Familien- und Freundesgruppe: Verknüpfte Villen reisen gemeinsam hintereinander auf derselben Route und parken nebeneinander, sodass Familien ihre Villen miteinander verbinden können und Kinder zusammen spielen können.
+- Gemeinschaftsmodus: Villen werden zusammen mit Haushalten geroutet und geparkt, die dieselbe Sprache, Kultur oder Gemeinschaftspräferenzen teilen.
+- Zufälliger Globaler Mix: Villen reisen unabhängig mit wechselnden globalen Nachbarn an jedem Halt für den kulturellen Austausch (unterstützt durch Live-Übersetzungskopfhörer).
+
+Warum: Respektiert den sozialen Komfort jeder Familie—ob sie enge familiäre Bindung, vertraute Gemeinschaft oder neue globale Freundschaften wünscht.
+
+10. NACHTSTRECKEN-PROTOKOLL: VERSORGUNG, NOTFÄLLE & ÜBERRASCHUNGS-PRÄFERENZREISEN
+
+Vorher: Die Streckennutzung zwischen Tag und Nacht war nicht getrennt, was das Verpassen schöner Aussichten im Schlaf und Staus zwischen Fracht- und Passagiervillen riskierte.
+
+Jetzt:
+- Nächtliches Parken für Reguläre Villen: Nachts bleiben reguläre Wohnvillen auf Parkplätzen geparkt, damit Familien ruhig schlafen können und keine landschaftlichen Tagesaussichten verpassen.
+- Hochgeschwindigkeits-Nachtexpresskorridor: Während reguläre Villen geparkt sind, schalten die freien Hauptstrecken nachts für vier vorrangige Aufgaben in den Hochgeschwindigkeits-Expressmodus:
+  1. Internationale Versorgungs- und Frachtvillen: Hochgeschwindigkeits-Frachtvillen reisen über Nacht weltweit, um Lebensmittel, Kleidung und lebenswichtige Güter in allen Regionen auszugleichen.
+  2. Medizinische und Klimawechsel-Notfälle: Wenn ein Arzt für die Gesundheit eines Patienten einen sofortigen Wechsel in ein bestimmtes Klima (z. B. warm, trocken oder kühl) empfiehlt, reist dessen Villa über Nacht mit hoher Geschwindigkeit direkt in diese Wetterzone.
+  3. Dringende Familiennotfälle: Wenn jemand über eine lange Distanz dringend zu einem geliebten Menschen gelangen muss, reist dessen Villa über die Hochgeschwindigkeits-Nachtstrecke ohne Tagesverkehrsverzögerungen.
+  4. Nächtliche Überraschungs-Präferenzrouten & Vorab-Mahlzeiten: Um die Klima- und Routenpräferenzen eines Haushalts auszugleichen, kann das System eine Villa auch über Nacht als Überraschungsreise mit hoher Geschwindigkeit routen—sodass die Bewohner in einer atemberaubenden neuen Landschaft aufwachen. Da ein Halt an Kochzentren entlang der Hochgeschwindigkeitsstrecke möglicherweise nicht möglich ist, werden vor der Abfahrt frische Mahlzeiten aus Kochzentren im Kühlschrank der Villa verstaut, und der Heimroboter wärmt sie im Ofen auf und serviert sie heiß.
+
+Warum: Maximiert die 24-Stunden-Streckeneffizienz, garantiert Familien ruhigen Schlaf und Tagesbesichtigungen, hält globale Lieferketten über Nacht im Gleichgewicht und ermöglicht nahtlose Hochgeschwindigkeits-Notfall- und Überraschungsreisen ohne Unterbrechung der Mahlzeiten.
+
+11. CHOIX PUBLIC FLEXIBLE, CAMÉRAS OPTIONNELLES, DIFFUSIONS TV EN DIRECT ANONYMES ET PROTOCOLE DE RÉSOLUTION DES CONFLITS
+
+Avant : Aucune caméra n'était autorisée dans les chambres en aucune circonstance, et ni les demandes de sécurité des femmes ou des enfants, ni la surveillance extérieure par le robot, ni le partage vidéo en direct, ni les flux TV mondiaux anonymes, ni le signalement direct des conflits par le robot domestique n'étaient détaillés dans cette section.
+
+Maintenant :
+
+- Non définitif — Ouvert au choix et à la modification du public : Ce système n'est en aucun cas absolu ni définitif. Le public est entièrement libre d'en modifier, adapter et améliorer n'importe quelle partie selon ses besoins et décisions collectives.
+
+- Capteurs extérieurs, surveillance 24h/24 par le robot et partage vidéo en direct : Par défaut, des capteurs et caméras de sécurité extérieurs entourent chaque villa et sont surveillés en continu par le robot domestique. Les résidents peuvent également partager volontairement les flux en direct de leurs caméras extérieures avec leurs amis et proches (y compris dans les villas stationnées) afin qu'ils découvrent diverses régions en temps réel et restent mentalement ressourcés.
+
+- Vues anonymes (Anonymous) des caméras mondiales en direct sur la TV : Lors de leurs séjours de 4 jours (ou à tout moment), les résidents peuvent regarder sur leur téléviseur des flux panoramiques en direct de n'importe quelle région du monde, dans un anonymat total afin que les spectateurs ne sachent jamais sur quelle villa la caméra est installée.
+
+- Caméras intérieures optionnelles et demande directe des femmes ou des enfants : Les chambres restent sans caméra par défaut, mais tout foyer peut demander volontairement l'installation de caméras (par exemple uniquement dans la chambre des enfants). De plus, si une femme ou un enfant se sent en insécurité à tout moment, il peut demander directement au système l'installation de caméras pour sa protection.
+
+- Résolution progressive des conflits (signalements des voisins ou du robot domestique) et caméra dans la chambre en dernier recours :
+
+  1. Consultation psychologique en ligne : Si le système reçoit des plaintes répétées des voisins — ou un signalement direct du robot domestique lui-même — concernant des disputes ou conflits persistants dans une villa, un panel de psychologues en ligne est immédiatement activé pour écouter les deux parties et prodiguer des conseils apaisants.
+
+  2. Caméras de sécurité dans les espaces communs de la villa : Si le conflit persiste malgré les conseils, les consultants peuvent demander l'installation de caméras de sécurité dans les pièces communes de la villa.
+
+  3. Caméra dans la chambre comme strict dernier niveau (Last Level) : L'installation d'une caméra dans la chambre principale est strictement réservée au tout dernier recours, uniquement si toutes les médiations et surveillances générales antérieures échouent à prévenir un préjudice grave et continu.
+
+Pourquoi : Garantit que le système reste flexible et entre les mains du public, protège chaque villa via le robot tout en permettant de partager ou regarder des paysages en direct sans dévoiler aucune identité, donne aux femmes, aux enfants et au robot domestique le pouvoir de signaler un danger ou de demander des caméras, et résout les conflits pacifiquement par le conseil psychologique avant de toucher à l'intimité de la chambre.
+
+Die Welt auf meine Weise entdecken (Explore the world my way) 🌏🙂
+
+
 
 ## 🖼️ Photos du Système Jadeed (23 Designs et Cartes)
 
