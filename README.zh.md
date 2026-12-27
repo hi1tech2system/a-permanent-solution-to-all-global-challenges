@@ -11,7 +11,7 @@
 
 🌐 Read in your language / 用您的语言阅读: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **最后更新：** 2026年12月26日
+🆕 **最后更新：** 2026年12月27日
 
 # 应对所有全球挑战的永久解决方案 — 现代系统 — 完整总体蓝图
 
