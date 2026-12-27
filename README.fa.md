@@ -1,3 +1,4 @@
+<div dir="rtl">
 **Explore the paradise my way 🌏🙂**
 
 ![Jadeed System Paradise View 1](IMG-20261227-WA0000.jpg)
@@ -402,5 +403,7 @@
 <ul>
   <li>🤺🐍🌑 <strong>فیس‌بوک نویسنده:</strong> <a href="https://facebook.com">اینجا کلیک کنید</a></li>
 </ul>
+
+</div>
 
 </div>
