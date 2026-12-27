@@ -1,3 +1,7 @@
+**Explore the paradise my way 🌏🙂**
+
+![Jadeed System Paradise View 1](IMG-20261227-WA0000.jpg)
+![Jadeed System Paradise View 2](IMG-20261227-WA0001.jpg)
 <p align="center">
   <img src="IMG-20261226-WA0000.jpg" width="32%" />
   <img src="IMG-20261226-WA0001.jpg" width="32%" />
@@ -6,7 +10,7 @@
 
 🌐 Baca dalam bahasa Anda: [English](README.md) | [اردو](README.ur.md) | [हिंदी](README.hi.md) | [العربية](README.ar.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Türkçe](README.tr.md) | [فارسی](README.fa.md) | [Bahasa Indonesia](README.id.md)
 
-🆕 **Pembaruan Terakhir:** 26 Desember 2026
+🆕 **Pembaruan Terakhir:** 27 Desember 2026
 
 # Solusi Permanen untuk Semua Tantangan Global — Sistem Modern — Cetak Biru Lengkap
 
@@ -268,6 +272,76 @@ Usulan perubahan:
 Mengapa:
 Kemungkinan risiko atau masalah:
 Hasil pemungutan suara:
+
+JADEED SYSTEM - CATATAN PERUBAHAN (27 Desember 2026)
+
+8. PREFERENSI IKLIM (KUSTOM ATAU ACAK) & SIRKUIT GLOBAL 10/40 TAHUN
+
+Sebelumnya: Vila menempuh perjalanan dalam satu sirkuit global 10 tahun tanpa preferensi cuaca pribadi atau jadwal untuk menjangkau jaringan jalur rel yang diperluas.
+
+Sekarang:
+- Rumah tangga dapat memilih antara Preferensi Iklim Kustom atau Mode Cuaca Acak:
+  * Mode Kustom (Tiga Tingkat):
+    - 50% Preferensi Pertama (misalnya Dingin, Sedang, atau Panas)
+    - 30-40% Preferensi Kedua
+    - 10-20% Preferensi Ketiga (memastikan setiap keluarga tetap merasakan lautan, lahan pertanian terbuka, lembah, dan semua benua selama musim yang menyenangkan)
+  * Mode Cuaca Acak: Sistem secara otomatis memutar perjalanan vila melintasi berbagai iklim, musim, dan pemandangan (puncak bersalju, lembah sejuk, pantai hangat, dan padang terbuka) untuk tur kejutan yang seimbang.
+- Frekuensi pembaruan: Rumah tangga dapat memperbarui preferensi cuaca mereka setahun sekali (atau setiap 6 bulan) agar perutean AI dapat merencanakan sirkuit musiman jangka panjang dengan lancar tanpa kemacetan jalur—sementara perubahan instan diizinkan kapan saja untuk kebutuhan medis atau kesehatan.
+- Putaran Global 10 Tahun: Menyelesaikan satu putaran penuh mengelilingi dunia melintasi semua benua.
+- Tur Jalur Penuh 40 Tahun: Menjangkau seluruh jaringan jalur rel global yang diperluas (30-75 juta km) sehingga penghuni dapat menikmati setiap rute pemandangan indah di Bumi seiring waktu.
+
+Alasan: Menyeimbangkan kebebasan pribadi dengan penjadwalan jalur rel global yang lancar, memastikan semua orang menjelajahi lautan, ladang, dan semua benua tanpa membuat satu zona iklim pun menjadi terlalu padat.
+
+9. MODE PERJALANAN SOSIAL (GRUP KELUARGA, KOMUNITAS, ATAU ACAK)
+
+Sebelumnya: Perutean vila tidak menentukan apakah rumah tangga bepergian bersama pendamping pilihan, komunitas mereka, atau tetangga global secara acak.
+
+Sekarang: Rumah tangga dapat memilih dan mengubah mode perjalanan sosial mereka kapan saja melalui aplikasi seluler:
+- Grup Keluarga & Teman: Vila yang terhubung bepergian bersama secara berurutan di rute yang sama dan parkir berdampingan sehingga keluarga dapat menyambungkan vila mereka dan anak-anak dapat bermain bersama.
+- Mode Komunitas: Vila diarahkan dan diparkir berdampingan dengan rumah tangga yang memiliki bahasa, budaya, atau preferensi komunitas yang sama.
+- Campuran Global Acak: Vila bepergian secara mandiri dengan tetangga global yang berganti di setiap perhentian untuk pertukaran budaya (didukung oleh earpiece penerjemah langsung).
+
+Alasan: Menghormati kenyamanan sosial setiap keluarga—baik mereka menginginkan ikatan keluarga yang erat, kebersamaan komunitas yang akrab, maupun persahabatan global yang baru.
+
+10. PROTOKOL JALUR MALAM: PASOKAN, KEADAAN DARURAT & PERJALANAN PREFERENSI KEJUTAN
+
+Sebelumnya: Penggunaan jalur antara siang dan malam tidak dipisahkan, sehingga berisiko melewatkan pemandangan indah saat tidur dan menimbulkan kemacetan antara vila kargo dan vila penumpang.
+
+Sekarang:
+- Parkir Malam untuk Vila Reguler: Pada malam hari, vila hunian reguler tetap diparkir di area parkir agar keluarga dapat tidur dengan nyenyak dan tidak pernah melewatkan pemandangan indah di siang hari.
+- Koridor Ekspres Malam Berkecepatan Tinggi: Saat vila reguler diparkir, jalur utama yang kosong beralih ke mode ekspres berkecepatan tinggi pada malam hari untuk empat operasi prioritas:
+  1. Vila Pasokan & Kargo Internasional: Vila kargo berkecepatan tinggi melakukan perjalanan ke seluruh dunia sepanjang malam untuk menyeimbangkan makanan, pakaian, dan kebutuhan pokok di semua wilayah.
+  2. Keadaan Darurat Medis & Perubahan Iklim: Jika dokter menyarankan perpindahan segera ke iklim tertentu (misalnya hangat, kering, atau sejuk) demi kesehatan pasien, vilanya melaju dengan kecepatan tinggi pada malam hari langsung menuju zona cuaca tersebut.
+  3. Keadaan Darurat Keluarga Mendesak: Jika seseorang harus segera menemui orang tercinta dalam jarak jauh, vilanya melaju melalui jalur malam berkecepatan tinggi tanpa hambatan lalu lintas siang hari.
+  4. Perutean Preferensi Kejutan Malam Hari & Makanan Siap Saji: Untuk menyeimbangkan preferensi iklim dan rute rumah tangga, sistem juga dapat mengarahkan vila dengan kecepatan tinggi pada malam hari sebagai perjalanan kejutan—memungkinkan penghuni bangun tidur di pemandangan baru yang menakjubkan. Karena berhenti di pusat memasak di sepanjang rute berkecepatan tinggi mungkin tidak memungkinkan, makanan segar dari pusat memasak disimpan terlebih dahulu di lemari es vila sebelum keberangkatan, dan robot rumah akan menghangatkannya di dalam oven serta menyajikannya dalam keadaan hangat.
+
+Alasan: Memaksimalkan efisiensi jalur 24 jam, menjamin tidur yang nyenyak dan wisata siang hari bagi keluarga, menjaga keseimbangan rantai pasokan global sepanjang malam, serta memungkinkan perjalanan darurat dan kejutan berkecepatan tinggi tanpa gangguan waktu makan.
+
+11. PILIHAN PUBLIK YANG FLEKSIBEL, KAMERA OPSIONAL, SIARAN TV LANGSUNG ANONIM & PROTOKOL PENYELESAIAN KONFLIK
+
+Sebelumnya: Kamera tidak diizinkan di dalam kamar tidur dalam keadaan apa pun, dan permintaan keamanan pribadi oleh perempuan atau anak-anak, pemantauan luar oleh robot, berbagi video langsung, siaran TV langsung global secara anonim, maupun pelaporan konflik langsung oleh robot rumah tangga belum dirinci dalam bagian ini.
+
+Sekarang:
+
+- Tidak Bersifat Final — Terbuka untuk Pilihan & Perubahan Publik: Sistem ini sama sekali tidak bersifat mutlak atau final. Masyarakat sepenuhnya bebas untuk mengubah, menyesuaikan, dan menyempurnakan bagian mana pun sesuai kebutuhan dan keputusan bersama.
+
+- Sensor Luar, Pengawasan Robot 24/7 & Berbagi Video Langsung: Secara bawaan, sensor keamanan dan kamera dipasang di bagian luar setiap vila dan dipantau terus-menerus oleh robot rumah tangga. Selain itu, penghuni dapat secara sukarela membagikan siaran langsung kamera luar vila mereka kepada teman dan kerabat (termasuk yang berada di vila yang sedang parkir) agar mereka dapat melihat berbagai wilayah secara langsung dan tetap segar secara mental.
+
+- Tampilan Kamera Langsung Global Anonim (Anonymous) di Layar TV Rumah: Selama masa tinggal 4 hari (atau kapan saja), penghuni dapat menonton siaran langsung pemandangan dari wilayah mana pun di dunia melalui layar TV rumah mereka—dengan anonimitas penuh sehingga penonton tidak pernah tahu di vila mana kamera tersebut terpasang, demi menjaga privasi setiap keluarga.
+
+- Kamera Dalam Opsional & Hak Permintaan Langsung oleh Perempuan atau Anak-Anak: Kamar tidur bagian dalam tetap bebas kamera secara bawaan, namun keluarga mana pun dapat meminta pemasangan kamera keamanan secara sukarela (misalnya hanya di kamar anak). Selain itu, jika perempuan atau anak merasa tidak aman kapan saja, mereka dapat langsung meminta sistem untuk memasang kamera keamanan demi perlindungan diri.
+
+- Resolusi Konflik Bertahap (Laporan Tetangga atau Robot Rumah) & Kamera Kamar Tidur sebagai Tingkat Terakhir:
+
+  1. Konsultasi Psikologis Daring: Jika sistem menerima keluhan berulang dari tetangga—atau laporan langsung dari robot rumah tangga itu sendiri—mengenai pertengkaran atau konflik domestik yang terus berlanjut di sebuah vila, panel konsultan psikologis daring segera aktif untuk mendengarkan kedua belah pihak dan memberikan saran yang menenangkan.
+
+  2. Kamera Keamanan di Area Umum Vila: Jika konflik tetap berlanjut meskipun sudah diberikan konseling, konsultan dapat menginstruksikan sistem untuk memasang kamera keamanan di ruang keluarga umum vila demi keselamatan.
+
+  3. Kamera Kamar Tidur sebagai Tingkat Terakhir (Last Level): Pemasangan kamera di dalam kamar tidur utama strictly menjadi pilihan paling terakhir—hanya diterapkan jika semua upaya mediasi dan pemantauan umum sebelumnya gagal mencegah bahaya serius yang berkelanjutan.
+
+Mengapa: Menjamin sistem tetap fleksibel dan dikendalikan oleh masyarakat, melindungi area luar vila melalui pemantauan robot sekaligus memungkinkan berbagi pemandangan atau menonton siaran langsung anonim tanpa mengungkap identitas siapa pun, memberdayakan perempuan, anak-anak, serta robot rumah tangga untuk melaporkan konflik atau meminta keamanan, dan menyelesaikan perselisihan secara damai melalui konseling psikologis sebelum menyentuh privasi kamar tidur.
+
+Jelajahi dunia dengan caraku (Explore the world my way) 🌏🙂
 
 
 ## 🖼️ Foto-Foto Sistem Jadeed (23 Desain dan Peta)
